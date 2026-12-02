@@ -1,84 +1,92 @@
-# DROZY 数据字典与预处理复现说明
+# DROZY 六指标数据字典、提取口径与复现边界
 
-> 日期：2026-10-22
-> 对应：P0-2 强制决策点
+更新：2026年12月2日。当前科学口径为六指标FD、PSV、SA、FN／SE、GTE（4/2），SV、SDR只作探索性补充。统计补验结果为B，双因子物理机制未建立。
 
-## 1. 数据集概述
+## 1. 本次输入与分析范围
 
-DROZY 是一个公开嗜睡数据库，用于检测嗜睡/疲劳的算法评估。包含多导睡眠图（PSG）记录的 EOG 信号、PVT 行为反应时、近红外视频和 KSS 主观评分。
+输入：`results/dual_factor_efa_v6/20261115T142308Z-fd3e4386/indicator_matrix.csv`。源提取参数快照：`results/dual_factor_efa/config_used.yaml`。原矩阵来自历史提取；参数快照不等于原始信号、实际P70阈值与处理轨迹已经逐项独立验证。
 
-## 2. 被试与记录
+14名被试，36条存在且KSS有效的记录，2088个生成窗，2044个有效窗。未纳入的记录：7-1（KSS=0）、9-1、10-2、12-2、12-3、13-3（缺失）。本次结构分析包括KSS=5记录；清醒／困倦方向效度排除中间状态，只有10名被试同时具有两类记录。
 
-| 维度 | 数值 |
-|---|---|
-| 被试总数 | 14 名（编号 1-14） |
-| 每被试测试数 | 3 次 PVT 任务 |
-| 有效测试数 | 36 个 |
-| 排除记录 | 7-1（KSS=0 无效）、9-1（缺失）、10-2（缺失）、12-2（缺失）、12-3（缺失）、13-3（缺失） |
-| 采样率 | 512 Hz |
-
-## 3. 信号通道
-
-| 通道 | EDF 标签 | 单位 | 说明 |
-|---|---|---|---|
-| EOG-H | 取决于 EDF 头 | μV | 水平眼电，编码在 EDF 文件中 |
-| EOG-V | 取决于 EDF 头 | μV | 垂直眼电 |
-| Cam-Sync | — | — | 帧同步方波（阶段四使用） |
-
-通道识别逻辑：`drozy_loader.py` 中按通道名匹配 `EOG`、`horizontal`、`vertical` 等关键词自动识别。
-
-## 4. 标签
-
-| 标签 | 来源 | 路径 | 格式 |
-|---|---|---|---|
-| KSS | `KSS.txt` | `{drozy_root}/KSS.txt` | 14 行 × 3 列，整数 1-9 |
-| 二分类 | KSS 阈值 | — | ≤4 = alert，≥6 = drowsy，=5 排除 |
-| PVT 反应时 | CSV | `{drozy_root}/pvt-rt/{subj}-{test}.csv` | 列：刺激时间;反应时间 |
-
-## 5. 预处理流程
-
-| 步骤 | 方法 | 参数 | 配置键 |
-|---|---|---|---|
-| 带通滤波 | Butterworth 零相位 | 0.5–30 Hz，4 阶 | `preprocess.highpass`/`lowpass`/`filter_order` |
-| 离群抑制 | Hampel 滤波 | 窗口 51，阈值 3.0 σ | `preprocess.hampel_window`/`hampel_threshold` |
-
-## 6. 事件检测
-
-| 参数 | 值 | 配置键 |
+| 字段 | 定义与单位 | 使用规则 |
 |---|---|---|
-| 算法 | I-VT 速度阈值法 | — |
-| 速度阈值 | 自适应百分位（P70） | `event_detection.velocity_threshold`/`velocity_percentile` |
-| 最短注视 | 100 ms | `event_detection.min_fixation_ms` |
-| 最短扫视 | 20 ms | `event_detection.min_saccade_ms` |
+| subject | 被试编号，字符串1～14 | 整人重采样及逐人剔除的单位 |
+| test | 记录编号1～3，字符串 | 每人内各记录等权 |
+| kss | 同一记录固定整数1～9 | ≤4清醒，≥6困倦，5不进入配对方向检验 |
+| window_idx | 从0开始的窗口索引 | 相位先固定，不因无效窗重新编号 |
+| start_sec/end_sec | 记录内相对秒 | start=10×index，end=start+30 |
+| valid | 原事件数门槛通过的布尔值 | 不把非有限特征隐瞒为原门槛失败 |
+| complete_case | valid且当前六列全部有限 | 仅供本次六指标模型；无插补 |
+| invalid_reason | 原因字符串 | 历史矩阵没有完整事件数，只能保留原invalid或legacy说明 |
+| *_z | 历史人内z列 | 本次结构分析不复用，重新计算权重与标准化 |
 
-## 7. 八项指标
+## 2. EOG预处理：当前代码的可执行定义
 
-| 因子 | 指标 | 符号 | 计算方式 |
+当前EDF读取器按通道名称匹配EOG-H、EOG-V，从EDF头读取实际采样率及电压单位；支持uV、mV、V并转换成uV，检查两通道等长、采样率一致。DROZY配置记录512 Hz。历史矩阵的通道单位没有在本次逐EDF独立核验，不能据此称SA为视角或PSV为度/秒。
+
+先对整条记录作4阶Butterworth 0.5～30 Hz带通，使用filtfilt零相位滤波，再对每通道作Hampel，之后切窗。它是离线非因果预处理。
+
+Hampel窗口51个样本，两端edge填充。每个位置取同一51点邻域中值m，s=1.4826×median(|邻域样本−m|)；若|x−m|>3s，则替换为m。s=0时孤立偏离同样会被替换；记录短于51点时返回副本。当前实现为精确局部MAD，不应把这段算法描述当作旧矩阵已经用同一实现重算的证据。
+
+实现：`src/dual_factor/data/preprocess.py`。参数：`preprocess.highpass=0.5`、`lowpass=30`、`filter_order=4`、`hampel_window=51`、`hampel_threshold=3`。
+
+## 3. P70事件检测与完整窗口剔除口径
+
+当前代码在每个30秒窗口内计算v[t]=512×sqrt((H[t]−H[t−1])²+(V[t]−V[t−1])²)，首点差分为0；实际计算使用EDF采样率。P70取该窗口全部速度样本的numpy百分位，默认线性插值，不按整记录固定一个阈值。
+
+速度严格小于阈值为注视候选，否则为扫视候选。连续候选段分别保留至少ceil(0.100×fs)和ceil(0.020×fs)个样本；512 Hz时为52和11点。事件结束索引exclusive。当前提取器会保存每窗实际`velocity_threshold_used`，历史输入矩阵没有该列，不能还原真实阈值。
+
+切窗长度int(30×fs)，步长int(10×fs)，丢弃不足30秒的记录尾部。若保留注视事件数<5或扫视事件数<3，整窗valid=False，八指标写NaN；其余窗valid=True。结构入口另外检查六列有限性，valid=True但有非有限列会单独计数，不修改原valid。
+
+实现：`features/event_detection.py`、`features/windowing.py`。参数：`event_detection.velocity_threshold=auto`、`velocity_percentile=70`、`min_fixation_ms=100`、`min_saccade_ms=20`；`windowing.window_sec=30`、`stride_sec=10`、`min_fixations=5`、`min_saccades=3`。
+
+## 4. 指标定义及构念边界
+
+| 地位 | 指标 | 当前实现 | 单位／边界 |
 |---|---|---|---|
-| 呆滞 | 平均注视时长 | FD | 注视段时长均值 |
-| 呆滞 | 扫视峰值速度 | PSV | 扫视段速度峰值均值 |
-| 呆滞 | 扫视幅度 | SA | 扫视起点到终点位移均值 |
-| 呆滞 | 注视频率 | FN | 单位时间内注视次数 |
-| 发散 | 空间熵 | SE | 注视点空间分布信息熵 |
-| 发散 | 注视转移熵 | GTE | 注视区域转移模式信息熵 |
-| 发散 | 空间方差 | SV | 注视点坐标离散程度 |
-| 发散 | 方向随机性 | SDR | 扫视角度与均匀分布的 KL 散度 |
+| F1候选 | FD | 保留注视段时长均值 | 秒；不是注视总时长 |
+| F1候选 | PSV | 各保留扫视段峰值速度的均值 | EOG电压/秒；非视角速度 |
+| F1候选 | SA | 扫视起点到终点的二维电压位移均值 | EOG电压；非绝对视角幅度 |
+| F1候选 | FN | 保留注视次数/30 | 次/秒；本次FN×30可恢复整数注视次数 |
+| F2候选 | SE | 注视均值位置映射到5×5网格，网格占据概率Shannon熵 | bit；相对空间分布代理 |
+| F2候选 | GTE | 相邻网格对联合概率的Shannon熵H(current,next) | bit；不是transfer entropy，也不是条件熵 |
+| 探索性 | SV | 注视二维位置协方差的trace | 电压平方；不是马氏距离方差 |
+| 探索性 | SDR | 8个方向bin相对均匀分布的KL散度 | 自然对数；越小越随机；非完整方向随机性 |
 
-## 8. 窗口化
+网格范围在每个窗口内由注视位置min/max确定，然后映射、截断到0～4；单轴无变化使用1e-9范围。这样得到相对分布，不能从熵推断绝对空间幅度。GTE与SE共享网格，又包含占据边际熵，因此高相关是需要排除的测量解释。
 
-| 参数 | 值 | 配置键 |
-|---|---|---|
-| 窗口长度 | 30 秒 | `windowing.window_sec` |
-| 步长 | 10 秒 | `windowing.stride_sec` |
-| 有效门槛 | 注视≥5 且 扫视≥3 | `windowing.min_fixations`/`min_saccades` |
-| 标准化 | 被试内 z-score | — |
+精确条件熵为H(current,next)−H(current)，其中H(current)必须从所有相邻对的当前端计算；SE使用全部事件，两者有限样本边际不同，所以不能直接用GTE−SE冒充精确条件熵。
 
-## 9. 复现方式
+## 5. 非重叠、权重与缺失率
 
-从项目根目录执行：
+先以window_idx mod 3取phase 0、1、2，再按valid与六列有限性过滤；不补窗、不改索引。三个相位有效完整窗数706、668、670。phase 0为主分析，其余为敏感性，三者不能当作独立数据集。
+
+每人内记录权重相同，每条记录内窗口权重相同：w=1/(该人记录数×该记录窗口数)。用w计算该人各列均值、方差和标准化相关矩阵，再对14人相关矩阵等权平均。结构参数只描述当前相位下的代理指标共变，不是因果机制。
+
+无效窗率=valid=False窗数/全部生成窗数=44/2088=2.1073%。每指标缺失率=该列NaN或Inf窗数/全部生成窗数；本矩阵八列均为44/2088。六列完整窗率=valid=True且六列有限的窗数/全部生成窗数=2044/2088；valid=True但非有限特征为0。本次没有插补，也没有将重叠窗数当作独立被试样本量。
+
+## 6. 一键复现矩阵到决策报告
 
 ```bash
-.venv/bin/python -m dual_factor.pipeline --config configs/dual_factor_efa.yaml
+.venv/bin/python scripts/close_efa_1202.py --config configs/dual_factor_efa_closure_1202.yaml
 ```
 
-配置文件为唯一参数源：`configs/dual_factor_efa.yaml`
+需要统计依赖`.[stats]`；不需要GPU或原始EDF。当前默认目录已经保存结果，脚本拒绝覆盖。再次完整运行请复制配置并设置新的`output.root`；仅从保存结果重建报告：
+
+```bash
+.venv/bin/python scripts/close_efa_1202.py --report-only
+```
+
+关键补验配置：`structure.columns/groups`固定4/2，`primary_estimator=bounded_uls`，`sensitivity_estimator=direct_minres`，`rotation=promax`；`parallel_analysis.iterations=1000`，`percentile=95`；`bootstrap.iterations=2000`；所有种子、相位、阈值、输入路径在同一YAML内。原始提取配置由`input.source_config`提供，矩阵模式不能通过改P70或网格粒度让已有特征自动改变。
+
+产物：完整1/2/3因子载荷、共同度和Phi，PA与全部零模型抽样、2000次整人抽样、14次逐人剔除、10人配对复合分数、图表、data_audit、manifest及decision。见`results/dual_factor_efa_closure_1202/`。
+
+## 7. 原始EDF复现的前置条件
+
+当前本节点没有`data_public/DROZY`或逐窗事件序列，因此本次没有从原始EDF重建旧矩阵，也没有运行真实事件序列洗牌。当前代码的原始提取入口已提供：
+
+```bash
+.venv/bin/python scripts/extract_efa_closure_matrix.py --drozy-root /absolute/path/to/DROZY --output results/efa_raw_rebuild
+```
+
+该命令使用源配置的参数和当前实现，生成带事件数、实际阈值与网格序列的新矩阵及提取manifest；它不保证与历史矩阵逐值相同。后续必须检查原始提取算法版本、通道单位及新旧差异，再使用单独配置进行结构分析；不能把未执行的命令称为复现通过。

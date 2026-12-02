@@ -1,0 +1,25 @@
+{
+  "n_generated": 2088,
+  "n_valid": 2044,
+  "n_complete": 2044,
+  "n_subjects": 14,
+  "n_records": 36,
+  "invalid_window_rate": 0.0210727969348659,
+  "missing_rate_by_indicator": {
+    "FD": 0.0210727969348659,
+    "PSV": 0.0210727969348659,
+    "SA": 0.0210727969348659,
+    "FN": 0.0210727969348659,
+    "SE": 0.0210727969348659,
+    "GTE": 0.0210727969348659,
+    "SV": 0.0210727969348659,
+    "SDR": 0.0210727969348659
+  },
+  "time_source": "explicit",
+  "feature_validation": "not_run",
+  "n_valid_nonfinite": 0,
+  "input_sha256": "2162ec77762d59626fb6e43778866d08d9105cde042ceba234e83a0dcb350c84",
+  "source_config_sha256": "862a1377cc40ae7d137779478250715f128448b3d71d3f28fbacef455efbc9bc",
+  "six_complete_rows": 2044,
+  "raw_edf_available_at_configured_path": false
+}

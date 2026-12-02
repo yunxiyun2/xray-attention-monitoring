@@ -1,0 +1,77 @@
+{
+  "0": {
+    "SE_GTE_equal_subject_correlation": 0.8992811015079912,
+    "SE_GTE_event_count_adjusted_mean_subject_correlation": 0.9291658931706291,
+    "event_count_adjusted_by_subject": {
+      "1": 0.859078259052746,
+      "10": 0.9557403466313785,
+      "11": 0.8826114193038466,
+      "12": 0.8726300587767656,
+      "13": 0.9557112390180172,
+      "14": 0.9381011494145972,
+      "2": 0.9620867604267782,
+      "3": 0.8595054837281738,
+      "4": 0.9683339933184458,
+      "5": 0.950035286973945,
+      "6": 0.9653670155420789,
+      "7": 0.9350230880742161,
+      "8": 0.969611234801075,
+      "9": 0.9344871693267448
+    },
+    "FN_count_integer_max_error": 1.4210854715202004e-14,
+    "GTE_definition": "H(current_grid,next_grid), joint entropy",
+    "conditional_entropy_reconstructable": false,
+    "raw_event_permutation_executed": false,
+    "reason": "Saved matrix lacks event sequences, current-only marginal entropy and saccade counts"
+  },
+  "1": {
+    "SE_GTE_equal_subject_correlation": 0.9052307115602766,
+    "SE_GTE_event_count_adjusted_mean_subject_correlation": 0.9386253333178043,
+    "event_count_adjusted_by_subject": {
+      "1": 0.8629723427087332,
+      "10": 0.9500190165097729,
+      "11": 0.8833378797947149,
+      "12": 0.9280259861783255,
+      "13": 0.957963183600239,
+      "14": 0.9737485828109199,
+      "2": 0.9814827343703993,
+      "3": 0.902005523309795,
+      "4": 0.9682278703235218,
+      "5": 0.9440156758695838,
+      "6": 0.9502754053536328,
+      "7": 0.9094975475177797,
+      "8": 0.9769839445821648,
+      "9": 0.9521989735196754
+    },
+    "FN_count_integer_max_error": 1.4210854715202004e-14,
+    "GTE_definition": "H(current_grid,next_grid), joint entropy",
+    "conditional_entropy_reconstructable": false,
+    "raw_event_permutation_executed": false,
+    "reason": "Saved matrix lacks event sequences, current-only marginal entropy and saccade counts"
+  },
+  "2": {
+    "SE_GTE_equal_subject_correlation": 0.8863354054158517,
+    "SE_GTE_event_count_adjusted_mean_subject_correlation": 0.911131413898026,
+    "event_count_adjusted_by_subject": {
+      "1": 0.8637421224036014,
+      "10": 0.9481066221771646,
+      "11": 0.8428848229714435,
+      "12": 0.8727250208036471,
+      "13": 0.9607545546177247,
+      "14": 0.8281591277513747,
+      "2": 0.9610749210292602,
+      "3": 0.8560677127776407,
+      "4": 0.9602275501803988,
+      "5": 0.9358231339668482,
+      "6": 0.9445285715239843,
+      "7": 0.8818790635065826,
+      "8": 0.9728924054121141,
+      "9": 0.9269741654505788
+    },
+    "FN_count_integer_max_error": 1.4210854715202004e-14,
+    "GTE_definition": "H(current_grid,next_grid), joint entropy",
+    "conditional_entropy_reconstructable": false,
+    "raw_event_permutation_executed": false,
+    "reason": "Saved matrix lacks event sequences, current-only marginal entropy and saccade counts"
+  }
+}

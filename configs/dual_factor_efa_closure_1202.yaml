@@ -1,0 +1,22 @@
+protocol_version: efa-closure-2026-12-02
+purpose: diagnostic_closure_not_CFA_acceptance
+input:
+  path: results/dual_factor_efa_v6/20261115T142308Z-fd3e4386/indicator_matrix.csv
+  source_config: results/dual_factor_efa/config_used.yaml
+structure:
+  columns: [FD, PSV, SA, FN, SE, GTE]
+  groups: [[FD, PSV, SA, FN], [SE, GTE]]
+  exploratory_only: [SV, SDR]
+  primary_estimator: bounded_uls
+  sensitivity_estimator: direct_minres
+  rotation: promax
+  factors: [1, 2, 3]
+  uniqueness_lower_bound: 0.005
+  proper_tolerance: 0.000001
+  criteria: {variance_min: 0.60, loading_min: 0.50, cross_max: 0.30, correlation_max: 0.70}
+  stability: {valid_fraction: 0.95, joint_fraction: 0.80, assignment_probability: 0.80, congruence_min: 0.90}
+windowing: {window_sec: 30.0, stride_sec: 10.0, phases: [0, 1, 2], primary_phase: 0}
+parallel_analysis: {iterations: 1000, percentile: 95, seed: 2026120201, min_segment: 8}
+bootstrap: {iterations: 2000, seed: 2026120202}
+validity: {alert_max: 4, drowsy_min: 6, iterations: 2000, seed: 2026120203}
+output: {root: results/dual_factor_efa_closure_1202}

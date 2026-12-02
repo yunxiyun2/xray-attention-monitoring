@@ -1,0 +1,27 @@
+{
+  "tests": {
+    "command": ".venv/bin/python -m pytest tests/dual_factor -q",
+    "passed": 122,
+    "skipped": 8,
+    "skip_reason": "DROZY raw data unavailable on this node"
+  },
+  "known_covariance_and_safeguard_tests": 5,
+  "document_pdf_pages": 1,
+  "docx_text_roundtrip": "passed",
+  "source_compile": "passed",
+  "statistical_analysis_and_config_hashes": "matched",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "factor-analyzer": "0.5.1",
+    "scikit-learn": "1.7.2"
+  },
+  "raw_edf_rebuild": "not_run",
+  "event_sequence_permutation": "not_run",
+  "venue_gaps": [
+    "CCF HCI official classification",
+    "next UbiComp/AAAI deadlines",
+    "CAS journal partitions"
+  ]
+}

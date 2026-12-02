@@ -1,10 +1,22 @@
 # EOG Fatigue State Monitoring
 
-本项目研究如何从 DROZY 的双通道眼电信号识别清醒与困倦状态。当前主线为
-**SI-MSET：Subject-Invariant Multi-Scale EOG Transformer（受试者不变多尺度眼电
-Transformer）**。早期 X-Ray 多模态分类实验已归档移除，不再维护。
+本项目研究DROZY眼电中的疲劳状态信息。按用户明确的方法选择，当前转向
+**SI-MSET／连续EOG表征的增量信息与泛化来源研究**：检验在相同个体校准下，
+连续EOG是否提供手工指标之外的信息，以及收益是否依赖时序排列。
 
-## 当前实验
+六指标EFA补验B保留为旧测量方案的结束记录，不能由SI-MSET分类结果升级为
+双因子物理机制成立。方法变更需提交导师审阅，当前没有导师已确认的记录。
+
+- [切换的具体理由与判别对照](docs/biweekly_report/切换EOG方法的具体原因-12-02.md)
+- [完整研究方法调整报告](docs/biweekly_report/研究方法调整报告-邓云溪-12-02.md)
+- [此前简版方法说明](docs/biweekly_report/一页纸汇报-邓云溪-12-02.md)
+- [当前方向与停止条件](docs/dual_factor/direction_lock.md)
+- [旧六指标补验报告](results/dual_factor_efa_closure_1202/report.md)
+
+现有SI-MSET运行仍是探索性结果；同校准轻量模型与顺序不敏感编码器对照尚未运行。
+本节点缺完整EOG张量缓存。下列代码与训练命令为已有实现说明，不能视为已完成新对照。
+
+## 已完成的SI-MSET探索实验
 
 SI-MSET 直接读取原始 `EOG-H`、`EOG-V` 和速度幅值，采用三分支多尺度时序编码、
 Transformer、受试者对抗约束及清醒/困倦配对排序损失。所有评价使用被试级 LOSO，
@@ -58,7 +70,7 @@ DROZY 目录。已有 `results/eog_si_mset/cache_v1/` 时不需要重新生成�
 |---|---|---:|---:|---|
 | v1 | 单 seed，96 维，3 层 | 0.750 | +0.080 | inconclusive |
 | v1.1 | 单 seed，128 维，5 层，130 epoch | 0.720 | +0.050 | inconclusive |
-| v1.2 | 三种子融合 + 被试内秩校准 | **0.880** | **+0.210** | **supported** |
+| v1.2 | 三种子融合 + 被试内秩校准 | **0.880** | **+0.210** | **supported（原协议数值门槛）** |
 | 消融 | v1 的 `single_scale` | 0.730 | +0.060 | inconclusive |
 | 消融 | v1 的 `no_adversarial` | 0.740 | +0.070 | inconclusive |
 | 消融 | v1 的 `binary_only` | 0.730 | +0.060 | inconclusive |
@@ -71,9 +83,9 @@ DROZY 目录。已有 `results/eog_si_mset/cache_v1/` 时不需要重新生成�
 - [v1 消融报告](results/eog_si_mset/ablation_v1/report.md)
 - [完整研究任务与结论](docs/project_report/研究任务与结论.md)
 
-## 历史 EFA 与预测基线
+## EFA补验与历史预测基线
 
-在转向原始 EOG 深度表征前，项目完成了 DROZY 眼动代理指标的候选双因子 EFA 和
+2026年12月2日已补齐六指标替代估计、PA、整人bootstrap与逐人敏感性，决策B。此前项目完成了DROZY眼动代理指标的候选双因子EFA和
 增量预测效度检验。v6 结构分析为 Decision B，v7 双分数相对单分数模型的
 `ΔAUC` 为 −0.150，95% CI `[−0.470, 0.140]`，判定 `inconclusive`。
 

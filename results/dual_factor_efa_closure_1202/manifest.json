@@ -1,0 +1,12 @@
+{
+  "purpose": "diagnostic_closure_not_CFA_acceptance",
+  "config_sha256": "cd95efb291164b844bb9c1967c7c469675000bc685687d3788d6819773a5162d",
+  "input_sha256": "2162ec77762d59626fb6e43778866d08d9105cde042ceba234e83a0dcb350c84",
+  "source_config_sha256": "862a1377cc40ae7d137779478250715f128448b3d71d3f28fbacef455efbc9bc",
+  "analysis_sha256": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5",
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "pilot_already_observed": true,
+  "teacher_accepted": false
+}

@@ -1,0 +1,896 @@
+{
+  "phase_0_iid": {
+    "mode": "iid",
+    "actual_eigenvalues": [
+      2.073859599676345,
+      1.8085799128014308,
+      0.9476903556539096,
+      0.760675468131546,
+      0.33103892373276955,
+      0.07815574000399793
+    ],
+    "random_eigenvalues": [
+      1.187576792197291,
+      1.1095788841409129,
+      1.0501291285530272,
+      1.0053915525681785,
+      0.9618418785030841,
+      0.913080492950896
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 36,
+    "n_windows": 706,
+    "segments": []
+  },
+  "phase_0_record_centered_shift": {
+    "mode": "record_centered_shift",
+    "actual_eigenvalues": [
+      2.0451073887317466,
+      1.6999934549195892,
+      0.9607717753391499,
+      0.7850012450159036,
+      0.4217426247264766,
+      0.08738351126713452
+    ],
+    "random_eigenvalues": [
+      1.225577720197735,
+      1.1259745479144092,
+      1.058060840225989,
+      1.0007636198339995,
+      0.9515257058585754,
+      0.9016521891583629
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 35,
+    "n_windows": 700,
+    "segments": [
+      {
+        "subject": "1",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "1",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "1",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "10",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "10",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "11",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "11",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "11",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "12",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "13",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "13",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "14",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "14",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "2",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "2",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "2",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "3",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "3",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "3",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "4",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "4",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "4",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "5",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "5",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "5",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "6",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "6",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "6",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "7",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "7",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "8",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "8",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "8",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "9",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      },
+      {
+        "subject": "9",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 20,
+        "first_window": 0
+      }
+    ]
+  },
+  "phase_1_iid": {
+    "mode": "iid",
+    "actual_eigenvalues": [
+      2.0772547570928053,
+      1.899642210838305,
+      0.8894606242581856,
+      0.7166885476681957,
+      0.34491728242374153,
+      0.07203657771876774
+    ],
+    "random_eigenvalues": [
+      1.1969896189734808,
+      1.1135606853429512,
+      1.0512679845088784,
+      1.0039850494190787,
+      0.9600309255301344,
+      0.9118727222939427
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 36,
+    "n_windows": 668,
+    "segments": []
+  },
+  "phase_1_record_centered_shift": {
+    "mode": "record_centered_shift",
+    "actual_eigenvalues": [
+      2.0874808031516263,
+      1.8451077337563264,
+      0.8359273579409847,
+      0.7398820228575579,
+      0.42168662633578097,
+      0.06991545595772335
+    ],
+    "random_eigenvalues": [
+      1.222287952135231,
+      1.1244054797834173,
+      1.0580984018940156,
+      1.001694454493081,
+      0.9547995100438889,
+      0.8997891862809144
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 35,
+    "n_windows": 658,
+    "segments": [
+      {
+        "subject": "1",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "1",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "1",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "10",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "10",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "11",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "11",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "11",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "12",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "13",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "13",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "14",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "14",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "2",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "2",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "2",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "3",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "3",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "3",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "4",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "4",
+        "test": "2",
+        "segment": 2,
+        "n_windows": 12,
+        "first_window": 22
+      },
+      {
+        "subject": "4",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "5",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "5",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "5",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "6",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "6",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "6",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "7",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "7",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "8",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "8",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "8",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "9",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      },
+      {
+        "subject": "9",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 1
+      }
+    ]
+  },
+  "phase_2_iid": {
+    "mode": "iid",
+    "actual_eigenvalues": [
+      2.074438708512432,
+      1.8714973245367466,
+      0.9110667007696049,
+      0.7527313836939148,
+      0.30101279165961703,
+      0.08925309082768361
+    ],
+    "random_eigenvalues": [
+      1.1947790095935846,
+      1.1110074337656248,
+      1.0529829620590112,
+      1.0019924035255399,
+      0.9618298462904348,
+      0.9091178770128657
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 36,
+    "n_windows": 670,
+    "segments": []
+  },
+  "phase_2_record_centered_shift": {
+    "mode": "record_centered_shift",
+    "actual_eigenvalues": [
+      2.061479246596686,
+      1.7993771444310485,
+      0.9496367805756841,
+      0.7031686555925843,
+      0.3941068384939561,
+      0.09223133431004185
+    ],
+    "random_eigenvalues": [
+      1.2178605748748215,
+      1.126074132217621,
+      1.056837720003914,
+      1.002709289103922,
+      0.9544355273536904,
+      0.8980292911422462
+    ],
+    "suggested_n_factors": 2,
+    "iterations": 1000,
+    "percentile": 95,
+    "n_subjects": 14,
+    "n_records_or_segments": 35,
+    "n_windows": 659,
+    "segments": [
+      {
+        "subject": "1",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "1",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "1",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "10",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "10",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "11",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "11",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "11",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "12",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "13",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "13",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "14",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "14",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "2",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "2",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "2",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "3",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "3",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "3",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "4",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "4",
+        "test": "2",
+        "segment": 2,
+        "n_windows": 13,
+        "first_window": 20
+      },
+      {
+        "subject": "4",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "5",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "5",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "5",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "6",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "6",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "6",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "7",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "7",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "8",
+        "test": "1",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "8",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "8",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "9",
+        "test": "2",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      },
+      {
+        "subject": "9",
+        "test": "3",
+        "segment": 1,
+        "n_windows": 19,
+        "first_window": 2
+      }
+    ]
+  }
+}

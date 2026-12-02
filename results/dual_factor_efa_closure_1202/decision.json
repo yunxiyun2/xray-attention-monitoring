@@ -1,0 +1,14 @@
+{
+  "decision": "B",
+  "reason": "Six-indicator two-factor evidence is not supported; no stable validated one- or three-factor alternative; measurement correction is required",
+  "teacher_accepted": false,
+  "latent_claim": "not_established",
+  "numerical_two_factor_all_checks_pass": false,
+  "single_factor_point_checks_pass": false,
+  "three_factor_df": 0.0,
+  "C5_pass": false,
+  "stop_current_indicator_rescue_iterations": true,
+  "next_single_question": "Does fatigue change transition organization after matching occupancy and event count?",
+  "raw_event_validation": "not_run_missing_EDF_and_event_sequences",
+  "SI_MSET": "exploratory_only"
+}
