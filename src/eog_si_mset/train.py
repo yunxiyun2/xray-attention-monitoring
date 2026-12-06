@@ -866,7 +866,7 @@ def run_training_v12(config, root):
 
 
 def train_fold(windows, metadata, fold_index, heldout_subject, config, root, device,
-               training_seed=None):
+               training_seed=None, model_factory=None):
     history = []
     training_seed = config["training"]["seed"] if training_seed is None else training_seed
     rng = np.random.default_rng(training_seed + fold_index)
@@ -898,7 +898,7 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
     if not len(train_indices) or not len(validation_indices) or not len(test_indices):
         raise ValueError(f"Empty split for held-out subject {heldout_subject}")
 
-    model = SIMSET(
+    model = (model_factory(len(splits["train"]), train_indices) if model_factory else SIMSET(
         n_subjects=len(splits["train"]),
         variant=config["model"]["variant"],
         d_model=config["model"]["d_model"],
@@ -907,7 +907,7 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
         ffn_dim=config["model"]["ffn_dim"],
         sequence_tokens=config["model"]["sequence_tokens"],
         dropout=config["model"]["dropout"],
-    ).to(device)
+    )).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(),
         lr=config["training"]["learning_rate"],
@@ -1037,6 +1037,7 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
         "best_epoch": best_epoch,
         "best_validation_loss": best_loss,
         "training_seed": training_seed,
+        "n_parameters": sum(parameter.numel() for parameter in model.parameters()),
     }
 
 

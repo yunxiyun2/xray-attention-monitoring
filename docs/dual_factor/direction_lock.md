@@ -2,7 +2,9 @@
 
 ## 2026年12月6日执行接口更新
 
-第一阶段已落实为同校准LR主对照及功效／设计敏感性代码，见[SPEC](../superpowers/specs/2026-12-06-eog-matched-controls.md)与[服务器Plan](../superpowers/plans/2026-12-06-eog-matched-controls-plan.md)。已有固定窗口预测可直接CPU执行，不需要完整张量。默认旧指标模式仅为探索性诊断，事件提取差异不隐瞒；matched_exploratory需要对应EDF、提取manifest与实际事件数锚点。顺序不敏感模型和同监督MLP仍属第二阶段，未在此次实现。
+第一阶段已落实为同校准LR主对照及功效／设计敏感性代码，见[SPEC](../superpowers/specs/2026-12-06-eog-matched-controls.md)与[服务器Plan](../superpowers/plans/2026-12-06-eog-matched-controls-plan.md)。已有固定窗口预测可直接CPU执行，不需要完整张量。默认旧指标模式仅为探索性诊断；matched_exploratory需要对应EDF、提取manifest与事件数锚点。
+
+后续同监督MLP、顺序不敏感模型、分离参考校准及可选模块消融已实现，见[后续SPEC](../superpowers/specs/2026-12-06-eog-followup.md)与[3090执行Plan](../superpowers/plans/2026-12-06-eog-followup-plan.md)。默认90次主要拟合，统一零输入噪声、重跑full、两项rank主比较。代码验收与服务器正式结果区分；尚未获得本期正式GPU结果。
 
 以下“新对照未运行”与“缓存阻塞”的描述为前期状态；当前以本段执行接口与审计范围为准。
 

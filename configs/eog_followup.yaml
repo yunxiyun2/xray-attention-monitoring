@@ -1,0 +1,17 @@
+protocol: eog-followup-2026-12-06
+base_config: configs/eog_si_mset_v1_2.yaml
+controls_config: configs/eog_matched_controls.yaml
+output_root: results/eog_followup
+models: [full, six_mlp, pointwise]
+# Same supervision and no input noise for all NEW runs. Old full is descriptive only.
+noise_std: 0.0
+device: cuda
+bootstrap_iterations: 2000
+evaluation_seed: 2026120604
+min_delta_auc: 0.05
+calibration:
+  sizes: [10, 20, 40]
+  drowsy_fractions: [0.25, 0.5, 0.75]
+  repeats: 100
+  seed: 2026120605
+  evaluation_every: 2

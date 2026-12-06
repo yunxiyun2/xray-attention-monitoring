@@ -13,7 +13,16 @@
 - [当前方向与停止条件](docs/dual_factor/direction_lock.md)
 - [旧六指标补验报告](results/dual_factor_efa_closure_1202/report.md)
 
-现有SI-MSET运行仍是探索性结果。同校准轻量模型的CPU代码与本地旧特征诊断验收已完成；服务器匹配提取的比较与完整功效情景待运行。顺序不敏感编码器仍待实现／训练。本节点缺完整EOG张量缓存，但这不阻塞固定预测的CPU主对照。
+现有SI-MSET运行仍是探索性结果。同校准轻量模型、同监督六指标MLP、顺序不敏感编码器与校准敏感性代码已实现，服务器正式训练及匹配提取结果待运行。本节点缺完整EOG张量缓存，但这不阻塞固定预测的CPU主对照和校准分析。
+
+## 2026-12-06：3090后续实验
+
+- [增量信息与顺序贡献SPEC](docs/superpowers/specs/2026-12-06-eog-followup.md)
+- [3090执行PLAN与全部命令](docs/superpowers/plans/2026-12-06-eog-followup-plan.md)
+- [配置](configs/eog_followup.yaml) / [运行入口](scripts/run_eog_followup.py)
+- [本地验收记录](docs/dual_factor/eog_followup_1206_acceptance.md)
+
+默认训练full、six_mlp、pointwise，10折×3种子，共90次拟合。均采用相同监督与零输入噪声，必须使用新full比较，不能填入历史0.880。six_mlp要求匹配提取特征和manifest；训练支持逐折逐seed续跑。校准分析复用预测，不需要GPU。可选组件消融在主对照分析后执行。
 
 ## 2026-12-06：同校准主对照与配对设计敏感性
 
@@ -28,7 +37,7 @@ uv pip install --python .venv/bin/python -e '.[controls]'
 .venv/bin/python scripts/run_eog_matched_controls.py --stage controls
 ```
 
-主对照复用已保存的SI-MSET窗口输出，不需要windows.npy、Torch或GPU。默认旧特征模式仅作探索性诊断，提取差异会记录在审计中；服务器有匹配EDF时可用prepare-features重提取，并启用matched_exploratory。功效随后通过power --controls-run更新，命令与前置条件见Plan。顺序不敏感编码器和同监督MLP尚不在此次代码范围内。
+第一阶段主对照复用已保存的SI-MSET窗口输出，不需要windows.npy、Torch或GPU。默认旧特征模式仅作探索性诊断，提取差异会记录在审计中；服务器有匹配EDF时可用prepare-features重提取，并启用matched_exploratory。功效随后通过power --controls-run更新，命令与前置条件见Plan。新增同监督模型使用上面的后续实验入口。
 
 ## 已完成的SI-MSET探索实验
 
