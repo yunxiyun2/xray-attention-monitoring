@@ -13,8 +13,22 @@
 - [当前方向与停止条件](docs/dual_factor/direction_lock.md)
 - [旧六指标补验报告](results/dual_factor_efa_closure_1202/report.md)
 
-现有SI-MSET运行仍是探索性结果；同校准轻量模型与顺序不敏感编码器对照尚未运行。
-本节点缺完整EOG张量缓存。下列代码与训练命令为已有实现说明，不能视为已完成新对照。
+现有SI-MSET运行仍是探索性结果。同校准轻量模型的CPU代码与本地旧特征诊断验收已完成；服务器匹配提取的比较与完整功效情景待运行。顺序不敏感编码器仍待实现／训练。本节点缺完整EOG张量缓存，但这不阻塞固定预测的CPU主对照。
+
+## 2026-12-06：同校准主对照与配对设计敏感性
+
+- [执行SPEC](docs/superpowers/specs/2026-12-06-eog-matched-controls.md)
+- [服务器执行Plan](docs/superpowers/plans/2026-12-06-eog-matched-controls-plan.md)
+- [配置](configs/eog_matched_controls.yaml)
+
+```bash
+uv pip install --python .venv/bin/python -e '.[controls]'
+.venv/bin/python scripts/run_eog_matched_controls.py --stage audit
+.venv/bin/python scripts/run_eog_matched_controls.py --stage preflight-power
+.venv/bin/python scripts/run_eog_matched_controls.py --stage controls
+```
+
+主对照复用已保存的SI-MSET窗口输出，不需要windows.npy、Torch或GPU。默认旧特征模式仅作探索性诊断，提取差异会记录在审计中；服务器有匹配EDF时可用prepare-features重提取，并启用matched_exploratory。功效随后通过power --controls-run更新，命令与前置条件见Plan。顺序不敏感编码器和同监督MLP尚不在此次代码范围内。
 
 ## 已完成的SI-MSET探索实验
 

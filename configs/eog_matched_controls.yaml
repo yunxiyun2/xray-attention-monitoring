@@ -1,0 +1,36 @@
+protocol: eog-matched-controls-2026-12-06
+study_scope: exploratory_fixed_predictions
+inputs:
+  deep_run: results/eog_si_mset_v1_2/20261121T103544Z-2de47193
+  feature_matrix: results/dual_factor_efa_v6/20261115T142308Z-fd3e4386/indicator_matrix.csv
+  metadata: results/eog_si_mset/cache_v1/metadata.csv
+  cache_manifest: results/eog_si_mset/cache_v1/manifest.json
+  feature_manifest: null
+  power_proxy: results/dual_factor_predictive_v7/20261121T042129Z-70784213/fold_predictions.csv
+data:
+  feature_mode: legacy_diagnostic
+  grid_bins: 5
+  min_calibration_windows: 20
+models:
+  regularization_c: 1.0
+  max_iter: 2000
+  seed: 2026120601
+  sample_weight: equal_subject_state
+evaluation:
+  calibrations: [raw, rank, center]
+  primary_calibration: rank
+  primary_baseline: six_lr
+  min_delta_auc: 0.05
+  ci_level: 0.95
+  bootstrap_iterations: 2000
+  seed: 2026120602
+power:
+  seed: 2026120603
+  simulations: 1000
+  bootstrap_iterations: 500
+  sample_sizes: [10, 20, 30]
+  baseline_aucs: [0.70, 0.80]
+  target_deltas: [0.0, 0.05, 0.10]
+  correlation_scales: [0.5, 1.0]
+output:
+  root: results/eog_matched_controls
