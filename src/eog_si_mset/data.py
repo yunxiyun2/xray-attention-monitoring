@@ -256,6 +256,7 @@ def load_cache(cache_dir):
     if missing:
         raise ValueError(f"Missing metadata columns: {sorted(missing)}")
     metadata["subject"] = metadata["subject"].astype(str)
+    metadata["test"] = metadata["test"].astype(str)
     metadata["state"] = metadata["state"].astype(str)
     return windows, metadata
 

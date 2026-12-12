@@ -1,0 +1,10 @@
+model,calibration,auc
+full,raw,0.72
+full,rank,0.87
+full,center,0.86
+pointwise,raw,0.72
+pointwise,rank,0.85
+pointwise,center,0.79
+six_mlp,raw,0.56
+six_mlp,rank,0.72
+six_mlp,center,0.64

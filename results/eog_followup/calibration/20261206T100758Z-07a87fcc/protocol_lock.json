@@ -1,0 +1,38 @@
+{
+  "config": {
+    "protocol": "eog-followup-2026-12-06",
+    "base_config": "configs/eog_si_mset_v1_2.yaml",
+    "controls_config": "configs/eog_matched_controls.yaml",
+    "output_root": "results/eog_followup",
+    "models": [
+      "full",
+      "six_mlp",
+      "pointwise"
+    ],
+    "noise_std": 0.0,
+    "device": "cuda",
+    "bootstrap_iterations": 2000,
+    "evaluation_seed": 2026120604,
+    "min_delta_auc": 0.05,
+    "calibration": {
+      "sizes": [
+        10,
+        20,
+        40
+      ],
+      "drowsy_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "repeats": 100,
+      "seed": 2026120605,
+      "evaluation_every": 2
+    }
+  },
+  "input_sha256": "43aa1c0cc2fe5ccf704edb16406495d8aedee58779c9cb41e301f24b79024621",
+  "source_sha256": "7353dca7069fb7f9addb4cad58ba15054e01f9a1ffceadf87d097d44117f8841",
+  "smoke_test": false,
+  "scope": "offline calibration sampling sensitivity; labels only construct composition stress tests",
+  "rank_reference_rule": "mid-ECDF; full batch baseline uses historical pandas percent rank"
+}

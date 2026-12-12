@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "smoke_test": false,
+  "n_not_estimable": 600,
+  "warning": "Repeat quantiles are sampling sensitivity ranges, not subject-population confidence intervals",
+  "causal_or_realtime_validation": false
+}

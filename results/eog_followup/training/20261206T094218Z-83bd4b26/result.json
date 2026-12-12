@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "scope": "exploratory; previously observed cohort; fixed-model conditional bootstrap",
+  "both_primary_gates_pass": false,
+  "n_primary_contrasts": 2,
+  "independent_confirmation": false
+}

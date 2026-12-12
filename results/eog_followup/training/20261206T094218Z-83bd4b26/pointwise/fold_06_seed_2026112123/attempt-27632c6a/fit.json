@@ -1,0 +1,26 @@
+{
+  "parameters": 298475,
+  "train_indices_sha256": "dfbf679537f1d731c784ff3ee5b5fcd322a3ca3535db6f00c7ae385ce01ed68d",
+  "scaler_mean": null,
+  "scaler_scale": null,
+  "split": {
+    "train": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "validation": [
+      "7"
+    ],
+    "test": [
+      "5"
+    ]
+  },
+  "best_epoch": 9,
+  "best_validation_loss": 0.40582966804504395
+}

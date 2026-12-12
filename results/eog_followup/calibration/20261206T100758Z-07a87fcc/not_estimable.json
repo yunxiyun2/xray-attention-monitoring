@@ -1,0 +1,3602 @@
+[
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 0,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 1,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 2,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 3,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 4,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 5,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 6,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 7,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 8,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 9,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 10,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 11,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 12,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 13,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 14,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 15,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 16,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 17,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 18,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 19,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 20,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 21,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 22,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 23,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 24,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 25,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 26,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 27,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 28,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 29,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 30,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 31,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 32,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 33,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 34,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 35,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 36,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 37,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 38,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 39,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 40,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 41,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 42,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 43,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 44,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 45,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 46,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 47,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 48,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 49,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 50,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 51,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 52,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 53,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 54,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 55,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 56,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 57,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 58,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 59,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 60,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 61,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 62,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 63,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 64,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 65,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 66,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 67,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 68,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 69,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 70,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 71,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 72,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 73,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 74,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 75,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 76,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 77,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 78,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 79,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 80,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 81,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 82,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 83,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 84,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 85,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 86,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 87,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 88,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 89,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 90,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 91,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 92,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 93,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 94,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 95,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 96,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 97,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 98,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.25",
+    "repeat": 99,
+    "reason": "Subject 1, label 0: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 0,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 1,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 2,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 3,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 4,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 5,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 6,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 7,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 8,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 9,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 10,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 11,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 12,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 13,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 14,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 15,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 16,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 17,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 18,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 19,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 20,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 21,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 22,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 23,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 24,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 25,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 26,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 27,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 28,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 29,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 30,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 31,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 32,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 33,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 34,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 35,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 36,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 37,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 38,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 39,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 40,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 41,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 42,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 43,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 44,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 45,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 46,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 47,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 48,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 49,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 50,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 51,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 52,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 53,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 54,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 55,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 56,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 57,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 58,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 59,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 60,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 61,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 62,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 63,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 64,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 65,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 66,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 67,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 68,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 69,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 70,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 71,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 72,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 73,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 74,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 75,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 76,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 77,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 78,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 79,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 80,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 81,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 82,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 83,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 84,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 85,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 86,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 87,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 88,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 89,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 90,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 91,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 92,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 93,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 94,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 95,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 96,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 97,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 98,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n20_drowsy0.75",
+    "repeat": 99,
+    "reason": "Subject 10, label 1: 10 reference windows < 15",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 0,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 1,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 2,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 3,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 4,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 5,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 6,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 7,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 8,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 9,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 10,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 11,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 12,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 13,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 14,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 15,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 16,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 17,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 18,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 19,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 20,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 21,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 22,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 23,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 24,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 25,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 26,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 27,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 28,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 29,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 30,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 31,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 32,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 33,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 34,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 35,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 36,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 37,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 38,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 39,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 40,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 41,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 42,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 43,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 44,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 45,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 46,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 47,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 48,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 49,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 50,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 51,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 52,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 53,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 54,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 55,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 56,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 57,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 58,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 59,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 60,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 61,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 62,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 63,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 64,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 65,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 66,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 67,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 68,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 69,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 70,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 71,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 72,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 73,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 74,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 75,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 76,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 77,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 78,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 79,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 80,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 81,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 82,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 83,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 84,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 85,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 86,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 87,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 88,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 89,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 90,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 91,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 92,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 93,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 94,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 95,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 96,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 97,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 98,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "natural_n40",
+    "repeat": 99,
+    "reason": "Subject 1: 30 available reference windows < 40",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 0,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 1,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 2,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 3,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 4,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 5,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 6,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 7,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 8,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 9,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 10,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 11,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 12,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 13,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 14,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 15,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 16,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 17,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 18,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 19,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 20,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 21,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 22,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 23,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 24,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 25,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 26,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 27,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 28,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 29,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 30,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 31,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 32,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 33,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 34,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 35,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 36,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 37,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 38,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 39,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 40,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 41,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 42,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 43,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 44,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 45,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 46,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 47,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 48,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 49,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 50,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 51,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 52,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 53,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 54,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 55,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 56,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 57,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 58,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 59,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 60,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 61,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 62,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 63,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 64,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 65,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 66,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 67,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 68,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 69,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 70,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 71,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 72,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 73,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 74,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 75,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 76,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 77,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 78,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 79,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 80,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 81,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 82,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 83,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 84,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 85,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 86,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 87,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 88,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 89,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 90,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 91,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 92,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 93,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 94,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 95,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 96,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 97,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 98,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.25",
+    "repeat": 99,
+    "reason": "Subject 1, label 0: 10 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 0,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 1,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 2,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 3,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 4,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 5,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 6,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 7,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 8,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 9,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 10,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 11,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 12,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 13,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 14,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 15,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 16,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 17,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 18,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 19,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 20,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 21,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 22,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 23,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 24,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 25,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 26,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 27,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 28,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 29,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 30,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 31,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 32,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 33,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 34,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 35,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 36,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 37,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 38,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 39,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 40,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 41,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 42,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 43,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 44,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 45,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 46,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 47,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 48,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 49,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 50,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 51,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 52,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 53,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 54,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 55,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 56,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 57,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 58,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 59,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 60,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 61,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 62,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 63,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 64,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 65,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 66,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 67,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 68,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 69,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 70,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 71,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 72,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 73,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 74,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 75,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 76,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 77,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 78,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 79,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 80,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 81,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 82,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 83,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 84,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 85,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 86,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 87,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 88,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 89,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 90,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 91,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 92,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 93,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 94,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 95,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 96,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 97,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 98,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.5",
+    "repeat": 99,
+    "reason": "Subject 1, label 0: 10 reference windows < 20",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 0,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 1,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 2,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 3,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 4,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 5,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 6,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 7,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 8,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 9,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 10,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 11,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 12,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 13,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 14,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 15,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 16,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 17,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 18,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 19,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 20,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 21,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 22,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 23,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 24,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 25,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 26,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 27,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 28,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 29,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 30,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 31,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 32,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 33,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 34,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 35,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 36,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 37,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 38,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 39,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 40,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 41,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 42,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 43,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 44,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 45,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 46,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 47,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 48,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 49,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 50,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 51,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 52,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 53,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 54,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 55,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 56,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 57,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 58,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 59,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 60,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 61,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 62,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 63,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 64,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 65,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 66,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 67,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 68,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 69,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 70,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 71,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 72,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 73,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 74,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 75,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 76,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 77,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 78,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 79,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 80,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 81,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 82,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 83,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 84,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 85,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 86,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 87,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 88,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 89,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 90,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 91,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 92,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 93,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 94,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 95,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 96,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 97,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 98,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  },
+  {
+    "condition": "n40_drowsy0.75",
+    "repeat": 99,
+    "reason": "Subject 1, label 1: 20 reference windows < 30",
+    "status": "not_estimable"
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "protocol": "eog-followup-2026-12-06",
+  "config": {
+    "protocol": "eog-followup-2026-12-06",
+    "base_config": "configs/eog_si_mset_v1_2.yaml",
+    "controls_config": "configs/eog_matched_controls.yaml",
+    "output_root": "results/eog_followup",
+    "models": [
+      "full",
+      "six_mlp",
+      "pointwise"
+    ],
+    "noise_std": 0.0,
+    "device": "cuda",
+    "bootstrap_iterations": 2000,
+    "evaluation_seed": 2026120604,
+    "min_delta_auc": 0.05,
+    "calibration": {
+      "sizes": [
+        10,
+        20,
+        40
+      ],
+      "drowsy_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "repeats": 100,
+      "seed": 2026120605,
+      "evaluation_every": 2
+    }
+  },
+  "controls_config": {
+    "protocol": "eog-matched-controls-2026-12-06",
+    "study_scope": "exploratory_fixed_predictions",
+    "inputs": {
+      "deep_run": "results/eog_si_mset_v1_2/20261121T103544Z-2de47193",
+      "feature_matrix": "results/eog_matched_controls/features/20261206T093941Z-7a7c3615/indicator_matrix.csv",
+      "metadata": "results/eog_si_mset/cache_v1/metadata.csv",
+      "cache_manifest": "results/eog_si_mset/cache_v1/manifest.json",
+      "feature_manifest": "results/eog_matched_controls/features/20261206T093941Z-7a7c3615/manifest.json",
+      "power_proxy": "results/dual_factor_predictive_v7/20261121T042129Z-70784213/fold_predictions.csv"
+    },
+    "data": {
+      "feature_mode": "matched_exploratory",
+      "grid_bins": 5,
+      "min_calibration_windows": 20
+    },
+    "models": {
+      "regularization_c": 1.0,
+      "max_iter": 2000,
+      "seed": 2026120601,
+      "sample_weight": "equal_subject_state"
+    },
+    "evaluation": {
+      "calibrations": [
+        "raw",
+        "rank",
+        "center"
+      ],
+      "primary_calibration": "rank",
+      "primary_baseline": "six_lr",
+      "min_delta_auc": 0.05,
+      "ci_level": 0.95,
+      "bootstrap_iterations": 2000,
+      "seed": 2026120602
+    },
+    "power": {
+      "seed": 2026120603,
+      "simulations": 1000,
+      "bootstrap_iterations": 500,
+      "sample_sizes": [
+        10,
+        20,
+        30
+      ],
+      "baseline_aucs": [
+        0.7,
+        0.8
+      ],
+      "target_deltas": [
+        0.0,
+        0.05,
+        0.1
+      ],
+      "correlation_scales": [
+        0.5,
+        1.0
+      ]
+    },
+    "output": {
+      "root": "results/eog_matched_controls"
+    }
+  },
+  "models": [
+    "full",
+    "six_mlp",
+    "pointwise"
+  ],
+  "smoke_test": false,
+  "files": {
+    "src/eog_controls/__init__.py": "c60808c9ad56772bd4de17c153a89fd21adbe0dee444564a4bb5e540d271a36f",
+    "src/eog_controls/calibration_sensitivity.py": "7353dca7069fb7f9addb4cad58ba15054e01f9a1ffceadf87d097d44117f8841",
+    "src/eog_controls/data.py": "0ffb9748921a161f437ba653a8d62a341af12cffc30b97fa8ee02069717e05b8",
+    "src/eog_controls/encoders.py": "12503732cf33f8533ce4609354d98f0b6ccc520719a34074137f54e67d13e314",
+    "src/eog_controls/features.py": "37a7f155dc62560a48576fd0f289191421359ee928b3426ddf65cc7863853974",
+    "src/eog_controls/followup.py": "0253c3b2f963cae3b924223a606a41954919d0ddd9d8ca41bac8da7a3177b359",
+    "src/eog_controls/models.py": "2e055b3b49139735a6dec6593a90b98df9224f1c3f9bbffc7603ad895ebd14c6",
+    "src/eog_controls/runner.py": "9caeb521084ab193a4204f0ba12720b9d760e9e02a08acf7ab49fc4d27717b42",
+    "src/eog_controls/statistics.py": "17cebb72e055d2a9c1ed0ba023f97ed05abf04cf27b58d8c1c1b968be3fbd6ab",
+    "src/eog_si_mset/__init__.py": "2cc73c9061cc43acacbfabec96aecb3641001c3979de73c52e4199dc2b1ecd56",
+    "src/eog_si_mset/config.py": "8df2b607a06898fc9dbc55a25e6cdc17340587d250602c69d82757e6c83bd7b4",
+    "src/eog_si_mset/data.py": "0b629e4dd51dcb038a68c30fa9f26564eebcaa75b924702793ffbd31c97e332c",
+    "src/eog_si_mset/model.py": "d9a5e2973c97c2114007a8f4dd0db2fb2d430ce03ab6e2017eb081c97582bd72",
+    "src/eog_si_mset/protocol.py": "dbe1158f9e8c4c3ac94119549d101c9472a9bf33e88ced702e2e52008eef864f",
+    "src/eog_si_mset/train.py": "ade14e386de0b19e64214b71bec535e73908c180f776be86f8d6d7f06ef048e7",
+    "src/dual_factor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/dual_factor/config.py": "9c1e6f46fb13ba82292ef05af4224b295d4fc9d1efce3ff5fc14afd6ea1440b0",
+    "src/dual_factor/config_v6.py": "129b569bf5d821b349a27dfa37ff1f52ccc2e71c7306b26b37f5df0c97bb452f",
+    "src/dual_factor/config_v7.py": "84b84046ff816e8e544a0447b78207c095c726066799d058fe0585b6500d490b",
+    "src/dual_factor/efa_closure.py": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5",
+    "src/dual_factor/efa_closure_report.py": "662636d3f1a271014ac74cfb5cda7a2dc20f93320432d10bf38f0bffe6d3ff8a",
+    "src/dual_factor/pipeline.py": "0debc0f0ac33c798ba4bbf5e242b2b01f6f4816a331390730ba5641568c58706",
+    "src/dual_factor/predictive_v7.py": "45d7335c48328d409c65a8d9ec9d4b499497bdaaa583765dc94752cbc49d0376",
+    "src/dual_factor/protocol.py": "371e4b5dd242020548d90dbd7b405d2882e0a80740f7534748d6eb05f2e3b781",
+    "src/dual_factor/protocol_v6.py": "e5d5049ab444f1477470eaea40f7d0c8ca9c7554b9350c67471a51431af6198c",
+    "src/dual_factor/protocol_v7.py": "6c4cc96d838347644f783b85e66f26c8161f192b1c8d1be5751f5b3d82022aff",
+    "src/dual_factor/run_manifest.py": "e0ed58b6894fc301a377cdb17b64b2b493f9d628bcc8a9ed8ecd4a3853069820",
+    "src/dual_factor/v5_pipeline.py": "ee6b6ef3d07145b3b4f24c19da226b8434ef9fc1e614dd75301ef86eecc48503",
+    "src/dual_factor/v6_pipeline.py": "fdb3e0c1239d86c4d1a11f84159adcb528ade857e99ef57f974841dfbc6bedef",
+    "docs/superpowers/specs/2026-12-06-eog-followup.md": "6901dd8a9300a265dd8e50790ec4b24310b14aa3a56d4d480232add7a18249b8",
+    "docs/superpowers/specs/2026-12-06-eog-matched-controls.md": "6d61dea521bec9053a9fd893ca355a8044b359bc31e991473b68dca76d3198e2",
+    "scripts/run_eog_followup.py": "3538287e4b77603699e699fa7c4ed4338b9092e82d3cb86f81f86365068c6978",
+    "configs/eog_si_mset_v1_2.yaml": "d8b920784f61de0978406d5206665cbd706370742d570f7fae85d755c7e8ca24",
+    "results/eog_si_mset/cache_v1/metadata.csv": "1bfaf4cc4d0e26f8453f2c01933a307911f0d46300cc8ab30a261569f2abbc95",
+    "results/eog_si_mset/cache_v1/manifest.json": "0123a31df2028952cc6d40ec26645f4235d7c74cf659a564211d967c87216f81",
+    "results/eog_matched_controls/features/20261206T093941Z-7a7c3615/indicator_matrix.csv": "054c4fc5f0e7544b6d790409391215d633df1300dfce0e5b8c55db3524e4013a",
+    "results/eog_matched_controls/features/20261206T093941Z-7a7c3615/manifest.json": "9ff276b524a6b3a8e71878aa1a4370e374b02399b5aad935fd6acb1252b28205",
+    "results/eog_si_mset_v1_2/20261121T103544Z-2de47193/config_used.yaml": "cbd9597f035407d838d1b3f4a7448d28764c780c14d5a5e221cf4f9fdb1ad70e",
+    "results/eog_si_mset_v1_2/20261121T103544Z-2de47193/folds.csv": "8cbb8d4347730fe26c88721b392998a00b103a0687a9c19c7a71aebf024512f2",
+    "results/eog_si_mset_v1_2/20261121T103544Z-2de47193/window_predictions.csv": "cd2bf0066701830aab1cf4a2073c9b3788133453d45541f721bc8187b0d354de",
+    "results/eog_si_mset_v1_2/20261121T103544Z-2de47193/seed_predictions.csv": "68e64d4a9c934bd03e2170bb05589ff2d3edeaade2ef96a342e6c007f423576c"
+  }
+}

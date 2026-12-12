@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "'/bigdisk/dyx/xray-attention-monitoring/src/eog_controls/features.py' is not in the subpath of '' OR one path is relative and the other is absolute.",
+  "n_completed_windows": 2047
+}

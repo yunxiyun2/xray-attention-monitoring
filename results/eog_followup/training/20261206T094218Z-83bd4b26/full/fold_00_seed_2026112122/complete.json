@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "attempt-e4368e0a/fit.json": "e9997fe1f410b724b03ee4f0abb9145b291e8f984887c66fe6b141948586748b",
+    "attempt-e4368e0a/fold_00_seed_2026112122_subject_1.pt": "33cbf7b7734c29cdbfa456e5cd84a5bda51fa5568c9288c01bfd33f0b9bcb429",
+    "attempt-e4368e0a/history.csv": "44287ac05ef74370a6ed15d0e91e889599b2fc583dc776853a2392051cd6c928",
+    "attempt-e4368e0a/predictions.csv": "afc5ddceb2ebcd27833f577cf5bfc557de4eeb0ea65caa60e13c6258a69834cf"
+  },
+  "predictions": "attempt-e4368e0a/predictions.csv"
+}
