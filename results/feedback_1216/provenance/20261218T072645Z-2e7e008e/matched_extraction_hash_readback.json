@@ -1,0 +1,26 @@
+[
+  {
+    "path": "src/dual_factor/data/preprocess.py",
+    "extraction_sha256": "eadd103b182d3b3fba34d993d49f21c5a4b82d96b0b9809bfbb57d5d78998d1b",
+    "current_sha256": "eadd103b182d3b3fba34d993d49f21c5a4b82d96b0b9809bfbb57d5d78998d1b",
+    "matches_extraction": true
+  },
+  {
+    "path": "src/dual_factor/features/event_detection.py",
+    "extraction_sha256": "59c02ba2965e4731e064610060e1c439c4951c43c593adf23afe27b89a31e96b",
+    "current_sha256": "59c02ba2965e4731e064610060e1c439c4951c43c593adf23afe27b89a31e96b",
+    "matches_extraction": true
+  },
+  {
+    "path": "src/dual_factor/features/indicators.py",
+    "extraction_sha256": "59cb664e2d87050e912efc9ea534b2a612252ae480e832de612c1fa6a62ab489",
+    "current_sha256": "59cb664e2d87050e912efc9ea534b2a612252ae480e832de612c1fa6a62ab489",
+    "matches_extraction": true
+  },
+  {
+    "path": "src/eog_controls/features.py",
+    "extraction_sha256": "37a7f155dc62560a48576fd0f289191421359ee928b3426ddf65cc7863853974",
+    "current_sha256": "37a7f155dc62560a48576fd0f289191421359ee928b3426ddf65cc7863853974",
+    "matches_extraction": true
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "columns": [
+    "FD",
+    "PSV",
+    "SE",
+    "GTE"
+  ],
+  "fit": {
+    "factors": 2,
+    "estimator": "bounded_uls",
+    "optimization": {
+      "success": true,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "iterations": 12,
+      "uniqueness_parameters": [
+        0.5575704941381118,
+        0.9284128540649895,
+        0.11926734805017576,
+        0.06839371113032731
+      ],
+      "optimizer_boundary": false
+    },
+    "proper": true,
+    "near_boundary": false,
+    "loadings": [
+      [
+        0.05780965141162332,
+        -0.6725522837178974
+      ],
+      [
+        -0.02378261489874884,
+        -0.2624809468499206
+      ],
+      [
+        0.927101670362417,
+        0.05692418739034908
+      ],
+      [
+        0.9734874544400595,
+        -0.05899815811931793
+      ]
+    ],
+    "phi": [
+      [
+        1.0,
+        0.1702526169490482
+      ],
+      [
+        0.1702526169490482,
+        0.9999999999999999
+      ]
+    ],
+    "structure": [
+      [
+        -0.05669413492640745,
+        -0.6627100392801563
+      ],
+      [
+        -0.06847068299921186,
+        -0.266529999274324
+      ],
+      [
+        0.9367931622333219,
+        0.2147656729473844
+      ],
+      [
+        0.9634428636250718,
+        0.10674062856616952
+      ]
+    ],
+    "communalities": [
+      0.44242968218346745,
+      0.0715874584590578,
+      0.8807278669024747,
+      0.9316020403269103
+    ],
+    "implied_uniquenesses": [
+      0.5575703178165325,
+      0.9284125415409422,
+      0.11927213309752527,
+      0.0683979596730897
+    ],
+    "common_variance": 0.5815867619679775,
+    "offdiag_rmsr": 2.1672671865559994e-06,
+    "offdiag_max_residual": 4.510200227403338e-06,
+    "degrees_of_freedom": -1.0
+  },
+  "interpretation": "Four indicators/two free EFA factors have negative df; not an identified alternative or comparable six-indicator baseline"
+}

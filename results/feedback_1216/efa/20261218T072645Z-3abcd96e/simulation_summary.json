@@ -1,0 +1,62 @@
+[
+  {
+    "scenario": "ideal_4_2",
+    "n_subjects": 14,
+    "simulations": 200,
+    "inner_bootstrap_iterations": 100,
+    "generator": {
+      "name": "ideal_4_2",
+      "loading": 0.82,
+      "entropy_loading": 0.82,
+      "factor_correlation": 0.25,
+      "ar1": 0.0,
+      "empirical_marginals": false
+    },
+    "mean_SE_GTE_r": 0.6686362085857129,
+    "proper_probability": 1.0,
+    "proper_mc_ci": [
+      0.9811546736227335,
+      1.0
+    ],
+    "joint_pass_probability": 0.48,
+    "joint_pass_mc_ci": [
+      0.411791663783233,
+      0.5489621492718576
+    ],
+    "C5_pass_probability": 0.0,
+    "C5_pass_mc_ci": [
+      1.734723475976807e-18,
+      0.018845326377266575
+    ]
+  },
+  {
+    "scenario": "redundant_entropy_4_2",
+    "n_subjects": 14,
+    "simulations": 200,
+    "inner_bootstrap_iterations": 100,
+    "generator": {
+      "name": "redundant_entropy_4_2",
+      "loading": 0.82,
+      "entropy_loading": 0.962,
+      "factor_correlation": 0.25,
+      "ar1": 0.5,
+      "empirical_marginals": true
+    },
+    "mean_SE_GTE_r": 0.9097221446967992,
+    "proper_probability": 1.0,
+    "proper_mc_ci": [
+      0.9811546736227335,
+      1.0
+    ],
+    "joint_pass_probability": 0.53,
+    "joint_pass_mc_ci": [
+      0.4609168291500183,
+      0.5979524512673458
+    ],
+    "C5_pass_probability": 0.0,
+    "C5_pass_mc_ci": [
+      1.734723475976807e-18,
+      0.018845326377266575
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "stage": "training_checks",
+  "checks": [
+    {
+      "test": "overfit_real_six_mlp",
+      "step": 21,
+      "binary_loss": 0.0050784214399755,
+      "accuracy": 1.0,
+      "pass": true
+    },
+    {
+      "test": "overfit_real_full",
+      "step": 21,
+      "binary_loss": 0.0034480011090636253,
+      "accuracy": 1.0,
+      "pass": true
+    },
+    {
+      "test": "overfit_real_pointwise",
+      "step": 41,
+      "binary_loss": 0.0052704415284097195,
+      "accuracy": 1.0,
+      "pass": true
+    },
+    {
+      "test": "positive_distribution_full",
+      "test_auc": 0.990234375,
+      "test_accuracy": 0.828125,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.000299161474686116,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_distribution_pointwise",
+      "test_auc": 1.0,
+      "test_accuracy": 1.0,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.0002674548595678061,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_temporal_full",
+      "test_auc": 1.0,
+      "test_accuracy": 1.0,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.0002665783395059407,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_temporal_pointwise",
+      "test_auc": 0.5009765625,
+      "test_accuracy": 0.5,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.6933863162994385,
+        "accuracy": 0.5
+      },
+      "paired_permutation_max_logit_difference": 1.4156103134155273e-07,
+      "expected_behavior": "Chance AUC; same multiset of all 3 channel vectors under reversal"
+    }
+  ],
+  "not_real_pipeline_positive_control": true,
+  "limitations": [
+    "Synthetic tests omit raw filtering/event extraction/resampling and real subject heterogeneity",
+    "Synthetic length may differ from real 3840 samples; architecture and loss implementation reused",
+    "Single diagnostic seed, no validation tuning; held-out independent synthetic draws",
+    "BCE-only tests do not verify joint production objectives or real generalization",
+    "Pointwise invariance is with all 3 precomputed channels permuted together; velocity contains local temporal information"
+  ]
+}

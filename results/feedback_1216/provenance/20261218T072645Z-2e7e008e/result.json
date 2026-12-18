@@ -1,0 +1,12 @@
+{
+  "stage": "provenance",
+  "completed_tasks": 90,
+  "checkpoint_references": 90,
+  "missing_checkpoints": 0,
+  "present_artifact_hash_mismatches": [],
+  "tensor_present": true,
+  "tensor_hash_matches": true,
+  "historical_preprocessing_only_hash_available": false,
+  "interpretation": "Current hashes establish current snapshot only; cannot backfill historical cache provenance",
+  "server_action": "Restore .pt and windows.npy from authorized server, verify exact saved hashes; no retraining to impersonate missing originals"
+}
