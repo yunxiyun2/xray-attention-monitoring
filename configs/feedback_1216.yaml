@@ -1,0 +1,18 @@
+protocol: feedback-1216-2026-12-18
+followup_run: results/eog_followup/training/20261206T094218Z-83bd4b26
+efa_run: results/dual_factor_efa_closure_1202
+output_root: results/feedback_1216
+bootstrap_iterations: 2000
+seed: 2026121801
+power:
+  simulations: 1000
+  bootstrap_iterations: 500
+  sample_sizes: [10, 20, 30, 50, 80]
+  target_deltas: [0.0, 0.05, 0.10]
+  correlation_scales: [0.5, 1.0]
+efa:
+  simulations: 200
+  bootstrap_iterations: 100
+  scenarios:
+    - {name: ideal_4_2, loading: 0.82, entropy_loading: 0.82, factor_correlation: 0.25, ar1: 0.0, empirical_marginals: false}
+    - {name: redundant_entropy_4_2, loading: 0.82, entropy_loading: 0.962, factor_correlation: 0.25, ar1: 0.5, empirical_marginals: true}

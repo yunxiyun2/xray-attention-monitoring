@@ -1,0 +1,315 @@
+[
+  {
+    "deep_auc": 0.72,
+    "baseline_auc": 0.56,
+    "delta_auc": 0.15999999999999992,
+    "deep_ci": [
+      0.52,
+      0.91
+    ],
+    "baseline_ci": [
+      0.34,
+      0.79
+    ],
+    "delta_ci": [
+      -0.010000000000000009,
+      0.37999999999999995
+    ],
+    "delta_ci_width": 0.38999999999999996,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_mlp",
+    "calibration": "raw"
+  },
+  {
+    "deep_auc": 0.87,
+    "baseline_auc": 0.72,
+    "delta_auc": 0.15000000000000002,
+    "deep_ci": [
+      0.6,
+      1.0
+    ],
+    "baseline_ci": [
+      0.39,
+      0.96
+    ],
+    "delta_ci": [
+      -0.010000000000000009,
+      0.4
+    ],
+    "delta_ci_width": 0.41000000000000003,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_mlp",
+    "calibration": "rank",
+    "p_one_sided_exact_method_swap": 0.1015625,
+    "method_swap_count": 1024,
+    "p_holm_original_two_comparisons": 0.203125,
+    "p_holm_extended_three_comparisons": 0.3046875
+  },
+  {
+    "deep_auc": 0.86,
+    "baseline_auc": 0.64,
+    "delta_auc": 0.21999999999999997,
+    "deep_ci": [
+      0.57,
+      1.0
+    ],
+    "baseline_ci": [
+      0.32,
+      0.96
+    ],
+    "delta_ci": [
+      0.0,
+      0.49
+    ],
+    "delta_ci_width": 0.49,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_mlp",
+    "calibration": "center"
+  },
+  {
+    "deep_auc": 0.72,
+    "baseline_auc": 0.72,
+    "delta_auc": 0.0,
+    "deep_ci": [
+      0.52,
+      0.91
+    ],
+    "baseline_ci": [
+      0.51,
+      0.92
+    ],
+    "delta_ci": [
+      -0.2,
+      0.20999999999999996
+    ],
+    "delta_ci_width": 0.41,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "pointwise",
+    "calibration": "raw"
+  },
+  {
+    "deep_auc": 0.87,
+    "baseline_auc": 0.85,
+    "delta_auc": 0.020000000000000018,
+    "deep_ci": [
+      0.6,
+      1.0
+    ],
+    "baseline_ci": [
+      0.6,
+      1.0
+    ],
+    "delta_ci": [
+      -0.18000000000000005,
+      0.26
+    ],
+    "delta_ci_width": 0.44000000000000006,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "pointwise",
+    "calibration": "rank",
+    "p_one_sided_exact_method_swap": 0.453125,
+    "method_swap_count": 1024,
+    "p_holm_original_two_comparisons": 0.453125,
+    "p_holm_extended_three_comparisons": 0.453125
+  },
+  {
+    "deep_auc": 0.86,
+    "baseline_auc": 0.79,
+    "delta_auc": 0.06999999999999995,
+    "deep_ci": [
+      0.57,
+      1.0
+    ],
+    "baseline_ci": [
+      0.5,
+      1.0
+    ],
+    "delta_ci": [
+      -0.15000000000000002,
+      0.32999999999999996
+    ],
+    "delta_ci_width": 0.48,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "pointwise",
+    "calibration": "center"
+  },
+  {
+    "deep_auc": 0.72,
+    "baseline_auc": 0.57,
+    "delta_auc": 0.15000000000000002,
+    "deep_ci": [
+      0.52,
+      0.91
+    ],
+    "baseline_ci": [
+      0.44,
+      0.72
+    ],
+    "delta_ci": [
+      -0.08000000000000007,
+      0.36999999999999994
+    ],
+    "delta_ci_width": 0.45,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_lr",
+    "calibration": "raw"
+  },
+  {
+    "deep_auc": 0.87,
+    "baseline_auc": 0.7,
+    "delta_auc": 0.17000000000000004,
+    "deep_ci": [
+      0.6,
+      1.0
+    ],
+    "baseline_ci": [
+      0.36,
+      0.9502499999999986
+    ],
+    "delta_ci": [
+      -0.17000000000000004,
+      0.5302499999999987
+    ],
+    "delta_ci_width": 0.7002499999999987,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_lr",
+    "calibration": "rank",
+    "p_one_sided_exact_method_swap": 0.16796875,
+    "method_swap_count": 1024,
+    "p_holm_extended_three_comparisons": 0.3359375
+  },
+  {
+    "deep_auc": 0.86,
+    "baseline_auc": 0.71,
+    "delta_auc": 0.15000000000000002,
+    "deep_ci": [
+      0.57,
+      1.0
+    ],
+    "baseline_ci": [
+      0.36,
+      0.94
+    ],
+    "delta_ci": [
+      -0.24,
+      0.58
+    ],
+    "delta_ci_width": 0.82,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": false,
+    "decision": "inconclusive",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "six_lr",
+    "calibration": "center"
+  },
+  {
+    "deep_auc": 0.72,
+    "baseline_auc": 0.41,
+    "delta_auc": 0.31,
+    "deep_ci": [
+      0.52,
+      0.91
+    ],
+    "baseline_ci": [
+      0.23,
+      0.63
+    ],
+    "delta_ci": [
+      0.14,
+      0.5
+    ],
+    "delta_ci_width": 0.36,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": true,
+    "decision": "incremental_supported_exploratory",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "global_lr",
+    "calibration": "raw"
+  },
+  {
+    "deep_auc": 0.87,
+    "baseline_auc": 0.43,
+    "delta_auc": 0.44,
+    "deep_ci": [
+      0.6,
+      1.0
+    ],
+    "baseline_ci": [
+      0.16,
+      0.83
+    ],
+    "delta_ci": [
+      0.14,
+      0.71
+    ],
+    "delta_ci_width": 0.57,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": true,
+    "decision": "incremental_supported_exploratory",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "global_lr",
+    "calibration": "rank",
+    "p_one_sided_exact_method_swap": 0.001953125,
+    "method_swap_count": 1024
+  },
+  {
+    "deep_auc": 0.86,
+    "baseline_auc": 0.39,
+    "delta_auc": 0.47,
+    "deep_ci": [
+      0.57,
+      1.0
+    ],
+    "baseline_ci": [
+      0.13975000000000046,
+      0.76
+    ],
+    "delta_ci": [
+      0.18000000000000005,
+      0.7102499999999987
+    ],
+    "delta_ci_width": 0.5302499999999987,
+    "n_subjects": 10,
+    "iterations": 2000,
+    "numeric_gate_pass": true,
+    "decision": "incremental_supported_exploratory",
+    "scope": "subject-case-mix uncertainty conditional on frozen fitted LOSO models; no refitting",
+    "baseline": "global_lr",
+    "calibration": "center"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "retrieved_date": "2026-12-18",
+  "provider": "Host fetch_web fallback after kcli research daemon dispatch failed",
+  "sources": [
+    {
+      "url": "https://2027.ijcai.org/",
+      "title": "IJCAI 2027",
+      "official_excerpts": [
+        "Abstract submission deadline: January 4, 2027",
+        "Full paper submission deadline: January 11, 2027",
+        "Notification of decisions: April 21, 2027",
+        "All deadlines are at 23:59 Anywhere on Earth (AoE, UTC−12)."
+      ],
+      "requirements_not_verified": ["page limit", "template", "double blind", "LLM disclosure", "submission portal"]
+    },
+    {
+      "url": "https://icml.cc/Conferences/2027",
+      "title": "2027 Conference",
+      "official_excerpts": [
+        "The ICML 2027 Call for Papers will be posted soon.",
+        "Abstract Submission Deadline: Jan 14 '27 (Anywhere on Earth)",
+        "Full Paper Submission Deadline: Jan 22 '27 (Anywhere on Earth)"
+      ],
+      "requirements_not_verified": ["exact submission time", "page limit", "template", "double blind", "LLM disclosure", "submission portal"]
+    }
+  ],
+  "institutional_requirement": "The February 16 submission target comes from the supplied teacher feedback; no official university regulation was verified.",
+  "ccf_catalog": "Venue categorization inherited as a planning constraint from feedback; current official CCF catalog version not independently verified."
+}

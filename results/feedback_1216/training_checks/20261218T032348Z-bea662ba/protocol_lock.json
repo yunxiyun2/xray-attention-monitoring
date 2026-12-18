@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "seed": 2026121805,
+  "steps": 400,
+  "synthetic_length": 256,
+  "scope": "Diagnostic supervised wiring; BCE only, no dropout/weight decay/noise/auxiliary objectives",
+  "source_sha256": {
+    "scripts/check_feedback_training.py": "b358d7f5686ce34cc4aba1e2549686e8c07cbb6d4ce0b6d6e24dc3b9f4a5ae28",
+    "src/eog_si_mset/model.py": "d9a5e2973c97c2114007a8f4dd0db2fb2d430ce03ab6e2017eb081c97582bd72",
+    "src/eog_si_mset/train.py": "ade14e386de0b19e64214b71bec535e73908c180f776be86f8d6d7f06ef048e7",
+    "src/eog_controls/encoders.py": "12503732cf33f8533ce4609354d98f0b6ccc520719a34074137f54e67d13e314"
+  }
+}

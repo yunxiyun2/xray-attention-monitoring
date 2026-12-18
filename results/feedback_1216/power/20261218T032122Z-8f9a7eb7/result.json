@@ -1,0 +1,16 @@
+{
+  "stage": "power",
+  "n_scenarios": 90,
+  "controls_run": "results/feedback_1216/controls/20261218T032108Z-ace12fb4",
+  "state_predictions_sha256": "fe7ebb948d992675dff4ba4726f07f2288604bf5635daec00f59af4d4dae5a82",
+  "scope": "Conditional Gaussian score-surrogate design sensitivity, not real-pipeline power",
+  "assumptions": [
+    "Covariance estimated from 10 previously viewed subjects, with Ledoit-Wolf shrinkage",
+    "Method-wise rank scores are bounded; Gaussian surrogate relaxes bounds",
+    "Targets imposed analytically with within-person diagonal AUC pairs included",
+    "Increasing n means independent new subjects under unchanged covariance, no retraining",
+    "Detection=95% CI lower bound >0; gate additionally requires point delta>=.05",
+    "No Holm-adjusted family power; conditional individual comparison only",
+    "delta=0 evaluates false-positive sensitivity; positive MC interval is not subject uncertainty"
+  ]
+}

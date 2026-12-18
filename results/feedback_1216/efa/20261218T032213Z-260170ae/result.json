@@ -1,0 +1,16 @@
+{
+  "stage": "efa",
+  "scope": "Conditional 14-subject structural recovery sensitivity; not exact power for observed indicators",
+  "n_simulations": 400,
+  "analytic_positive_control_pass": true,
+  "single_fit_vs_stability": "joint_pass is single-fit criteria; C5 is nested whole-person bootstrap stability",
+  "assumptions": [
+    "Gaussian factor generator uses known 4/2 signs and separable factors",
+    "Subject/record/window counts match the phase-0 template; no new empirical subjects",
+    "High-entropy scenario approximates SE/GTE dependence via .962 loadings, AR(1)=.5 and empirical marginals",
+    "Empirical quantile transformation changes Pearson factor structure; a copula sensitivity, not known linear 4/2 truth",
+    "Nested bootstrap B=100 differs from historical B=2000; C5 MC stability is preliminary",
+    "No null-calibrated factor-count test; recovery probability is not a test power or proof of nonexistence",
+    "Three-factor/six-indicator df=0; four-indicator/two-factor df=-1; low residual alone cannot select them"
+  ]
+}

@@ -1,0 +1,2342 @@
+[
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.041,
+    "positive_detection_mc_ci": [
+      0.030364971082098315,
+      0.0551479932076413
+    ],
+    "combined_gate_probability": 0.041,
+    "combined_gate_mc_ci": [
+      0.030364971082098315,
+      0.0551479932076413
+    ],
+    "two_sided_rejection_probability": 0.081,
+    "mean_estimated_delta": -0.002810000000000002,
+    "median_delta_ci_width": 0.5752499999999999,
+    "seed": 2026121901,
+    "baseline_gap": 0.7429625425786901,
+    "deep_gap": 0.644551064119689,
+    "expected_finite_delta": 0.0,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.042,
+    "positive_detection_mc_ci": [
+      0.031220885546165447,
+      0.056284425226603055
+    ],
+    "combined_gate_probability": 0.042,
+    "combined_gate_mc_ci": [
+      0.031220885546165447,
+      0.056284425226603055
+    ],
+    "two_sided_rejection_probability": 0.085,
+    "mean_estimated_delta": 0.0022,
+    "median_delta_ci_width": 0.5352499999999998,
+    "seed": 2026121902,
+    "baseline_gap": 0.7501763473254569,
+    "deep_gap": 0.6501596625020623,
+    "expected_finite_delta": -1.3322676295501878e-15,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.09,
+    "positive_detection_mc_ci": [
+      0.07379614931508309,
+      0.1093417926430721
+    ],
+    "combined_gate_probability": 0.09,
+    "combined_gate_mc_ci": [
+      0.07379614931508309,
+      0.1093417926430721
+    ],
+    "two_sided_rejection_probability": 0.11,
+    "mean_estimated_delta": 0.055819999999999995,
+    "median_delta_ci_width": 0.5604999999999996,
+    "seed": 2026121903,
+    "baseline_gap": 0.7429625425786901,
+    "deep_gap": 0.8171718031724219,
+    "expected_finite_delta": 0.05000000000000182,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.08,
+    "positive_detection_mc_ci": [
+      0.06474803809836388,
+      0.09846643902950242
+    ],
+    "combined_gate_probability": 0.08,
+    "combined_gate_mc_ci": [
+      0.06474803809836388,
+      0.09846643902950242
+    ],
+    "two_sided_rejection_probability": 0.095,
+    "mean_estimated_delta": 0.054729999999999994,
+    "median_delta_ci_width": 0.52,
+    "seed": 2026121904,
+    "baseline_gap": 0.7501763473254569,
+    "deep_gap": 0.8244812310566532,
+    "expected_finite_delta": 0.0499999999999976,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.137,
+    "positive_detection_mc_ci": [
+      0.11707313063299474,
+      0.1597050960275183
+    ],
+    "combined_gate_probability": 0.137,
+    "combined_gate_mc_ci": [
+      0.11707313063299474,
+      0.1597050960275183
+    ],
+    "two_sided_rejection_probability": 0.147,
+    "mean_estimated_delta": 0.0999,
+    "median_delta_ci_width": 0.54,
+    "seed": 2026121905,
+    "baseline_gap": 0.7429625425786901,
+    "deep_gap": 1.0125772821486498,
+    "expected_finite_delta": 0.1000000000000062,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.145,
+    "positive_detection_mc_ci": [
+      0.12453493622851891,
+      0.16818206229622523
+    ],
+    "combined_gate_probability": 0.145,
+    "combined_gate_mc_ci": [
+      0.12453493622851891,
+      0.16818206229622523
+    ],
+    "two_sided_rejection_probability": 0.15,
+    "mean_estimated_delta": 0.10144,
+    "median_delta_ci_width": 0.49524999999999975,
+    "seed": 2026121906,
+    "baseline_gap": 0.7501763473254569,
+    "deep_gap": 1.0219946735663612,
+    "expected_finite_delta": 0.10000000000000075,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.036,
+    "positive_detection_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "combined_gate_probability": 0.036,
+    "combined_gate_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "two_sided_rejection_probability": 0.069,
+    "mean_estimated_delta": 0.005397499999999999,
+    "median_delta_ci_width": 0.4164374999999999,
+    "seed": 2026121907,
+    "baseline_gap": 0.7379700128946356,
+    "deep_gap": 0.6408406394906775,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.033,
+    "positive_detection_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "combined_gate_probability": 0.033,
+    "combined_gate_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "two_sided_rejection_probability": 0.073,
+    "mean_estimated_delta": -0.0010249999999999977,
+    "median_delta_ci_width": 0.38512499999999994,
+    "seed": 2026121908,
+    "baseline_gap": 0.7415172636021857,
+    "deep_gap": 0.643605117525485,
+    "expected_finite_delta": 1.1102230246251565e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.066,
+    "positive_detection_mc_ci": [
+      0.05221235045948584,
+      0.08310927590597601
+    ],
+    "combined_gate_probability": 0.066,
+    "combined_gate_mc_ci": [
+      0.05221235045948584,
+      0.08310927590597601
+    ],
+    "two_sided_rejection_probability": 0.08,
+    "mean_estimated_delta": 0.0483625,
+    "median_delta_ci_width": 0.4064374999999999,
+    "seed": 2026121909,
+    "baseline_gap": 0.7379700128946356,
+    "deep_gap": 0.8124210106076595,
+    "expected_finite_delta": 0.05000000000000615,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.1,
+    "positive_detection_mc_ci": [
+      0.08290944359309571,
+      0.1201519631953484
+    ],
+    "combined_gate_probability": 0.1,
+    "combined_gate_mc_ci": [
+      0.08290944359309571,
+      0.1201519631953484
+    ],
+    "two_sided_rejection_probability": 0.112,
+    "mean_estimated_delta": 0.0513475,
+    "median_delta_ci_width": 0.3801249999999998,
+    "seed": 2026121910,
+    "baseline_gap": 0.7415172636021857,
+    "deep_gap": 0.8160266300040708,
+    "expected_finite_delta": 0.05000000000000271,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.216,
+    "positive_detection_mc_ci": [
+      0.19160700894892252,
+      0.24256658987087282
+    ],
+    "combined_gate_probability": 0.216,
+    "combined_gate_mc_ci": [
+      0.19160700894892252,
+      0.24256658987087282
+    ],
+    "two_sided_rejection_probability": 0.218,
+    "mean_estimated_delta": 0.10528749999999999,
+    "median_delta_ci_width": 0.3839999999999999,
+    "seed": 2026121911,
+    "baseline_gap": 0.7379700128946356,
+    "deep_gap": 1.006607477910623,
+    "expected_finite_delta": 0.10000000000000975,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.202,
+    "positive_detection_mc_ci": [
+      0.17827757825342377,
+      0.22800316980396712
+    ],
+    "combined_gate_probability": 0.202,
+    "combined_gate_mc_ci": [
+      0.17827757825342377,
+      0.22800316980396712
+    ],
+    "two_sided_rejection_probability": 0.207,
+    "mean_estimated_delta": 0.0972775,
+    "median_delta_ci_width": 0.3645937499999998,
+    "seed": 2026121912,
+    "baseline_gap": 0.7415172636021857,
+    "deep_gap": 1.0112582322185466,
+    "expected_finite_delta": 0.10000000000000742,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.03,
+    "positive_detection_mc_ci": [
+      0.0210937388288347,
+      0.042503414147587126
+    ],
+    "combined_gate_probability": 0.03,
+    "combined_gate_mc_ci": [
+      0.0210937388288347,
+      0.042503414147587126
+    ],
+    "two_sided_rejection_probability": 0.058,
+    "mean_estimated_delta": -0.0012988888888888872,
+    "median_delta_ci_width": 0.3362222222222221,
+    "seed": 2026121913,
+    "baseline_gap": 0.7363187704542361,
+    "deep_gap": 0.6396120175601137,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.03,
+    "positive_detection_mc_ci": [
+      0.0210937388288347,
+      0.042503414147587126
+    ],
+    "combined_gate_probability": 0.03,
+    "combined_gate_mc_ci": [
+      0.0210937388288347,
+      0.042503414147587126
+    ],
+    "two_sided_rejection_probability": 0.055,
+    "mean_estimated_delta": 0.0034900000000000005,
+    "median_delta_ci_width": 0.31590277777777775,
+    "seed": 2026121914,
+    "baseline_gap": 0.7386705218591331,
+    "deep_gap": 0.6414462511068595,
+    "expected_finite_delta": 2.220446049250313e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.098,
+    "positive_detection_mc_ci": [
+      0.08108201152335034,
+      0.11799470229903597
+    ],
+    "combined_gate_probability": 0.098,
+    "combined_gate_mc_ci": [
+      0.08108201152335034,
+      0.11799470229903597
+    ],
+    "two_sided_rejection_probability": 0.104,
+    "mean_estimated_delta": 0.05139333333333333,
+    "median_delta_ci_width": 0.32688888888888873,
+    "seed": 2026121915,
+    "baseline_gap": 0.7363187704542361,
+    "deep_gap": 0.8108469872152282,
+    "expected_finite_delta": 0.05000000000000815,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.116,
+    "positive_detection_mc_ci": [
+      0.09760567703963383,
+      0.13733327347727253
+    ],
+    "combined_gate_probability": 0.116,
+    "combined_gate_mc_ci": [
+      0.09760567703963383,
+      0.13733327347727253
+    ],
+    "two_sided_rejection_probability": 0.129,
+    "mean_estimated_delta": 0.05089666666666666,
+    "median_delta_ci_width": 0.3050833333333333,
+    "seed": 2026121916,
+    "baseline_gap": 0.7386705218591331,
+    "deep_gap": 0.8132399066489875,
+    "expected_finite_delta": 0.05000000000000515,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.251,
+    "positive_detection_mc_ci": [
+      0.22511381079019804,
+      0.27879191493560834
+    ],
+    "combined_gate_probability": 0.251,
+    "combined_gate_mc_ci": [
+      0.22511381079019804,
+      0.27879191493560834
+    ],
+    "two_sided_rejection_probability": 0.253,
+    "mean_estimated_delta": 0.09850999999999999,
+    "median_delta_ci_width": 0.31461111111111106,
+    "seed": 2026121917,
+    "baseline_gap": 0.7363187704542361,
+    "deep_gap": 1.0046279183109559,
+    "expected_finite_delta": 0.10000000000001119,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.281,
+    "positive_detection_mc_ci": [
+      0.25401977830646655,
+      0.3096563419102067
+    ],
+    "combined_gate_probability": 0.281,
+    "combined_gate_mc_ci": [
+      0.25401977830646655,
+      0.3096563419102067
+    ],
+    "two_sided_rejection_probability": 0.281,
+    "mean_estimated_delta": 0.1013177777777778,
+    "median_delta_ci_width": 0.29373611111111103,
+    "seed": 2026121918,
+    "baseline_gap": 0.7386705218591331,
+    "deep_gap": 1.0077155707941046,
+    "expected_finite_delta": 0.10000000000000941,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.033,
+    "positive_detection_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "combined_gate_probability": 0.033,
+    "combined_gate_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "two_sided_rejection_probability": 0.062,
+    "mean_estimated_delta": 0.0006476000000000001,
+    "median_delta_ci_width": 0.26340499999999994,
+    "seed": 2026121919,
+    "baseline_gap": 0.7350024020113763,
+    "deep_gap": 0.6386320508063771,
+    "expected_finite_delta": 0.0,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.028,
+    "positive_detection_mc_ci": [
+      0.019442276812770925,
+      0.04017018319759311
+    ],
+    "combined_gate_probability": 0.028,
+    "combined_gate_mc_ci": [
+      0.019442276812770925,
+      0.04017018319759311
+    ],
+    "two_sided_rejection_probability": 0.057,
+    "mean_estimated_delta": -0.0004920000000000006,
+    "median_delta_ci_width": 0.24372499999999997,
+    "seed": 2026121920,
+    "baseline_gap": 0.7364072105782355,
+    "deep_gap": 0.6397284110151049,
+    "expected_finite_delta": -2.220446049250313e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.133,
+    "positive_detection_mc_ci": [
+      0.11335116065727396,
+      0.15545768007112354
+    ],
+    "combined_gate_probability": 0.133,
+    "combined_gate_mc_ci": [
+      0.11335116065727396,
+      0.15545768007112354
+    ],
+    "two_sided_rejection_probability": 0.139,
+    "mean_estimated_delta": 0.049506,
+    "median_delta_ci_width": 0.2519499999999999,
+    "seed": 2026121921,
+    "baseline_gap": 0.7350024020113763,
+    "deep_gap": 0.8095912049638337,
+    "expected_finite_delta": 0.05000000000001026,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.143,
+    "positive_detection_mc_ci": [
+      0.12266731749770252,
+      0.16606498806098383
+    ],
+    "combined_gate_probability": 0.143,
+    "combined_gate_mc_ci": [
+      0.12266731749770252,
+      0.16606498806098383
+    ],
+    "two_sided_rejection_probability": 0.149,
+    "mean_estimated_delta": 0.050239599999999995,
+    "median_delta_ci_width": 0.23729999999999996,
+    "seed": 2026121922,
+    "baseline_gap": 0.7364072105782355,
+    "deep_gap": 0.8110217779408765,
+    "expected_finite_delta": 0.050000000000007705,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.361,
+    "positive_detection_mc_ci": [
+      0.3318160018268193,
+      0.391247837032165
+    ],
+    "combined_gate_probability": 0.361,
+    "combined_gate_mc_ci": [
+      0.3318160018268193,
+      0.391247837032165
+    ],
+    "two_sided_rejection_probability": 0.361,
+    "mean_estimated_delta": 0.0992372,
+    "median_delta_ci_width": 0.24359999999999984,
+    "seed": 2026121923,
+    "baseline_gap": 0.7350024020113763,
+    "deep_gap": 1.0030480111453368,
+    "expected_finite_delta": 0.10000000000001252,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.391,
+    "positive_detection_mc_ci": [
+      0.36122774950463854,
+      0.4216064838452125
+    ],
+    "combined_gate_probability": 0.391,
+    "combined_gate_mc_ci": [
+      0.36122774950463854,
+      0.4216064838452125
+    ],
+    "two_sided_rejection_probability": 0.391,
+    "mean_estimated_delta": 0.0982776,
+    "median_delta_ci_width": 0.23043999999999998,
+    "seed": 2026121924,
+    "baseline_gap": 0.7364072105782355,
+    "deep_gap": 1.0048944408495177,
+    "expected_finite_delta": 0.10000000000001108,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.033,
+    "positive_detection_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "combined_gate_probability": 0.033,
+    "combined_gate_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "two_sided_rejection_probability": 0.062,
+    "mean_estimated_delta": 0.0008506249999999999,
+    "median_delta_ci_width": 0.20695312499999996,
+    "seed": 2026121925,
+    "baseline_gap": 0.7342637459673931,
+    "deep_gap": 0.6380819613669283,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.037,
+    "positive_detection_mc_ci": [
+      0.026961180875554734,
+      0.05058239748206931
+    ],
+    "combined_gate_probability": 0.037,
+    "combined_gate_mc_ci": [
+      0.026961180875554734,
+      0.05058239748206931
+    ],
+    "two_sided_rejection_probability": 0.055,
+    "mean_estimated_delta": 0.00037640624999999984,
+    "median_delta_ci_width": 0.1938867187499999,
+    "seed": 2026121926,
+    "baseline_gap": 0.7351395658473642,
+    "deep_gap": 0.638765722099881,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.162,
+    "positive_detection_mc_ci": [
+      0.1404641118483431,
+      0.18612277688789222
+    ],
+    "combined_gate_probability": 0.162,
+    "combined_gate_mc_ci": [
+      0.1404641118483431,
+      0.18612277688789222
+    ],
+    "two_sided_rejection_probability": 0.164,
+    "mean_estimated_delta": 0.049671562499999995,
+    "median_delta_ci_width": 0.20097460937499995,
+    "seed": 2026121927,
+    "baseline_gap": 0.7342637459673931,
+    "deep_gap": 0.8088861679063567,
+    "expected_finite_delta": 0.050000000000011924,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.168,
+    "positive_detection_mc_ci": [
+      0.14610794675394784,
+      0.19243302088046083
+    ],
+    "combined_gate_probability": 0.168,
+    "combined_gate_mc_ci": [
+      0.14610794675394784,
+      0.19243302088046083
+    ],
+    "two_sided_rejection_probability": 0.17,
+    "mean_estimated_delta": 0.049049999999999996,
+    "median_delta_ci_width": 0.1865742187499999,
+    "seed": 2026121928,
+    "baseline_gap": 0.7351395658473642,
+    "deep_gap": 0.8097784598556403,
+    "expected_finite_delta": 0.050000000000009814,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.538,
+    "positive_detection_mc_ci": [
+      0.5070132970793998,
+      0.5686958692756982
+    ],
+    "combined_gate_probability": 0.538,
+    "combined_gate_mc_ci": [
+      0.5070132970793998,
+      0.5686958692756982
+    ],
+    "two_sided_rejection_probability": 0.538,
+    "mean_estimated_delta": 0.1027003125,
+    "median_delta_ci_width": 0.19330078124999994,
+    "seed": 2026121929,
+    "baseline_gap": 0.7342637459673931,
+    "deep_gap": 1.002160775408162,
+    "expected_finite_delta": 0.10000000000001319,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.72,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.63,
+    "positive_detection_mc_ci": [
+      0.5996317181277412,
+      0.6593733246660144
+    ],
+    "combined_gate_probability": 0.63,
+    "combined_gate_mc_ci": [
+      0.5996317181277412,
+      0.6593733246660144
+    ],
+    "two_sided_rejection_probability": 0.63,
+    "mean_estimated_delta": 0.102643125,
+    "median_delta_ci_width": 0.18051171874999997,
+    "seed": 2026121930,
+    "baseline_gap": 0.7351395658473642,
+    "deep_gap": 1.003312629382927,
+    "expected_finite_delta": 0.1000000000000123,
+    "baseline": "six_mlp"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.04,
+    "positive_detection_mc_ci": [
+      0.02951097368545276,
+      0.05400964412125796
+    ],
+    "combined_gate_probability": 0.04,
+    "combined_gate_mc_ci": [
+      0.02951097368545276,
+      0.05400964412125796
+    ],
+    "two_sided_rejection_probability": 0.085,
+    "mean_estimated_delta": -0.0022800000000000008,
+    "median_delta_ci_width": 0.4652499999999999,
+    "seed": 2026121931,
+    "baseline_gap": 1.1693050900606548,
+    "deep_gap": 1.1319317394163533,
+    "expected_finite_delta": 0.0,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.036,
+    "positive_detection_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "combined_gate_probability": 0.036,
+    "combined_gate_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "two_sided_rejection_probability": 0.076,
+    "mean_estimated_delta": 0.0015399999999999986,
+    "median_delta_ci_width": 0.45762499999999995,
+    "seed": 2026121932,
+    "baseline_gap": 1.1773792971127468,
+    "deep_gap": 1.1391747684894393,
+    "expected_finite_delta": -2.220446049250313e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.098,
+    "positive_detection_mc_ci": [
+      0.08108201152335034,
+      0.11799470229903597
+    ],
+    "combined_gate_probability": 0.098,
+    "combined_gate_mc_ci": [
+      0.08108201152335034,
+      0.11799470229903597
+    ],
+    "two_sided_rejection_probability": 0.108,
+    "mean_estimated_delta": 0.055439999999999996,
+    "median_delta_ci_width": 0.4252499999999999,
+    "seed": 2026121933,
+    "baseline_gap": 1.1693050900606548,
+    "deep_gap": 1.3998223475071903,
+    "expected_finite_delta": 0.050000000000000266,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.09,
+    "positive_detection_mc_ci": [
+      0.07379614931508309,
+      0.1093417926430721
+    ],
+    "combined_gate_probability": 0.09,
+    "combined_gate_mc_ci": [
+      0.07379614931508309,
+      0.1093417926430721
+    ],
+    "two_sided_rejection_probability": 0.1,
+    "mean_estimated_delta": 0.05066,
+    "median_delta_ci_width": 0.41000000000000003,
+    "seed": 2026121934,
+    "baseline_gap": 1.1773792971127468,
+    "deep_gap": 1.4092345327119762,
+    "expected_finite_delta": 0.05000000000000038,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.179,
+    "positive_detection_mc_ci": [
+      0.1564821152191892,
+      0.20397466372853723
+    ],
+    "combined_gate_probability": 0.179,
+    "combined_gate_mc_ci": [
+      0.1564821152191892,
+      0.20397466372853723
+    ],
+    "two_sided_rejection_probability": 0.18,
+    "mean_estimated_delta": 0.09766999999999999,
+    "median_delta_ci_width": 0.37024999999999975,
+    "seed": 2026121935,
+    "baseline_gap": 1.1693050900606548,
+    "deep_gap": 1.7971155062171376,
+    "expected_finite_delta": 0.1000000000000002,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.166,
+    "positive_detection_mc_ci": [
+      0.1442254718306115,
+      0.19033080283773937
+    ],
+    "combined_gate_probability": 0.166,
+    "combined_gate_mc_ci": [
+      0.1442254718306115,
+      0.19033080283773937
+    ],
+    "two_sided_rejection_probability": 0.166,
+    "mean_estimated_delta": 0.10047999999999999,
+    "median_delta_ci_width": 0.37,
+    "seed": 2026121936,
+    "baseline_gap": 1.1773792971127468,
+    "deep_gap": 1.8103670162608767,
+    "expected_finite_delta": 0.09999999999999987,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.036,
+    "positive_detection_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "combined_gate_probability": 0.036,
+    "combined_gate_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "two_sided_rejection_probability": 0.068,
+    "mean_estimated_delta": -0.002007500000000002,
+    "median_delta_ci_width": 0.32512499999999994,
+    "seed": 2026121937,
+    "baseline_gap": 1.164630827194819,
+    "deep_gap": 1.1277896846822135,
+    "expected_finite_delta": 1.1102230246251565e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.043,
+    "positive_detection_mc_ci": [
+      0.03207865341171336,
+      0.057419003844084014
+    ],
+    "combined_gate_probability": 0.043,
+    "combined_gate_mc_ci": [
+      0.03207865341171336,
+      0.057419003844084014
+    ],
+    "two_sided_rejection_probability": 0.084,
+    "mean_estimated_delta": 0.0019375000000000013,
+    "median_delta_ci_width": 0.32012499999999994,
+    "seed": 2026121938,
+    "baseline_gap": 1.1686394046095372,
+    "deep_gap": 1.1313881224819224,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.119,
+    "positive_detection_mc_ci": [
+      0.10037518436701058,
+      0.1405408055989824
+    ],
+    "combined_gate_probability": 0.119,
+    "combined_gate_mc_ci": [
+      0.10037518436701058,
+      0.1405408055989824
+    ],
+    "two_sided_rejection_probability": 0.126,
+    "mean_estimated_delta": 0.04953749999999999,
+    "median_delta_ci_width": 0.29506249999999995,
+    "seed": 2026121939,
+    "baseline_gap": 1.164630827194819,
+    "deep_gap": 1.3946116785262557,
+    "expected_finite_delta": 0.050000000000000155,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.135,
+    "positive_detection_mc_ci": [
+      0.11521137849166019,
+      0.15758215520279512
+    ],
+    "combined_gate_probability": 0.135,
+    "combined_gate_mc_ci": [
+      0.11521137849166019,
+      0.15758215520279512
+    ],
+    "two_sided_rejection_probability": 0.147,
+    "mean_estimated_delta": 0.046787499999999996,
+    "median_delta_ci_width": 0.29762499999999986,
+    "seed": 2026121940,
+    "baseline_gap": 1.1686394046095372,
+    "deep_gap": 1.3992974775504476,
+    "expected_finite_delta": 0.05000000000000038,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.363,
+    "positive_detection_mc_ci": [
+      0.3337729626449257,
+      0.39327556918011636
+    ],
+    "combined_gate_probability": 0.361,
+    "combined_gate_mc_ci": [
+      0.3318160018268193,
+      0.391247837032165
+    ],
+    "two_sided_rejection_probability": 0.363,
+    "mean_estimated_delta": 0.0964025,
+    "median_delta_ci_width": 0.2620312499999999,
+    "seed": 2026121941,
+    "baseline_gap": 1.164630827194819,
+    "deep_gap": 1.7902080551908093,
+    "expected_finite_delta": 0.10000000000000009,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.378,
+    "positive_detection_mc_ci": [
+      0.34846769603702693,
+      0.4084660330334485
+    ],
+    "combined_gate_probability": 0.376,
+    "combined_gate_mc_ci": [
+      0.34650662606266847,
+      0.4064424100417492
+    ],
+    "two_sided_rejection_probability": 0.378,
+    "mean_estimated_delta": 0.10065,
+    "median_delta_ci_width": 0.265,
+    "seed": 2026121942,
+    "baseline_gap": 1.1686394046095372,
+    "deep_gap": 1.7968329120435218,
+    "expected_finite_delta": 0.1000000000000002,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.032,
+    "positive_detection_mc_ci": [
+      0.022757107858710962,
+      0.04482473808376865
+    ],
+    "combined_gate_probability": 0.032,
+    "combined_gate_mc_ci": [
+      0.022757107858710962,
+      0.04482473808376865
+    ],
+    "two_sided_rejection_probability": 0.056,
+    "mean_estimated_delta": -0.0007244444444444444,
+    "median_delta_ci_width": 0.2656666666666666,
+    "seed": 2026121943,
+    "baseline_gap": 1.163077186253962,
+    "deep_gap": 1.1264125671147236,
+    "expected_finite_delta": -1.1102230246251565e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.035,
+    "positive_detection_mc_ci": [
+      0.02527226301711295,
+      0.04828662237445333
+    ],
+    "combined_gate_probability": 0.035,
+    "combined_gate_mc_ci": [
+      0.02527226301711295,
+      0.04828662237445333
+    ],
+    "two_sided_rejection_probability": 0.069,
+    "mean_estimated_delta": 0.002332222222222223,
+    "median_delta_ci_width": 0.26063888888888886,
+    "seed": 2026121944,
+    "baseline_gap": 1.1657431982828037,
+    "deep_gap": 1.1288063696175883,
+    "expected_finite_delta": 0.0,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.138,
+    "positive_detection_mc_ci": [
+      0.11800457326997434,
+      0.16076599987356766
+    ],
+    "combined_gate_probability": 0.138,
+    "combined_gate_mc_ci": [
+      0.11800457326997434,
+      0.16076599987356766
+    ],
+    "two_sided_rejection_probability": 0.139,
+    "mean_estimated_delta": 0.04821444444444445,
+    "median_delta_ci_width": 0.2409305555555555,
+    "seed": 2026121945,
+    "baseline_gap": 1.163077186253962,
+    "deep_gap": 1.3928772113178696,
+    "expected_finite_delta": 0.050000000000000155,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.159,
+    "positive_detection_mc_ci": [
+      0.1376463027469242,
+      0.18296354654022445
+    ],
+    "combined_gate_probability": 0.159,
+    "combined_gate_mc_ci": [
+      0.1376463027469242,
+      0.18296354654022445
+    ],
+    "two_sided_rejection_probability": 0.17,
+    "mean_estimated_delta": 0.050457777777777775,
+    "median_delta_ci_width": 0.2367222222222222,
+    "seed": 2026121946,
+    "baseline_gap": 1.1657431982828037,
+    "deep_gap": 1.3959964627724177,
+    "expected_finite_delta": 0.050000000000000266,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.498,
+    "positive_detection_mc_ci": [
+      0.46707750038234924,
+      0.5289378066515931
+    ],
+    "combined_gate_probability": 0.497,
+    "combined_gate_mc_ci": [
+      0.4660816352651897,
+      0.5279413252857236
+    ],
+    "two_sided_rejection_probability": 0.498,
+    "mean_estimated_delta": 0.09939444444444445,
+    "median_delta_ci_width": 0.2128888888888888,
+    "seed": 2026121947,
+    "baseline_gap": 1.163077186253962,
+    "deep_gap": 1.7879033900759302,
+    "expected_finite_delta": 0.09999999999999998,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.524,
+    "positive_detection_mc_ci": [
+      0.49301327402101147,
+      0.5548030415716819
+    ],
+    "combined_gate_probability": 0.523,
+    "combined_gate_mc_ci": [
+      0.4920142012545935,
+      0.553809767855071
+    ],
+    "two_sided_rejection_probability": 0.525,
+    "mean_estimated_delta": 0.10116444444444446,
+    "median_delta_ci_width": 0.2186805555555555,
+    "seed": 2026121948,
+    "baseline_gap": 1.1657431982828037,
+    "deep_gap": 1.7923194601279586,
+    "expected_finite_delta": 0.09999999999999998,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.027,
+    "positive_detection_mc_ci": [
+      0.018621382774294995,
+      0.03899873075304015
+    ],
+    "combined_gate_probability": 0.027,
+    "combined_gate_mc_ci": [
+      0.018621382774294995,
+      0.03899873075304015
+    ],
+    "two_sided_rejection_probability": 0.061,
+    "mean_estimated_delta": 0.0016416000000000009,
+    "median_delta_ci_width": 0.20368999999999993,
+    "seed": 2026121949,
+    "baseline_gap": 1.1618358826676418,
+    "deep_gap": 1.1253121636930745,
+    "expected_finite_delta": -2.220446049250313e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.029,
+    "positive_detection_mc_ci": [
+      0.02026644815669875,
+      0.04133835833669418
+    ],
+    "combined_gate_probability": 0.029,
+    "combined_gate_mc_ci": [
+      0.02026644815669875,
+      0.04133835833669418
+    ],
+    "two_sided_rejection_probability": 0.061,
+    "mean_estimated_delta": 0.0021620000000000007,
+    "median_delta_ci_width": 0.20025999999999997,
+    "seed": 2026121950,
+    "baseline_gap": 1.1634324239732003,
+    "deep_gap": 1.1267459645502167,
+    "expected_finite_delta": 1.1102230246251565e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.193,
+    "positive_detection_mc_ci": [
+      0.16973301355427384,
+      0.21861661615585704
+    ],
+    "combined_gate_probability": 0.192,
+    "combined_gate_mc_ci": [
+      0.16878484731114135,
+      0.21757243591596065
+    ],
+    "two_sided_rejection_probability": 0.196,
+    "mean_estimated_delta": 0.0484448,
+    "median_delta_ci_width": 0.18654999999999988,
+    "seed": 2026121951,
+    "baseline_gap": 1.1618358826676418,
+    "deep_gap": 1.3914905279421788,
+    "expected_finite_delta": 0.050000000000000044,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.18,
+    "positive_detection_mc_ci": [
+      0.15742689252874323,
+      0.20502223290201207
+    ],
+    "combined_gate_probability": 0.18,
+    "combined_gate_mc_ci": [
+      0.15742689252874323,
+      0.20502223290201207
+    ],
+    "two_sided_rejection_probability": 0.183,
+    "mean_estimated_delta": 0.04921,
+    "median_delta_ci_width": 0.18483499999999992,
+    "seed": 2026121952,
+    "baseline_gap": 1.1634324239732003,
+    "deep_gap": 1.393359841580516,
+    "expected_finite_delta": 0.050000000000000266,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.706,
+    "positive_detection_mc_ci": [
+      0.677017384524264,
+      0.7334059909796873
+    ],
+    "combined_gate_probability": 0.706,
+    "combined_gate_mc_ci": [
+      0.677017384524264,
+      0.7334059909796873
+    ],
+    "two_sided_rejection_probability": 0.706,
+    "mean_estimated_delta": 0.0993072,
+    "median_delta_ci_width": 0.1659199999999999,
+    "seed": 2026121953,
+    "baseline_gap": 1.1618358826676418,
+    "deep_gap": 1.786058914010145,
+    "expected_finite_delta": 0.10000000000000009,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.706,
+    "positive_detection_mc_ci": [
+      0.677017384524264,
+      0.7334059909796873
+    ],
+    "combined_gate_probability": 0.706,
+    "combined_gate_mc_ci": [
+      0.677017384524264,
+      0.7334059909796873
+    ],
+    "two_sided_rejection_probability": 0.706,
+    "mean_estimated_delta": 0.1009684,
+    "median_delta_ci_width": 0.16942,
+    "seed": 2026121954,
+    "baseline_gap": 1.1634324239732003,
+    "deep_gap": 1.7887082502347709,
+    "expected_finite_delta": 0.09999999999999998,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.042,
+    "positive_detection_mc_ci": [
+      0.031220885546165447,
+      0.056284425226603055
+    ],
+    "combined_gate_probability": 0.042,
+    "combined_gate_mc_ci": [
+      0.031220885546165447,
+      0.056284425226603055
+    ],
+    "two_sided_rejection_probability": 0.077,
+    "mean_estimated_delta": -0.00041328124999999883,
+    "median_delta_ci_width": 0.16087499999999993,
+    "seed": 2026121955,
+    "baseline_gap": 1.1611382794832856,
+    "deep_gap": 1.1246936920719737,
+    "expected_finite_delta": 0.0,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.033,
+    "positive_detection_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "combined_gate_probability": 0.033,
+    "combined_gate_mc_ci": [
+      0.023592927958426907,
+      0.04598126446708159
+    ],
+    "two_sided_rejection_probability": 0.069,
+    "mean_estimated_delta": -0.0019524999999999996,
+    "median_delta_ci_width": 0.15827734374999997,
+    "seed": 2026121956,
+    "baseline_gap": 1.1621350382954196,
+    "deep_gap": 1.1255889441328304,
+    "expected_finite_delta": -2.220446049250313e-16,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.278,
+    "positive_detection_mc_ci": [
+      0.2511220562741525,
+      0.30657702449343394
+    ],
+    "combined_gate_probability": 0.278,
+    "combined_gate_mc_ci": [
+      0.2511220562741525,
+      0.30657702449343394
+    ],
+    "two_sided_rejection_probability": 0.278,
+    "mean_estimated_delta": 0.050016718749999994,
+    "median_delta_ci_width": 0.1458378906249999,
+    "seed": 2026121957,
+    "baseline_gap": 1.1611382794832856,
+    "deep_gap": 1.3907108696830717,
+    "expected_finite_delta": 0.050000000000000266,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.28,
+    "positive_detection_mc_ci": [
+      0.25305370081259326,
+      0.30863007292105105
+    ],
+    "combined_gate_probability": 0.28,
+    "combined_gate_mc_ci": [
+      0.25305370081259326,
+      0.30863007292105105
+    ],
+    "two_sided_rejection_probability": 0.28,
+    "mean_estimated_delta": 0.04892953125,
+    "median_delta_ci_width": 0.14409765624999993,
+    "seed": 2026121958,
+    "baseline_gap": 1.1621350382954196,
+    "deep_gap": 1.3918783987958006,
+    "expected_finite_delta": 0.04999999999999982,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.884,
+    "positive_detection_mc_ci": [
+      0.8626667265227275,
+      0.9023943229603661
+    ],
+    "combined_gate_probability": 0.883,
+    "combined_gate_mc_ci": [
+      0.8615970906192936,
+      0.9014716123807713
+    ],
+    "two_sided_rejection_probability": 0.884,
+    "mean_estimated_delta": 0.09986281250000001,
+    "median_delta_ci_width": 0.13250195312499996,
+    "seed": 2026121959,
+    "baseline_gap": 1.1611382794832856,
+    "deep_gap": 1.7850211132167777,
+    "expected_finite_delta": 0.09999999999999998,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.85,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.878,
+    "positive_detection_mc_ci": [
+      0.8562557152982502,
+      0.8968512552866701
+    ],
+    "combined_gate_probability": 0.875,
+    "combined_gate_mc_ci": [
+      0.8530561617710384,
+      0.8940737693647953
+    ],
+    "two_sided_rejection_probability": 0.878,
+    "mean_estimated_delta": 0.1010834375,
+    "median_delta_ci_width": 0.13312499999999994,
+    "seed": 2026121960,
+    "baseline_gap": 1.1621350382954196,
+    "deep_gap": 1.786676824913559,
+    "expected_finite_delta": 0.09999999999999964,
+    "baseline": "pointwise"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.041,
+    "positive_detection_mc_ci": [
+      0.030364971082098315,
+      0.0551479932076413
+    ],
+    "combined_gate_probability": 0.041,
+    "combined_gate_mc_ci": [
+      0.030364971082098315,
+      0.0551479932076413
+    ],
+    "two_sided_rejection_probability": 0.079,
+    "mean_estimated_delta": 0.001749999999999998,
+    "median_delta_ci_width": 0.6402499999999998,
+    "seed": 2026121961,
+    "baseline_gap": 0.6638444648662551,
+    "deep_gap": 0.5864927204932819,
+    "expected_finite_delta": -7.216449660063518e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.046,
+    "positive_detection_mc_ci": [
+      0.03466249276326498,
+      0.06081220394161907
+    ],
+    "combined_gate_probability": 0.046,
+    "combined_gate_mc_ci": [
+      0.03466249276326498,
+      0.06081220394161907
+    ],
+    "two_sided_rejection_probability": 0.082,
+    "mean_estimated_delta": -0.0002199999999999993,
+    "median_delta_ci_width": 0.6304999999999998,
+    "seed": 2026121962,
+    "baseline_gap": 0.6700702672879699,
+    "deep_gap": 0.5909670997126139,
+    "expected_finite_delta": -5.995204332975845e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.07,
+    "positive_detection_mc_ci": [
+      0.05577636414629404,
+      0.08751464815128336
+    ],
+    "combined_gate_probability": 0.07,
+    "combined_gate_mc_ci": [
+      0.05577636414629404,
+      0.08751464815128336
+    ],
+    "two_sided_rejection_probability": 0.088,
+    "mean_estimated_delta": 0.05729,
+    "median_delta_ci_width": 0.6252499999999999,
+    "seed": 2026121963,
+    "baseline_gap": 0.6638444648662551,
+    "deep_gap": 0.7544101356755527,
+    "expected_finite_delta": 0.05000000000003668,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.083,
+    "positive_detection_mc_ci": [
+      0.06745502144289929,
+      0.10173649513405368
+    ],
+    "combined_gate_probability": 0.083,
+    "combined_gate_mc_ci": [
+      0.06745502144289929,
+      0.10173649513405368
+    ],
+    "two_sided_rejection_probability": 0.115,
+    "mean_estimated_delta": 0.05353,
+    "median_delta_ci_width": 0.6152499999999999,
+    "seed": 2026121964,
+    "baseline_gap": 0.6700702672879699,
+    "deep_gap": 0.760286656911416,
+    "expected_finite_delta": 0.05000000000002336,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.129,
+    "positive_detection_mc_ci": [
+      0.10963544529450506,
+      0.1512040095017769
+    ],
+    "combined_gate_probability": 0.129,
+    "combined_gate_mc_ci": [
+      0.10963544529450506,
+      0.1512040095017769
+    ],
+    "two_sided_rejection_probability": 0.141,
+    "mean_estimated_delta": 0.10357999999999999,
+    "median_delta_ci_width": 0.59,
+    "seed": 2026121965,
+    "baseline_gap": 0.6638444648662551,
+    "deep_gap": 0.9414458055398132,
+    "expected_finite_delta": 0.10000000000008669,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 10,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.125,
+    "positive_detection_mc_ci": [
+      0.10592623063520473,
+      0.14694383822896162
+    ],
+    "combined_gate_probability": 0.125,
+    "combined_gate_mc_ci": [
+      0.10592623063520473,
+      0.14694383822896162
+    ],
+    "two_sided_rejection_probability": 0.133,
+    "mean_estimated_delta": 0.10836,
+    "median_delta_ci_width": 0.6,
+    "seed": 2026121966,
+    "baseline_gap": 0.6700702672879699,
+    "deep_gap": 0.9489971998586483,
+    "expected_finite_delta": 0.10000000000005882,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.031,
+    "positive_detection_mc_ci": [
+      0.02192400344715857,
+      0.04366549601229214
+    ],
+    "combined_gate_probability": 0.031,
+    "combined_gate_mc_ci": [
+      0.02192400344715857,
+      0.04366549601229214
+    ],
+    "two_sided_rejection_probability": 0.071,
+    "mean_estimated_delta": 0.0021774999999999993,
+    "median_delta_ci_width": 0.4539374999999999,
+    "seed": 2026121967,
+    "baseline_gap": 0.6595574899969935,
+    "deep_gap": 0.5836390285329425,
+    "expected_finite_delta": -4.884981308350689e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.043,
+    "positive_detection_mc_ci": [
+      0.03207865341171336,
+      0.057419003844084014
+    ],
+    "combined_gate_probability": 0.043,
+    "combined_gate_mc_ci": [
+      0.03207865341171336,
+      0.057419003844084014
+    ],
+    "two_sided_rejection_probability": 0.081,
+    "mean_estimated_delta": 0.003200000000000001,
+    "median_delta_ci_width": 0.46262499999999995,
+    "seed": 2026121968,
+    "baseline_gap": 0.6626199989275137,
+    "deep_gap": 0.5858487194894006,
+    "expected_finite_delta": -4.9960036108132044e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.082,
+    "positive_detection_mc_ci": [
+      0.06655195342021952,
+      0.10064721667370458
+    ],
+    "combined_gate_probability": 0.082,
+    "combined_gate_mc_ci": [
+      0.06655195342021952,
+      0.10064721667370458
+    ],
+    "two_sided_rejection_probability": 0.097,
+    "mean_estimated_delta": 0.05257250000000001,
+    "median_delta_ci_width": 0.4414374999999999,
+    "seed": 2026121969,
+    "baseline_gap": 0.6595574899969935,
+    "deep_gap": 0.7507124392849882,
+    "expected_finite_delta": 0.050000000000054556,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.076,
+    "positive_detection_mc_ci": [
+      0.06114944807170235,
+      0.0940956431240484
+    ],
+    "combined_gate_probability": 0.076,
+    "combined_gate_mc_ci": [
+      0.06114944807170235,
+      0.0940956431240484
+    ],
+    "two_sided_rejection_probability": 0.09,
+    "mean_estimated_delta": 0.0480975,
+    "median_delta_ci_width": 0.4514374999999998,
+    "seed": 2026121970,
+    "baseline_gap": 0.6626199989275137,
+    "deep_gap": 0.7536165086841669,
+    "expected_finite_delta": 0.050000000000043565,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.19,
+    "positive_detection_mc_ci": [
+      0.1668892700644027,
+      0.2154833201966415
+    ],
+    "combined_gate_probability": 0.19,
+    "combined_gate_mc_ci": [
+      0.1668892700644027,
+      0.2154833201966415
+    ],
+    "two_sided_rejection_probability": 0.194,
+    "mean_estimated_delta": 0.10717,
+    "median_delta_ci_width": 0.4207812499999999,
+    "seed": 2026121971,
+    "baseline_gap": 0.6595574899969935,
+    "deep_gap": 0.9367834994945434,
+    "expected_finite_delta": 0.10000000000011855,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 20,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.169,
+    "positive_detection_mc_ci": [
+      0.14704962548581355,
+      0.193483688631624
+    ],
+    "combined_gate_probability": 0.169,
+    "combined_gate_mc_ci": [
+      0.14704962548581355,
+      0.193483688631624
+    ],
+    "two_sided_rejection_probability": 0.179,
+    "mean_estimated_delta": 0.1022225,
+    "median_delta_ci_width": 0.4301874999999999,
+    "seed": 2026121972,
+    "baseline_gap": 0.6626199989275137,
+    "deep_gap": 0.9405188432373165,
+    "expected_finite_delta": 0.10000000000009768,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.036,
+    "positive_detection_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "combined_gate_probability": 0.036,
+    "combined_gate_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "two_sided_rejection_probability": 0.072,
+    "mean_estimated_delta": -0.0014277777777777774,
+    "median_delta_ci_width": 0.37373611111111105,
+    "seed": 2026121973,
+    "baseline_gap": 0.6581394646940034,
+    "deep_gap": 0.5826932558874648,
+    "expected_finite_delta": -3.552713678800501e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.036,
+    "positive_detection_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "combined_gate_probability": 0.036,
+    "combined_gate_mc_ci": [
+      0.02611557140738732,
+      0.049435660467207834
+    ],
+    "two_sided_rejection_probability": 0.072,
+    "mean_estimated_delta": 0.0003377777777777795,
+    "median_delta_ci_width": 0.3824166666666665,
+    "seed": 2026121974,
+    "baseline_gap": 0.6601700911115419,
+    "deep_gap": 0.5841603338058212,
+    "expected_finite_delta": -3.774758283725532e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.093,
+    "positive_detection_mc_ci": [
+      0.07652372564174531,
+      0.11259125576549656
+    ],
+    "combined_gate_probability": 0.093,
+    "combined_gate_mc_ci": [
+      0.07652372564174531,
+      0.11259125576549656
+    ],
+    "two_sided_rejection_probability": 0.098,
+    "mean_estimated_delta": 0.05222444444444444,
+    "median_delta_ci_width": 0.3621249999999999,
+    "seed": 2026121975,
+    "baseline_gap": 0.6581394646940034,
+    "deep_gap": 0.7494863972964857,
+    "expected_finite_delta": 0.050000000000061995,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.089,
+    "positive_detection_mc_ci": [
+      0.07288824391300744,
+      0.10825735156211885
+    ],
+    "combined_gate_probability": 0.089,
+    "combined_gate_mc_ci": [
+      0.07288824391300744,
+      0.10825735156211885
+    ],
+    "two_sided_rejection_probability": 0.097,
+    "mean_estimated_delta": 0.044413333333333326,
+    "median_delta_ci_width": 0.3683888888888889,
+    "seed": 2026121976,
+    "baseline_gap": 0.6601700911115419,
+    "deep_gap": 0.751414901843491,
+    "expected_finite_delta": 0.05000000000005367,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.217,
+    "positive_detection_mc_ci": [
+      0.19256080207751963,
+      0.24360514322530458
+    ],
+    "combined_gate_probability": 0.217,
+    "combined_gate_mc_ci": [
+      0.19256080207751963,
+      0.24360514322530458
+    ],
+    "two_sided_rejection_probability": 0.218,
+    "mean_estimated_delta": 0.10112,
+    "median_delta_ci_width": 0.3434166666666666,
+    "seed": 2026121977,
+    "baseline_gap": 0.6581394646940034,
+    "deep_gap": 0.9352366301666655,
+    "expected_finite_delta": 0.1000000000001312,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 30,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.212,
+    "positive_detection_mc_ci": [
+      0.1877940523073313,
+      0.2384101605803485
+    ],
+    "combined_gate_probability": 0.212,
+    "combined_gate_mc_ci": [
+      0.1877940523073313,
+      0.2384101605803485
+    ],
+    "two_sided_rejection_probability": 0.215,
+    "mean_estimated_delta": 0.09750555555555555,
+    "median_delta_ci_width": 0.3539861111111108,
+    "seed": 2026121978,
+    "baseline_gap": 0.6601700911115419,
+    "deep_gap": 0.9377179200735257,
+    "expected_finite_delta": 0.10000000000011577,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.02,
+    "positive_detection_mc_ci": [
+      0.012983682916415136,
+      0.030690005229717786
+    ],
+    "combined_gate_probability": 0.02,
+    "combined_gate_mc_ci": [
+      0.012983682916415136,
+      0.030690005229717786
+    ],
+    "two_sided_rejection_probability": 0.049,
+    "mean_estimated_delta": -0.0007743999999999994,
+    "median_delta_ci_width": 0.2890999999999999,
+    "seed": 2026121979,
+    "baseline_gap": 0.657008964201966,
+    "deep_gap": 0.5819385924134626,
+    "expected_finite_delta": -2.3314683517128287e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.034,
+    "positive_detection_mc_ci": [
+      0.024431348663226313,
+      0.04713519024531107
+    ],
+    "combined_gate_probability": 0.034,
+    "combined_gate_mc_ci": [
+      0.024431348663226313,
+      0.04713519024531107
+    ],
+    "two_sided_rejection_probability": 0.062,
+    "mean_estimated_delta": 0.003254800000000001,
+    "median_delta_ci_width": 0.29383499999999985,
+    "seed": 2026121980,
+    "baseline_gap": 0.658222070444869,
+    "deep_gap": 0.5828159486561292,
+    "expected_finite_delta": -2.9976021664879227e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.115,
+    "positive_detection_mc_ci": [
+      0.09668343178743777,
+      0.1362631722464397
+    ],
+    "combined_gate_probability": 0.115,
+    "combined_gate_mc_ci": [
+      0.09668343178743777,
+      0.1362631722464397
+    ],
+    "two_sided_rejection_probability": 0.12,
+    "mean_estimated_delta": 0.050518,
+    "median_delta_ci_width": 0.2803199999999999,
+    "seed": 2026121981,
+    "baseline_gap": 0.657008964201966,
+    "deep_gap": 0.7485079043006452,
+    "expected_finite_delta": 0.050000000000068545,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.109,
+    "positive_detection_mc_ci": [
+      0.09116003338451377,
+      0.12983249175119035
+    ],
+    "combined_gate_probability": 0.109,
+    "combined_gate_mc_ci": [
+      0.09116003338451377,
+      0.12983249175119035
+    ],
+    "two_sided_rejection_probability": 0.111,
+    "mean_estimated_delta": 0.0477728,
+    "median_delta_ci_width": 0.2859649999999998,
+    "seed": 2026121982,
+    "baseline_gap": 0.658222070444869,
+    "deep_gap": 0.7496613992445803,
+    "expected_finite_delta": 0.05000000000006266,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.351,
+    "positive_detection_mc_ci": [
+      0.322039577987741,
+      0.3811007960409543
+    ],
+    "combined_gate_probability": 0.351,
+    "combined_gate_mc_ci": [
+      0.322039577987741,
+      0.3811007960409543
+    ],
+    "two_sided_rejection_probability": 0.351,
+    "mean_estimated_delta": 0.1046784,
+    "median_delta_ci_width": 0.26864999999999994,
+    "seed": 2026121983,
+    "baseline_gap": 0.657008964201966,
+    "deep_gap": 0.9340017378453715,
+    "expected_finite_delta": 0.10000000000014253,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 50,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.339,
+    "positive_detection_mc_ci": [
+      0.3103265911536923,
+      0.36890562507865643
+    ],
+    "combined_gate_probability": 0.339,
+    "combined_gate_mc_ci": [
+      0.3103265911536923,
+      0.36890562507865643
+    ],
+    "two_sided_rejection_probability": 0.339,
+    "mean_estimated_delta": 0.1027884,
+    "median_delta_ci_width": 0.2767499999999999,
+    "seed": 2026121984,
+    "baseline_gap": 0.658222070444869,
+    "deep_gap": 0.9354862273939805,
+    "expected_finite_delta": 0.10000000000013198,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.019,
+    "positive_detection_mc_ci": [
+      0.012196885750790904,
+      0.02948445591231312
+    ],
+    "combined_gate_probability": 0.019,
+    "combined_gate_mc_ci": [
+      0.012196885750790904,
+      0.02948445591231312
+    ],
+    "two_sided_rejection_probability": 0.043,
+    "mean_estimated_delta": -0.001544062499999999,
+    "median_delta_ci_width": 0.22837695312499995,
+    "seed": 2026121985,
+    "baseline_gap": 0.6563745836931434,
+    "deep_gap": 0.5815148558696338,
+    "expected_finite_delta": -1.7763568394002505e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.0,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.02,
+    "positive_detection_mc_ci": [
+      0.012983682916415136,
+      0.030690005229717786
+    ],
+    "combined_gate_probability": 0.02,
+    "combined_gate_mc_ci": [
+      0.012983682916415136,
+      0.030690005229717786
+    ],
+    "two_sided_rejection_probability": 0.058,
+    "mean_estimated_delta": -7.671875000000061e-05,
+    "median_delta_ci_width": 0.23243164062499996,
+    "seed": 2026121986,
+    "baseline_gap": 0.6571309304176242,
+    "deep_gap": 0.5820621905405566,
+    "expected_finite_delta": -2.1094237467877974e-15,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.158,
+    "positive_detection_mc_ci": [
+      0.13670765691270592,
+      0.1819098458914138
+    ],
+    "combined_gate_probability": 0.158,
+    "combined_gate_mc_ci": [
+      0.13670765691270592,
+      0.1819098458914138
+    ],
+    "two_sided_rejection_probability": 0.163,
+    "mean_estimated_delta": 0.050964375,
+    "median_delta_ci_width": 0.2208027343749999,
+    "seed": 2026121987,
+    "baseline_gap": 0.6563745836931434,
+    "deep_gap": 0.7479584148352184,
+    "expected_finite_delta": 0.05000000000007265,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.05,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.153,
+    "positive_detection_mc_ci": [
+      0.13201921562431126,
+      0.17663655476466403
+    ],
+    "combined_gate_probability": 0.153,
+    "combined_gate_mc_ci": [
+      0.13201921562431126,
+      0.17663655476466403
+    ],
+    "two_sided_rejection_probability": 0.156,
+    "mean_estimated_delta": 0.05088046874999999,
+    "median_delta_ci_width": 0.22599023437499993,
+    "seed": 2026121988,
+    "baseline_gap": 0.6571309304176242,
+    "deep_gap": 0.7486780838098396,
+    "expected_finite_delta": 0.05000000000006888,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 0.5,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.447,
+    "positive_detection_mc_ci": [
+      0.4164460077014887,
+      0.4779596286979802
+    ],
+    "combined_gate_probability": 0.447,
+    "combined_gate_mc_ci": [
+      0.4164460077014887,
+      0.4779596286979802
+    ],
+    "two_sided_rejection_probability": 0.447,
+    "mean_estimated_delta": 0.098494375,
+    "median_delta_ci_width": 0.21412695312499988,
+    "seed": 2026121989,
+    "baseline_gap": 0.6563745836931434,
+    "deep_gap": 0.9333081276148932,
+    "expected_finite_delta": 0.10000000000014919,
+    "baseline": "six_lr"
+  },
+  {
+    "n_subjects": 80,
+    "target_baseline_auc": 0.7,
+    "target_delta_auc": 0.1,
+    "correlation_scale": 1.0,
+    "simulations": 1000,
+    "inner_bootstrap_iterations": 500,
+    "positive_detection_probability": 0.444,
+    "positive_detection_mc_ci": [
+      0.4134777594602898,
+      0.4749508374900924
+    ],
+    "combined_gate_probability": 0.444,
+    "combined_gate_mc_ci": [
+      0.4134777594602898,
+      0.4749508374900924
+    ],
+    "two_sided_rejection_probability": 0.444,
+    "mean_estimated_delta": 0.09775546875,
+    "median_delta_ci_width": 0.21848828124999997,
+    "seed": 2026121990,
+    "baseline_gap": 0.6571309304176242,
+    "deep_gap": 0.9342344289641552,
+    "expected_finite_delta": 0.10000000000014209,
+    "baseline": "six_lr"
+  }
+]

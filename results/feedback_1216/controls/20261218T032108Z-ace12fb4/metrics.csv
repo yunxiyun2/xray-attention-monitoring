@@ -1,0 +1,16 @@
+model,calibration,auc,balanced_accuracy_fixed_threshold,fixed_threshold,correct_subject_orderings
+full,raw,0.72,0.6499999999999999,0.0,8
+full,rank,0.8699999999999999,0.8,0.5,8
+full,center,0.86,0.8500000000000001,0.0,8
+global_lr,raw,0.41000000000000003,0.35,0.0,6
+global_lr,rank,0.42999999999999994,0.55,0.5,6
+global_lr,center,0.39,0.44999999999999996,0.0,6
+pointwise,raw,0.72,0.7,0.0,8
+pointwise,rank,0.85,0.8,0.5,8
+pointwise,center,0.79,0.8,0.0,8
+six_lr,raw,0.57,0.6,0.0,6
+six_lr,rank,0.7,0.6499999999999999,0.5,6
+six_lr,center,0.7100000000000001,0.55,0.0,6
+six_mlp,raw,0.56,0.6,0.0,6
+six_mlp,rank,0.72,0.6,0.5,6
+six_mlp,center,0.64,0.6,0.0,6

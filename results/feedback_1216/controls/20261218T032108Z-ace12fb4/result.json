@@ -1,0 +1,18 @@
+{
+  "stage": "controls",
+  "n_subjects": 10,
+  "n_test_windows": 540,
+  "followup_run": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+  "primary_family": [
+    "full_vs_six_mlp",
+    "full_vs_pointwise"
+  ],
+  "extended_family_sensitivity": [
+    "full_vs_six_mlp",
+    "full_vs_pointwise",
+    "full_vs_six_lr"
+  ],
+  "p_value_assumption": "Whole-person paired method exchangeability under sharp null; not generic equal-AUC null; LOSO folds share training subjects",
+  "holm_scope": "Retrospective exploratory correction; no adjusted/simultaneous bootstrap CI claim",
+  "state_predictions_sha256": "fe7ebb948d992675dff4ba4726f07f2288604bf5635daec00f59af4d4dae5a82"
+}

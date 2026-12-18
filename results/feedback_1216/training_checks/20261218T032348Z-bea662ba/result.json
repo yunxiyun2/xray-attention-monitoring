@@ -1,0 +1,69 @@
+{
+  "stage": "training_checks",
+  "checks": [
+    {
+      "test": "overfit_real_six_mlp",
+      "step": 21,
+      "binary_loss": 0.005078435875475407,
+      "accuracy": 1.0,
+      "pass": true
+    },
+    {
+      "test": "overfit_real_full_pointwise",
+      "status": "not_run_missing_windows_npy"
+    },
+    {
+      "test": "positive_distribution_full",
+      "test_auc": 0.9892578125,
+      "test_accuracy": 0.921875,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.00019854787387885153,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_distribution_pointwise",
+      "test_auc": 1.0,
+      "test_accuracy": 1.0,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.0002702249912545085,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_temporal_full",
+      "test_auc": 1.0,
+      "test_accuracy": 1.0,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.000185749726369977,
+        "accuracy": 1.0
+      },
+      "pass": true
+    },
+    {
+      "test": "positive_temporal_pointwise",
+      "test_auc": 0.4921875,
+      "test_accuracy": 0.5,
+      "train_final": {
+        "step": 400,
+        "binary_loss": 0.6933863759040833,
+        "accuracy": 0.5
+      },
+      "paired_permutation_max_logit_difference": 8.940696716308594e-08,
+      "expected_behavior": "Chance AUC; same multiset of all 3 channel vectors under reversal"
+    }
+  ],
+  "not_real_pipeline_positive_control": true,
+  "limitations": [
+    "Synthetic tests omit raw filtering/event extraction/resampling and real subject heterogeneity",
+    "Synthetic length may differ from real 3840 samples; architecture and loss implementation reused",
+    "Single diagnostic seed, no validation tuning; held-out independent synthetic draws",
+    "BCE-only tests do not verify joint production objectives or real generalization",
+    "Pointwise invariance is with all 3 precomputed channels permuted together; velocity contains local temporal information"
+  ]
+}

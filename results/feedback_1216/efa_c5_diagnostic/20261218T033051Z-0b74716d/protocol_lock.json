@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "scenario": {
+    "name": "ideal_4_2",
+    "loading": 0.82,
+    "entropy_loading": 0.82,
+    "factor_correlation": 0.25,
+    "ar1": 0.0,
+    "empirical_marginals": false
+  },
+  "generator_seed": 2026122801,
+  "bootstrap_seed": 2026121801,
+  "bootstrap_iterations": 2000,
+  "scope": "One predetermined ideal-4/2 dataset; not a recovery probability estimate",
+  "sources": {
+    "scripts/diagnose_efa_c5.py": "23f0311ff9ac3bfafc2ebead941566b759fd56d8c493cfbdc44785050d7c77d6",
+    "src/eog_controls/feedback_audit.py": "1b29868324cc0dbe235653128da78f0b05d49f612846401ff647f864740a9257",
+    "src/dual_factor/efa_closure.py": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5",
+    "results/dual_factor_efa_closure_1202/phase_0_six.csv": "18adbeeeb1c35b57209b01f31e02bcb113177ea4645f41dc0136b2cfa3dbb8bd"
+  }
+}

@@ -1,0 +1,1012 @@
+[
+  {
+    "fold": 0,
+    "model": "six_lr",
+    "heldout_subject": "1",
+    "validation_subject": "11",
+    "train_subjects": [
+      "10",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1876263336249141,
+      5418.30540392297,
+      169.38658667116206,
+      1.9391501124437778,
+      2.9821190906138195,
+      4.601756278159201
+    ],
+    "feature_scaler_scale": [
+      0.1284570499211602,
+      4567.544879077633,
+      98.3493381783545,
+      0.30518560929145183,
+      0.5567250914511022,
+      0.7176955778282605
+    ],
+    "coefficients": [
+      [
+        3.7421648042278552,
+        -0.0541314464855028,
+        -0.07883240700308233,
+        0.26590243832559074,
+        -0.4436699227800627,
+        0.46615071464291025
+      ]
+    ],
+    "intercept": [
+      0.24594718780892405
+    ],
+    "n_iter": [
+      17
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 0,
+    "model": "global_lr",
+    "heldout_subject": "1",
+    "validation_subject": "11",
+    "train_subjects": [
+      "10",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1876263336249141,
+      5418.30540392297,
+      169.38658667116206,
+      1.9391501124437778,
+      2.9821190906138195,
+      4.601756278159201
+    ],
+    "feature_scaler_scale": [
+      0.1284570499211602,
+      4567.544879077633,
+      98.3493381783545,
+      0.30518560929145183,
+      0.5567250914511022,
+      0.7176955778282605
+    ],
+    "coefficients": [
+      [
+        -0.3165246911616712
+      ]
+    ],
+    "intercept": [
+      0.0025340665435487726
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 1,
+    "model": "six_lr",
+    "heldout_subject": "10",
+    "validation_subject": "13",
+    "train_subjects": [
+      "1",
+      "11",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1333,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1802093836809037,
+      5290.660231015657,
+      156.67794383144272,
+      1.8569123250874562,
+      3.088047082071056,
+      4.724622690282068
+    ],
+    "feature_scaler_scale": [
+      0.12815844836646428,
+      4600.138309094099,
+      100.34993466516747,
+      0.3482632058871741,
+      0.519245319405254,
+      0.6385668647789358
+    ],
+    "coefficients": [
+      [
+        2.7862681516581667,
+        -0.16144940731309992,
+        -0.1727056582902081,
+        -0.18582281810227216,
+        -0.44736443428355416,
+        0.1426439362875207
+      ]
+    ],
+    "intercept": [
+      0.17924047326642908
+    ],
+    "n_iter": [
+      18
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 1,
+    "model": "global_lr",
+    "heldout_subject": "10",
+    "validation_subject": "13",
+    "train_subjects": [
+      "1",
+      "11",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1333,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1802093836809037,
+      5290.660231015657,
+      156.67794383144272,
+      1.8569123250874562,
+      3.088047082071056,
+      4.724622690282068
+    ],
+    "feature_scaler_scale": [
+      0.12815844836646428,
+      4600.138309094099,
+      100.34993466516747,
+      0.3482632058871741,
+      0.519245319405254,
+      0.6385668647789358
+    ],
+    "coefficients": [
+      [
+        -0.35346529038778146
+      ]
+    ],
+    "intercept": [
+      0.00459849434330531
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 2,
+    "model": "six_lr",
+    "heldout_subject": "11",
+    "validation_subject": "2",
+    "train_subjects": [
+      "1",
+      "10",
+      "13",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1845361333244745,
+      5254.003106964142,
+      159.6510617048081,
+      1.8598218078460769,
+      3.0224871547360905,
+      4.630541856401995
+    ],
+    "feature_scaler_scale": [
+      0.12884633086257474,
+      4571.795885829564,
+      93.56214644538274,
+      0.30298336213585686,
+      0.5611336603192341,
+      0.7008563851207045
+    ],
+    "coefficients": [
+      [
+        3.3945497852502347,
+        0.05777265718209893,
+        -0.38166432581451015,
+        -0.03179007764412371,
+        -0.6473901235884084,
+        0.513313225850812
+      ]
+    ],
+    "intercept": [
+      0.2189691701190989
+    ],
+    "n_iter": [
+      17
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 2,
+    "model": "global_lr",
+    "heldout_subject": "11",
+    "validation_subject": "2",
+    "train_subjects": [
+      "1",
+      "10",
+      "13",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1845361333244745,
+      5254.003106964142,
+      159.6510617048081,
+      1.8598218078460769,
+      3.0224871547360905,
+      4.630541856401995
+    ],
+    "feature_scaler_scale": [
+      0.12884633086257474,
+      4571.795885829564,
+      93.56214644538274,
+      0.30298336213585686,
+      0.5611336603192341,
+      0.7008563851207045
+    ],
+    "coefficients": [
+      [
+        -0.320660995226759
+      ]
+    ],
+    "intercept": [
+      0.0029073769562195525
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 3,
+    "model": "six_lr",
+    "heldout_subject": "13",
+    "validation_subject": "4",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1276,
+    "n_validation_rows_not_used_in_fit": 173,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1700367290226848,
+      5110.246271288626,
+      155.60309245699924,
+      1.8628412356321844,
+      3.079411579419572,
+      4.714358520798817
+    ],
+    "feature_scaler_scale": [
+      0.02485779041971496,
+      1525.7485793531555,
+      71.75626043676245,
+      0.32303094519926057,
+      0.4917957815887305,
+      0.6073418988431248
+    ],
+    "coefficients": [
+      [
+        0.5878267214327946,
+        -0.5095990218064157,
+        -0.15837479885747063,
+        0.011073786972417747,
+        0.02696362463679493,
+        0.028329286944780433
+      ]
+    ],
+    "intercept": [
+      0.015242362451099632
+    ],
+    "n_iter": [
+      8
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 3,
+    "model": "global_lr",
+    "heldout_subject": "13",
+    "validation_subject": "4",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1276,
+    "n_validation_rows_not_used_in_fit": 173,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.1700367290226848,
+      5110.246271288626,
+      155.60309245699924,
+      1.8628412356321844,
+      3.079411579419572,
+      4.714358520798817
+    ],
+    "feature_scaler_scale": [
+      0.02485779041971496,
+      1525.7485793531555,
+      71.75626043676245,
+      0.32303094519926057,
+      0.4917957815887305,
+      0.6073418988431248
+    ],
+    "coefficients": [
+      [
+        0.1412547935414551
+      ]
+    ],
+    "intercept": [
+      -0.00021002180706261152
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 4,
+    "model": "six_lr",
+    "heldout_subject": "2",
+    "validation_subject": "5",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18310804102308448,
+      5231.236717156813,
+      168.0596019259982,
+      1.8495847388805593,
+      3.0181882200424837,
+      4.6207806311782305
+    ],
+    "feature_scaler_scale": [
+      0.12904457390405694,
+      4574.541824905237,
+      90.41006270775738,
+      0.3165851416223348,
+      0.5407862928094227,
+      0.6758636471694129
+    ],
+    "coefficients": [
+      [
+        4.000051875153524,
+        0.22199832895631416,
+        -1.128114770669375,
+        -0.225154774716959,
+        -0.6989295539485421,
+        0.309463952101884
+      ]
+    ],
+    "intercept": [
+      0.2422055870284239
+    ],
+    "n_iter": [
+      18
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 4,
+    "model": "global_lr",
+    "heldout_subject": "2",
+    "validation_subject": "5",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18310804102308448,
+      5231.236717156813,
+      168.0596019259982,
+      1.8495847388805593,
+      3.0181882200424837,
+      4.6207806311782305
+    ],
+    "feature_scaler_scale": [
+      0.12904457390405694,
+      4574.541824905237,
+      90.41006270775738,
+      0.3165851416223348,
+      0.5407862928094227,
+      0.6758636471694129
+    ],
+    "coefficients": [
+      [
+        -0.29582357904742645
+      ]
+    ],
+    "intercept": [
+      0.002423770679487537
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 5,
+    "model": "six_lr",
+    "heldout_subject": "4",
+    "validation_subject": "6",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "5",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1218,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.17168011863232863,
+      5267.305075345134,
+      162.8706743775875,
+      1.868534482758621,
+      3.042170470080813,
+      4.656772565164602
+    ],
+    "feature_scaler_scale": [
+      0.027939898651164554,
+      1343.4281422615286,
+      69.9497619897789,
+      0.3209556905934982,
+      0.5155715089875448,
+      0.6413466856841399
+    ],
+    "coefficients": [
+      [
+        1.1659587715935216,
+        -0.6236680358430097,
+        -0.15596829413324412,
+        -0.12858503248440029,
+        -0.2938680384059854,
+        0.5757761403956766
+      ]
+    ],
+    "intercept": [
+      0.05006939552950408
+    ],
+    "n_iter": [
+      12
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 5,
+    "model": "global_lr",
+    "heldout_subject": "4",
+    "validation_subject": "6",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "5",
+      "7",
+      "8"
+    ],
+    "n_train_rows": 1218,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.17168011863232863,
+      5267.305075345134,
+      162.8706743775875,
+      1.868534482758621,
+      3.042170470080813,
+      4.656772565164602
+    ],
+    "feature_scaler_scale": [
+      0.027939898651164554,
+      1343.4281422615286,
+      69.9497619897789,
+      0.3209556905934982,
+      0.5155715089875448,
+      0.6413466856841399
+    ],
+    "coefficients": [
+      [
+        0.14604064429316752
+      ]
+    ],
+    "intercept": [
+      -0.00019468148033619293
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 6,
+    "model": "six_lr",
+    "heldout_subject": "5",
+    "validation_subject": "7",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18371503722340837,
+      5020.31084389775,
+      178.35669535126158,
+      1.882882152673663,
+      2.999564590747886,
+      4.593727067084732
+    ],
+    "feature_scaler_scale": [
+      0.12902469929893123,
+      4501.9024824627395,
+      94.96527549133046,
+      0.34442393499010293,
+      0.5595983967963161,
+      0.6992232157347748
+    ],
+    "coefficients": [
+      [
+        3.3346735320661276,
+        -0.021611648949129772,
+        -0.4534211031971382,
+        -0.19147223593109491,
+        -0.8253804816442142,
+        0.6182226170161805
+      ]
+    ],
+    "intercept": [
+      0.2184333730659687
+    ],
+    "n_iter": [
+      18
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 6,
+    "model": "global_lr",
+    "heldout_subject": "5",
+    "validation_subject": "7",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18371503722340837,
+      5020.31084389775,
+      178.35669535126158,
+      1.882882152673663,
+      2.999564590747886,
+      4.593727067084732
+    ],
+    "feature_scaler_scale": [
+      0.12902469929893123,
+      4501.9024824627395,
+      94.96527549133046,
+      0.34442393499010293,
+      0.5595983967963161,
+      0.6992232157347748
+    ],
+    "coefficients": [
+      [
+        -0.3059348925670941
+      ]
+    ],
+    "intercept": [
+      0.0024089708465924514
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 7,
+    "model": "six_lr",
+    "heldout_subject": "6",
+    "validation_subject": "8",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "7"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.17926444399461372,
+      5429.684713803512,
+      161.18763731748174,
+      1.837803129685157,
+      3.0765574533144258,
+      4.690371804205091
+    ],
+    "feature_scaler_scale": [
+      0.12832883926868568,
+      4524.384138140138,
+      95.51201708253315,
+      0.3387964292351218,
+      0.5306125560461606,
+      0.6518295374172933
+    ],
+    "coefficients": [
+      [
+        4.515470042962426,
+        -0.21520361952508832,
+        -0.2156046783530184,
+        -0.32816289895153805,
+        -0.6495472638866644,
+        0.6472292411621136
+      ]
+    ],
+    "intercept": [
+      0.307637020464436
+    ],
+    "n_iter": [
+      19
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 7,
+    "model": "global_lr",
+    "heldout_subject": "6",
+    "validation_subject": "8",
+    "train_subjects": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "7"
+    ],
+    "n_train_rows": 1217,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.17926444399461372,
+      5429.684713803512,
+      161.18763731748174,
+      1.837803129685157,
+      3.0765574533144258,
+      4.690371804205091
+    ],
+    "feature_scaler_scale": [
+      0.12832883926868568,
+      4524.384138140138,
+      95.51201708253315,
+      0.3387964292351218,
+      0.5306125560461606,
+      0.6518295374172933
+    ],
+    "coefficients": [
+      [
+        -0.19836036938990453
+      ]
+    ],
+    "intercept": [
+      0.0007854837789298824
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 8,
+    "model": "six_lr",
+    "heldout_subject": "7",
+    "validation_subject": "1",
+    "train_subjects": [
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18567486017015503,
+      5035.60485661473,
+      168.6555072330263,
+      1.906032296351824,
+      2.96780587301103,
+      4.570780076042627
+    ],
+    "feature_scaler_scale": [
+      0.12874916887647353,
+      4510.154907222247,
+      101.04560113600826,
+      0.33427456361672253,
+      0.5535567584323775,
+      0.7079478065781067
+    ],
+    "coefficients": [
+      [
+        3.220317202747286,
+        -0.06088319887080009,
+        -0.17294903557449384,
+        -0.10549866799739778,
+        -0.23581479249221435,
+        0.2162706458531774
+      ]
+    ],
+    "intercept": [
+      0.21411481725877557
+    ],
+    "n_iter": [
+      15
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 8,
+    "model": "global_lr",
+    "heldout_subject": "7",
+    "validation_subject": "1",
+    "train_subjects": [
+      "10",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 174,
+    "n_test_rows": 40,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18567486017015503,
+      5035.60485661473,
+      168.6555072330263,
+      1.906032296351824,
+      2.96780587301103,
+      4.570780076042627
+    ],
+    "feature_scaler_scale": [
+      0.12874916887647353,
+      4510.154907222247,
+      101.04560113600826,
+      0.33427456361672253,
+      0.5535567584323775,
+      0.7079478065781067
+    ],
+    "coefficients": [
+      [
+        -0.20178359637289087
+      ]
+    ],
+    "intercept": [
+      0.0006970867478826693
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 9,
+    "model": "six_lr",
+    "heldout_subject": "8",
+    "validation_subject": "10",
+    "train_subjects": [
+      "1",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18343343393158068,
+      5204.598741155755,
+      155.36716923464556,
+      1.8670236756621688,
+      3.060076264162148,
+      4.688138732343022
+    ],
+    "feature_scaler_scale": [
+      0.1286214822817404,
+      4588.028783565674,
+      97.25129944797773,
+      0.35142018331558866,
+      0.5321955402266239,
+      0.6518517340332852
+    ],
+    "coefficients": [
+      [
+        3.6836682667534473,
+        -0.07393806004466875,
+        -0.2776249242677468,
+        -0.2982289907793103,
+        -0.806718212924133,
+        0.6337672944544559
+      ]
+    ],
+    "intercept": [
+      0.24945894167016852
+    ],
+    "n_iter": [
+      16
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  },
+  {
+    "fold": 9,
+    "model": "global_lr",
+    "heldout_subject": "8",
+    "validation_subject": "10",
+    "train_subjects": [
+      "1",
+      "11",
+      "13",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "n_train_rows": 1275,
+    "n_validation_rows_not_used_in_fit": 116,
+    "n_test_rows": 60,
+    "C": 1.0,
+    "feature_scaler_mean": [
+      0.18343343393158068,
+      5204.598741155755,
+      155.36716923464556,
+      1.8670236756621688,
+      3.060076264162148,
+      4.688138732343022
+    ],
+    "feature_scaler_scale": [
+      0.1286214822817404,
+      4588.028783565674,
+      97.25129944797773,
+      0.35142018331558866,
+      0.5321955402266239,
+      0.6518517340332852
+    ],
+    "coefficients": [
+      [
+        -0.31703217925978927
+      ]
+    ],
+    "intercept": [
+      0.002967087606562481
+    ],
+    "n_iter": [
+      2
+    ],
+    "C_selection": "fixed_before_control_results; validation not used for tuning"
+  }
+]
