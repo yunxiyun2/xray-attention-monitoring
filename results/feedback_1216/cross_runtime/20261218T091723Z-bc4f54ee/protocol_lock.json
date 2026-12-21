@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "generator_seed": 2026122801,
+  "bootstrap_seed": 2026121801,
+  "bootstrap_iterations": 2000,
+  "scope": "Controlled covariance-root sensitivity, not additional power estimate",
+  "source_sha256": {
+    "scripts/inspect_efa_cross_runtime.py": "7ffffdccc28676a2249951c99bed6e587f3501c23d73cc3ebf4cb0ff86bb8571",
+    "src/eog_controls/feedback_audit.py": "1b29868324cc0dbe235653128da78f0b05d49f612846401ff647f864740a9257",
+    "src/dual_factor/efa_closure.py": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5",
+    "results/dual_factor_efa_closure_1202/phase_0_six.csv": "18adbeeeb1c35b57209b01f31e02bcb113177ea4645f41dc0136b2cfa3dbb8bd"
+  }
+}

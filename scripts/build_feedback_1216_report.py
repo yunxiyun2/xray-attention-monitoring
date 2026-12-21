@@ -11,6 +11,7 @@ from docx.shared import Inches, Pt
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'src'))
 from dual_factor.run_manifest import save_json, file_hash
+from eog_controls.report_evidence import evidence_narrative
 
 
 def load_run(value):
@@ -23,6 +24,11 @@ def load_run(value):
 
 def interval(ci, signed=True):
     return '['+', '.join(f'{v:+.3f}' if signed else f'{v:.3f}' for v in ci)+']'
+
+
+def display_path(path):
+    path = Path(path)
+    return str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)
 
 
 def markdown_docx(md, target):
@@ -61,6 +67,14 @@ def main(args):
     training, tr = load_run(args.training_run)
     c5, c5r = load_run(args.c5_run)
     c5s = c5r['bootstrap_summary']
+    training_lock = json.loads((training/'protocol_lock.json').read_text())
+    evidence = evidence_narrative(tr, training_lock, ar, ROOT)
+    inventory = pd.read_csv(provenance/'training_artifact_inventory.csv')
+    checkpoints = inventory[inventory.path.str.endswith('.pt')]
+    if len(checkpoints) != ar['checkpoint_references'] or int((~checkpoints.present).sum()) != ar['missing_checkpoints']:
+        raise ValueError('Artifact inventory and summary disagree')
+    if int((inventory.present & ~inventory.matches).sum()) != len(ar['present_artifact_hash_mismatches']):
+        raise ValueError('Artifact mismatch inventory and summary disagree')
     if pr['state_predictions_sha256'] != file_hash(controls/'state_predictions.csv'):
         raise ValueError('Power and controls inputs disagree')
     metrics = pd.read_csv(controls/'metrics.csv')
@@ -68,6 +82,11 @@ def main(args):
     rank = {r['baseline']: r for r in contrasts if r['calibration'] == 'rank'}
     p = pd.read_csv(power/'scenarios.csv')
     es = json.loads((efa/'simulation_summary.json').read_text())
+    recovery_text = '；'.join(f'{s["scenario"]}情景C5恢复率为{s["C5_pass_probability"]:.1%}' for s in es)
+    c5_text = (f'{recovery_text}。对第一份固定理想数据按原B=2000复核：proper比例={c5s["proper_fraction"]:.4f}，'
+        f'内部可容许比例={c5s["interior_proper_fraction"]:.4f}，联合比例={c5s["joint_fraction"]:.4f}。'
+        f'C5通过={c5s["C5_pass"]}，需结合内部解比例与区间条件解释；解析结构可恢复不保证当前14人/两指标因子配置的稳定性判据通过。'
+        '该结果不证明疲劳机制不存在，也不据此放宽原门槛。')
     model_table = ['| 模型 | raw AUC | rank AUC | center AUC | rank同人正确排序 |', '|---|---:|---:|---:|---:|']
     for name in ['full', 'six_mlp', 'pointwise', 'six_lr', 'global_lr']:
         f = metrics[metrics.model == name].set_index('calibration')
@@ -95,7 +114,7 @@ def main(args):
         else: info = f'BCE={check["binary_loss"]:.4f}, acc={check["accuracy"]:.3f}, pass={check["pass"]}'
         train_table.append(f'| {check["test"]} | {info} |')
     report = '\n'.join([
-        '# 12月16日反馈整改结果（12月18日本地执行）', '',
+        '# 12月16日反馈整改结果（12月18日最新运行复核版）', '',
         '本轮已补跑匹配six-LR，完成原两比较及扩展三比较Holm敏感性、90个功效情景、EFA已知结构恢复模拟、训练诊断、归档哈希核验和论文骨架。下述结果来自完成的运行目录；原实验文件保持原样。', '',
         '## 1. 匹配六指标基线与严格对照', '', *model_table, '', *contrast_table, '',
         'six-LR固定C=1、lbfgs、max_iter=2000，使用既有LOSO训练8人、验证1人（不参与拟合）、测试1人；训练样本按subject×label加权，标准化只在训练被试拟合。共享既定二分类标签、540测试窗与校准；没有深度模型的ordinal/pair/adversarial辅助目标，也不匹配参数量。因此它补的是线性基线，不是第三个“同监督/同容量深度模型”。', '',
@@ -111,24 +130,25 @@ def main(args):
         '已回读12/02各非重叠相位的一/二/三因子拟合，不重复伪造一个新对照。完整表在existing_model_comparisons.csv。六指标三因子df=0，四指标自由2/2 df=−1：均不能以低残差证明更优或作为结构成立证据。', '',
         f'解析4/2阳性对照：两种估计器、两情景联合判据全部通过={er["analytic_positive_control_pass"]}。', '', *efa_table, '',
         '每情景200个14人数据集，保留实际subject/record/window数量，每份数据100次整人bootstrap复用现有结构相关估计与bounded_uls/promax/C5判定。解析正常结构控制验证估计器可恢复已知信号；有限样本模拟把单次联合判据与C5稳定性分开。高SE/GTE情景叠加实际边际与AR(1)=.5；边际变换改变Pearson结构，故标为copula敏感性。该结果是指定生成机制下的恢复概率，不是实际14人的精确功效或“两个机制不存在”的证明。', '',
-        f'需要优先解释的判据行为：理想4/2情景的C5恢复率只有0.5%，高冗余情景为0。对第一份预先固定的理想数据，另按原B=2000复核：proper比例={c5s["proper_fraction"]:.4f}，内部可容许比例={c5s["interior_proper_fraction"]:.4f}，联合比例={c5s["joint_fraction"]:.4f}；载荷区间、交叉载荷、因子相关和congruence满足相应区间门槛，但熵指标唯一性逼近边界，内部解比例未达.95。解析管线可以恢复结构，而有限14人/两指标因子的稳定性判据经常拒绝已知结构，不能将原数据的低C5率直接解释为机制不存在。该诊断要求进一步校准识别条件与C5行为，不事后放宽原门槛。', '',
+        c5_text, '',
+        '上午与服务器的同种子模拟存在差异，不能将它直接解释为新增生物学发现。高斯生成协方差具有重复特征值，默认SVD采样的分解基在不同数值后端可能改变固定种子的样本。复现材料应保存生成样本/矩阵哈希与运行环境；具体定位证据见`docs/dual_factor/efa_cross_runtime_1218.md`。', '',
         '## 4. 训练管线排错', '', *train_table, '',
-        '真实six_mlp使用第一折训练被试的固定16个样本，关闭dropout/weight decay/噪声和辅助损失，复用生产compute_loss中的BCE。合成分布信号与时序反转信号使用独立生成的测试样本、固定单seed和预算；复用full/pointwise编码器，默认序列256点，不等于真实3840点原始EOG完整管线。pointwise时序控制的同多集样本应给近似同分数，chance行为是预期，不是模型失败。', '',
-        '当前缺windows.npy，因此真实full/pointwise的16样本过拟合尚未执行；原始EOG经过预处理后的标签绑定信号注入、完整辅助目标、真实独立被试验证也尚未执行。合成阳性不能把这些缺口标成通过。', '',
+        evidence['training_text'], '', evidence['common_pending'], '',
         '## 5. 复现材料与五查状态', '',
         f'完成记录核验：{ar["completed_tasks"]}任务、{ar["checkpoint_references"]}个.pt引用、缺失{ar["missing_checkpoints"]}个；现有文件哈希不符{len(ar["present_artifact_hash_mismatches"])}个；真实张量存在={ar["tensor_present"]}。当前预处理源码/配置独立哈希已保存；12/06特征提取历史哈希已逐项回读；11月历史缓存仍不能补成预处理逐点同源证明。', '',
+        evidence['archive_text'], '',
         '| 五查 | EFA | 新线 |', '|---|---|---|',
         '| 条件 | 14人/指标集/相关水平限定；不声称机制不存在 | 10人/540窗/已查看样本；记录级KSS分布已保存，可靠性不能从单次自评估计 |',
         '| 统计 | 复用整人bootstrap与原判据 | 配对CI、独立AUC重算、Holm敏感性已完成；不含重训练不确定性 |',
         '| 基线 | 现有1/2/3因子对照已整理；2/2识别限制已说明 | six-LR与six_mlp并列完成 |',
-        '| 管线 | 解析阳性+有限样本恢复完成 | 真实six_mlp过拟合与合成编码器阳性已执行；真实张量/完整原始管线仍缺 |',
+        f'| 管线 | 解析阳性+有限样本恢复完成 | {evidence["pipeline_text"]} |',
         '| 功效 | 200次条件恢复模拟；非实际总体精确power | 90个条件分数情景；非真实训练管线power |', '',
-        '五查当前为“已补证据、仍有明确缺口”，不宣称已经五查全过或“真负结果”。下一步优先恢复服务器张量和检查点，锁定真实信号排错，再决定外部数据可行性。', '',
+        '五查当前为“已补证据、仍有明确缺口”，不宣称已经五查全过或“真负结果”。'+evidence['next_action'], '',
         '## 6. 论文与投稿执行', '',
         '已产出8页写作容量分配与前4节成段的论文骨架，以及结果表、主图PNG/PDF、EFA边界章节、局限和结论。它是初稿骨架，不冒充已排版8页终稿。推荐IJCAI优先、ICML备选；官网日期已回读，具体模板/页数/双盲/LLM披露仍待CFP。未提交，未产生投稿编号。独立数据新增数量=0，取得渠道/时间尚无证据，书面暂定继续10人探索性稿，同时等待可行性材料。', '',
         '学校正式毕业要求尚无原文材料；2027-02-16投寄目标按老师反馈纳入倒排，不提升为已核实校规。', '',
         '## 7. 可复现索引', '',
-        *[f'- {name}：`{path.relative_to(ROOT)}`' for name,path in [('匹配对照',controls),('功效情景',power),('EFA恢复',efa),('原B=2000 C5诊断',c5),('训练诊断',training),('归档审计',provenance)]], '',
+        *[f'- {name}：`{display_path(path)}`' for name,path in [('匹配对照',controls),('功效情景',power),('EFA恢复',efa),('原B=2000 C5诊断',c5),('训练诊断',training),('归档审计',provenance)]], '',
         '- 完整执行方案：`docs/dual_factor/1216反馈整改执行计划.md`。',
         '- 当前论文：`docs/paper/paper_draft_1218.md`。',
     ])+'\n'
@@ -170,29 +190,32 @@ def main(args):
         '### 5.2 Calibration Reference Sensitivity', '',
         '在与分离参考共享的固定评价子集中，full全批参考AUC=.860、分离参考=.870，自然状态比例参考数量10/20时为.865/.870。该子集与主表全部540窗不同，不能把.860与主表.870当作相同评价集合。参考状态组成变化下full为.830–.875，six_mlp为.735/.750/.670；这些是参考采样敏感性，不是人群95%置信区间。600个不可估计重复源于相应参考窗数量不足，按不可估计保留，不择优删除后外推。', '',
         '### 5.3 Pipeline Controls', '', *efa_table, '', *train_table, '',
-        '解析结构控制、实际训练折六指标过拟合和独立合成信号测试提供局部管线证据。它们不能替代真实原始EOG全流程注入、缺失张量上的full/pointwise过拟合及外部被试验证。完整审计路径见整改报告。', '',
-        f'已知理想4/2在14人情景中C5恢复率为0.5%；对第一份固定数据以原2000次bootstrap诊断，内部可容许率为{c5s["interior_proper_fraction"]:.4f}，熵指标唯一性逼近边界，说明C5对该两指标因子/样本配置的行为需进一步校准。它构成测量识别条件的证据，不构成疲劳潜在机制不存在的证据。', '',
+        evidence['real_text']+'解析结构控制和独立合成信号测试提供局部管线证据。'+evidence['common_pending']+'完整审计路径见整改报告。', '',
+        c5_text, '',
         '## 6. Limitations', '',
         '当前评价来自10名DROZY被试，数据已经参与问题选择与模型修订，属于探索性方法对照。记录级KSS是自评困倦标签，不能从单次自评估计测量可靠性；没有独立设备、外部数据集或新增被试验证。固定预测bootstrap不包含重训练不确定性，LOSO共享训练被试；条件高斯功效不等同于实际管线功效。', '',
-        'rank与center依赖离线批次参考，不能据此声称在线/实时性能。full与six_mlp/pointwise虽统一预算和早停规则，优化动态仍不同；six-LR的辅助目标和容量不匹配。历史副本缺90个.pt与windows.npy，预测统计可复核，但权重级恢复与历史预处理逐点同源仍需服务器归档。合成控制只说明局部编码/损失路径行为，不把尚未执行的真实信号控制算作完成。', '',
+        'rank与center依赖离线批次参考，不能据此声称在线/实时性能。full与six_mlp/pointwise虽统一预算和早停规则，优化动态仍不同；six-LR的辅助目标和容量不匹配。'+evidence['paper_archive_text']+'历史缓存缺预处理独立源码哈希，因此当前源码哈希不补成历史预处理逐点同源证明。合成控制仅验证相应编码/损失路径。', '',
         '## 7. Conclusion', '',
         '本文将连续EOG疲劳判别的评价拆成输入表示、时间排列和校准参考三个可审计问题，并用共享被试配对结构给出效果区间。当前探索性样本支持明确评价条件与数据需求，连续输入和排列敏感性的独立增量仍需在预先锁定的独立被试上检验。该框架使后续研究能够围绕可识别的信息设计数据采集和对照。', '',
         '## 投稿前待补材料', '',
         '- 作者名单、贡献、利益冲突与LLM披露；官方模板、页数与双盲要求。',
         '- 正式引用核验与相关工作精简；审计附录及全部结果图表导出。',
-        '- 服务器原始张量和权重哈希恢复；真实full/pointwise单批过拟合与完整信号注入。',
+        '- '+evidence['archive_pending'],
+        '- '+evidence['next_action'],
         '- 新增独立数据取得可行性；没有数据时保持当前外推范围。',
     ])+'\n'
     paper_path = ROOT/'docs/paper/paper_draft_1218.md'; paper_path.parent.mkdir(exist_ok=True); paper_path.write_text(paper)
     readback = {}
-    for md in [report_path, paper_path]: readback[str(md.relative_to(ROOT))] = markdown_docx(md, md.with_suffix('.docx'))
+    for md in [report_path, paper_path]: readback[display_path(md)] = markdown_docx(md, md.with_suffix('.docx'))
     save_json(ROOT/'results/feedback_1216/delivery_index.json', {'runs': {
-        k: str(v.relative_to(ROOT)) for k,v in [('controls',controls),('power',power),('efa',efa),('c5_diagnostic',c5),('provenance',provenance),('training',training)]},
-        'outputs': {str(p.relative_to(ROOT)): file_hash(p) for p in [report_path, report_path.with_suffix('.docx'), paper_path, paper_path.with_suffix('.docx')]},
-        'current_delivery_source_sha256': {str(p.relative_to(ROOT)): file_hash(p) for p in [
+        k: display_path(v) for k,v in [('controls',controls),('power',power),('efa',efa),('c5_diagnostic',c5),('provenance',provenance),('training',training)]},
+        'outputs': {display_path(p): file_hash(p) for p in [report_path, report_path.with_suffix('.docx'), paper_path, paper_path.with_suffix('.docx')]},
+        'current_delivery_source_sha256': {display_path(p): file_hash(p) for p in [
             ROOT/'configs/feedback_1216.yaml', ROOT/'scripts/run_feedback_1216.py',
             ROOT/'scripts/check_feedback_training.py', ROOT/'scripts/diagnose_efa_c5.py',
-            Path(__file__), ROOT/'src/eog_controls/feedback.py', ROOT/'src/eog_controls/feedback_audit.py']},
+            Path(__file__), ROOT/'src/eog_controls/feedback.py', ROOT/'src/eog_controls/feedback_audit.py', ROOT/'src/eog_controls/report_evidence.py',
+            ROOT/'scripts/inspect_efa_cross_runtime.py', ROOT/'scripts/replay_efa_cross_runtime.py']},
+        'evidence_state': evidence,
         'word_readback': readback})
     print(report_path); print(paper_path); print(readback)
 

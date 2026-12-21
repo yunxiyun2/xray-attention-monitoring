@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "root": "default_svd",
+      "input_sha256": "81b99d7809a1c241a8a77272ca4186fad6ae9214c9fe71720c53526b07bef7b4",
+      "structural_matrix_max_difference": 0.0,
+      "source_interior_proper_fraction": 0.416,
+      "replay_interior_proper_fraction": 0.416,
+      "C5_pass": false
+    },
+    {
+      "root": "rotated_valid_svd",
+      "input_sha256": "b635ef01aeb040e3107226f47451a82ab0f06dbbbb6af64e5418e94dc9e4b02a",
+      "structural_matrix_max_difference": 0.0,
+      "source_interior_proper_fraction": 0.5105,
+      "replay_interior_proper_fraction": 0.5105,
+      "C5_pass": false
+    },
+    {
+      "root": "cholesky",
+      "input_sha256": "73e8bcc95ae90892d1ae8a142e371d90c0e8b5ef97f850a7c8ea903f68cff124",
+      "structural_matrix_max_difference": 0.0,
+      "source_interior_proper_fraction": 0.5405,
+      "replay_interior_proper_fraction": 0.5405,
+      "C5_pass": false
+    }
+  ],
+  "scope": "Same generated frames and bootstrap seeds; remaining differences reflect numeric computation rather than fresh signal generation"
+}

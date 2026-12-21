@@ -68,7 +68,7 @@ full为连续EOG SI-MSET编码器；six_mlp接收同窗六指标并使用训练�
 | pointwise | +0.020 | [-0.180, +0.260] | 0.453 | 0.453 | 未通过 |
 | six_lr | +0.170 | [-0.170, +0.530] | 不属原家族 | 0.336 | 未通过 |
 
-![主结果图](/Users/dengyunxi/Yunxi/graduate/xray-attention-monitoring/results/feedback_1216/controls/20261218T032108Z-ace12fb4/main_comparison.png)
+![主结果图](/Users/dengyunxi/Yunxi/graduate/xray-attention-monitoring/results/feedback_1216/controls/20261218T072646Z-0f19395b/main_comparison.png)
 
 full的点估计高于两种六指标模型，当前配对区间覆盖零；对pointwise的点差为.020。这组结果报告当前精度下的增量范围，不证明效果等价或时序排列没有作用。
 
@@ -90,27 +90,28 @@ full的点估计高于两种六指标模型，当前配对区间覆盖零；对p
 
 | 14人模拟情景 | 单次联合判据恢复率 | C5恢复率 | C5的MC95%区间 | 平均SE/GTE r |
 |---|---:|---:|---|---:|
-| ideal_4_2 | 0.470 | 0.005 | [0.001, 0.028] | 0.670 |
-| redundant_entropy_4_2 | 0.430 | 0.000 | [0.000, 0.019] | 0.910 |
+| ideal_4_2 | 0.480 | 0.000 | [0.000, 0.019] | 0.669 |
+| redundant_entropy_4_2 | 0.530 | 0.000 | [0.000, 0.019] | 0.910 |
 
 | 训练诊断 | 已得结果 |
 |---|---|
 | overfit_real_six_mlp | BCE=0.0051, acc=1.000, pass=True |
-| overfit_real_full_pointwise | not_run_missing_windows_npy |
-| positive_distribution_full | 独立合成测试AUC=0.989, acc=0.922 |
+| overfit_real_full | BCE=0.0034, acc=1.000, pass=True |
+| overfit_real_pointwise | BCE=0.0053, acc=1.000, pass=True |
+| positive_distribution_full | 独立合成测试AUC=0.990, acc=0.828 |
 | positive_distribution_pointwise | 独立合成测试AUC=1.000, acc=1.000 |
 | positive_temporal_full | 独立合成测试AUC=1.000, acc=1.000 |
-| positive_temporal_pointwise | 独立合成测试AUC=0.492, acc=0.500；同多集反转logit最大差=8.94e-08，期望近似chance |
+| positive_temporal_pointwise | 独立合成测试AUC=0.501, acc=0.500；同多集反转logit最大差=1.42e-07，期望近似chance |
 
-解析结构控制、实际训练折六指标过拟合和独立合成信号测试提供局部管线证据。它们不能替代真实原始EOG全流程注入、缺失张量上的full/pointwise过拟合及外部被试验证。完整审计路径见整改报告。
+三个模型的真实训练折16样本过拟合均已执行并通过（BCE<.01、准确率100%）。解析结构控制和独立合成信号测试提供局部管线证据。原始EOG经过预处理后的标签绑定信号注入、完整辅助目标和真实独立被试验证尚未完成；合成阳性对照不替代这些证据。完整审计路径见整改报告。
 
-已知理想4/2在14人情景中C5恢复率为0.5%；对第一份固定数据以原2000次bootstrap诊断，内部可容许率为0.4135，熵指标唯一性逼近边界，说明C5对该两指标因子/样本配置的行为需进一步校准。它构成测量识别条件的证据，不构成疲劳潜在机制不存在的证据。
+ideal_4_2情景C5恢复率为0.0%；redundant_entropy_4_2情景C5恢复率为0.0%。对第一份固定理想数据按原B=2000复核：proper比例=1.0000，内部可容许比例=0.5635，联合比例=0.5635。C5通过=False，需结合内部解比例与区间条件解释；解析结构可恢复不保证当前14人/两指标因子配置的稳定性判据通过。该结果不证明疲劳机制不存在，也不据此放宽原门槛。
 
 ## 6. Limitations
 
 当前评价来自10名DROZY被试，数据已经参与问题选择与模型修订，属于探索性方法对照。记录级KSS是自评困倦标签，不能从单次自评估计测量可靠性；没有独立设备、外部数据集或新增被试验证。固定预测bootstrap不包含重训练不确定性，LOSO共享训练被试；条件高斯功效不等同于实际管线功效。
 
-rank与center依赖离线批次参考，不能据此声称在线/实时性能。full与six_mlp/pointwise虽统一预算和早停规则，优化动态仍不同；six-LR的辅助目标和容量不匹配。历史副本缺90个.pt与windows.npy，预测统计可复核，但权重级恢复与历史预处理逐点同源仍需服务器归档。合成控制只说明局部编码/损失路径行为，不把尚未执行的真实信号控制算作完成。
+rank与center依赖离线批次参考，不能据此声称在线/实时性能。full与six_mlp/pointwise虽统一预算和早停规则，优化动态仍不同；six-LR的辅助目标和容量不匹配。实验服务器上的90个历史权重与真实张量已通过保存哈希核验，复现材料具有文件级完整性证据。历史缓存缺预处理独立源码哈希，因此当前源码哈希不补成历史预处理逐点同源证明。合成控制仅验证相应编码/损失路径。
 
 ## 7. Conclusion
 
@@ -120,5 +121,6 @@ rank与center依赖离线批次参考，不能据此声称在线/实时性能。
 
 - 作者名单、贡献、利益冲突与LLM披露；官方模板、页数与双盲要求。
 - 正式引用核验与相关工作精简；审计附录及全部结果图表导出。
-- 服务器原始张量和权重哈希恢复；真实full/pointwise单批过拟合与完整信号注入。
+- 服务器历史权重与张量已由审计核验；如需在Mac权重级复现，另同步Git忽略的大文件。
+- 下一步开展完整原始信号注入与独立数据可行性核验；不重复把已完成的真实单批过拟合列为待执行。
 - 新增独立数据取得可行性；没有数据时保持当前外推范围。

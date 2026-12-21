@@ -1,0 +1,60 @@
+{
+  "singular_values": [
+    3.168318451523703,
+    1.5212815484762958,
+    0.3276000000000003,
+    0.32760000000000017,
+    0.3276000000000001,
+    0.3276000000000001
+  ],
+  "root_outcomes": [
+    {
+      "root": "default_svd",
+      "covariance_max_error": 7.771561172376096e-16,
+      "generated_frame_sha256": "81b99d7809a1c241a8a77272ca4186fad6ae9214c9fe71720c53526b07bef7b4",
+      "max_frame_difference_vs_numpy_default": 1.7763568394002505e-15,
+      "interior_proper_fraction": 0.416,
+      "joint_fraction": 0.416,
+      "C5_pass": false
+    },
+    {
+      "root": "rotated_valid_svd",
+      "covariance_max_error": 6.661338147750939e-16,
+      "generated_frame_sha256": "b635ef01aeb040e3107226f47451a82ab0f06dbbbb6af64e5418e94dc9e4b02a",
+      "max_frame_difference_vs_numpy_default": 1.300742514645505,
+      "interior_proper_fraction": 0.5105,
+      "joint_fraction": 0.5105,
+      "C5_pass": false
+    },
+    {
+      "root": "cholesky",
+      "covariance_max_error": 0.0,
+      "generated_frame_sha256": "73e8bcc95ae90892d1ae8a142e371d90c0e8b5ef97f850a7c8ea903f68cff124",
+      "max_frame_difference_vs_numpy_default": 8.79056156238332,
+      "interior_proper_fraction": 0.5405,
+      "joint_fraction": 0.5405,
+      "C5_pass": false
+    }
+  ],
+  "historical_comparison": [
+    {
+      "run": "results/feedback_1216/efa_c5_diagnostic/20261218T033051Z-0b74716d",
+      "generator_seed": 2026122801,
+      "bootstrap_seed": 2026121801,
+      "input_sha256": "18adbeeeb1c35b57209b01f31e02bcb113177ea4645f41dc0136b2cfa3dbb8bd",
+      "local_default_loading_max_difference": 1.046152608985551e-09,
+      "historical_interior_proper_fraction": 0.4135
+    },
+    {
+      "run": "results/feedback_1216/efa_c5_diagnostic/20261218T072645Z-bf090e57",
+      "generator_seed": 2026122801,
+      "bootstrap_seed": 2026121801,
+      "input_sha256": "18adbeeeb1c35b57209b01f31e02bcb113177ea4645f41dc0136b2cfa3dbb8bd",
+      "local_default_loading_max_difference": 0.0745902411681233,
+      "historical_interior_proper_fraction": 0.5635
+    }
+  ],
+  "conclusion": "Different valid covariance roots change fixed-seed realized samples and finite-sample decisions while preserving population covariance",
+  "causal_scope": "Demonstrates a sufficient mechanism and reproduces the local historical input; server generated frames/root/environment were not archived, so exact server root and any optimizer contribution remain unverified",
+  "recommended_future_protocol": "Version a Cholesky sampling protocol; archive generated frames, structural matrices and environment; replay the same frames across nodes to separate sampling from optimizer differences; do not replace historical results"
+}

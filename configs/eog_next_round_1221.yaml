@@ -1,0 +1,32 @@
+protocol: eog-next-round-2026-12-21
+historical_run: results/eog_followup/training/20261206T094218Z-83bd4b26
+output_root: results/eog_next_round_1221
+device: cuda
+seed: 2026122101
+raw_controls:
+  cases: ['null', distribution, temporal]
+  amplitude_mad: 3.0
+  temporal_hz: [2.0, 5.0]
+  min_paired_windows_per_subject: 20
+  diagnostic_folds: [0, 3, 6]
+  diagnostic_seeds: [2026112121]
+  formal_seeds: [2026112121, 2026112122, 2026112123]
+  models: [full, pointwise]
+  supervision: binary_only_with_unchanged_architecture
+  training_overrides:
+    noise_std: 0.0
+    bce_weight: 1.0
+    ordinal_weight: 0.0
+    pair_weight: 0.0
+    adversarial_weight: 0.0
+    windows_per_intermediate: 0
+  signal_gate_auc: 0.90
+  null_auc_tolerance: 0.10
+gradient_audit:
+  models: [full, six_mlp, pointwise]
+  folds: [0, 3, 6]
+  seeds: [2026112121, 2026112122, 2026112123]
+  batches_per_checkpoint: 8
+  batch_subjects: 4
+  windows_per_state: 4
+  windows_per_intermediate: 2

@@ -1,0 +1,28 @@
+{
+  "protocol": "eog-next-round-2026-12-21",
+  "server_runs_started": false,
+  "scientific_result": false,
+  "tests": {
+    "passed": 179,
+    "skipped_missing_data": 8,
+    "new_protocol_tests_passed": 6
+  },
+  "planned_counts": {
+    "raw_training_smoke_fits": 6,
+    "raw_training_diagnostic_fits": 18,
+    "optional_raw_training_full_fits": 180,
+    "gradient_checkpoints": 27,
+    "gradient_batches": 216
+  },
+  "files_sha256": {
+    "configs/eog_next_round_1221.yaml": "37ffd967409b64bb6a8c9968e93c7087ed59c716cb0d32b2c92b1d2aa5dc702e",
+    "scripts/run_eog_next_round.py": "607a3eb084b03c9093223dfb3dec2cadbe139c5af65bb748ec9a380e7cbadd5c",
+    "src/eog_controls/next_round.py": "02f5813ef3dc5a0636fad742061dec3caf94a397dcf143df5ea84fa26c5e1f1e",
+    "src/eog_controls/raw_signal_controls.py": "89e73d63ec03ea25fbf7a967e6734dbdbd0f5fb1118e686ecb3c31f8d7e78bba",
+    "src/eog_controls/gradient_audit.py": "b4f9b3764e09a2a8752b184db0ef24d43e0350710773be450e40d0e5a1a435b7",
+    "tests/eog_controls/test_next_round.py": "035c3a842ffb29448c7e4ffae1593cf328a45ea093c8ebdc9800c8f95f3ed4f1",
+    "docs/superpowers/specs/2026-12-21-eog-next-round.md": "7c04bee61170ed59e46181541278212a364edda0dfc4743d05c008f428d7ce0f",
+    "docs/superpowers/plans/2026-12-21-eog-next-round-plan.md": "33c2ee89b9c3d96d4fe5525248437e00e5913e8be44721bb1926f7bafcc8f6a5",
+    "docs/dual_factor/eog_next_round_1221_acceptance.md": "e3f4ecfbd58fee2ff996e47d8f2573204791a429721ddcdae335fc94288ad441"
+  }
+}

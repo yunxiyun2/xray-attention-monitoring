@@ -1,37 +1,71 @@
 {
   "runs": {
-    "controls": "results/feedback_1216/controls/20261218T032108Z-ace12fb4",
-    "power": "results/feedback_1216/power/20261218T032122Z-8f9a7eb7",
-    "efa": "results/feedback_1216/efa/20261218T032213Z-260170ae",
-    "c5_diagnostic": "results/feedback_1216/efa_c5_diagnostic/20261218T033051Z-0b74716d",
-    "provenance": "results/feedback_1216/provenance/20261218T032213Z-c29fa455",
-    "training": "results/feedback_1216/training_checks/20261218T032348Z-bea662ba"
+    "controls": "results/feedback_1216/controls/20261218T072646Z-0f19395b",
+    "power": "results/feedback_1216/power/20261218T072655Z-1befc2ea",
+    "efa": "results/feedback_1216/efa/20261218T072645Z-3abcd96e",
+    "c5_diagnostic": "results/feedback_1216/efa_c5_diagnostic/20261218T072645Z-bf090e57",
+    "provenance": "results/feedback_1216/provenance/20261218T072645Z-2e7e008e",
+    "training": "results/feedback_1216/training_checks/20261218T072646Z-749d224f"
   },
   "outputs": {
-    "docs/biweekly_report/1216反馈整改结果-12-18.md": "83f6efedb57a2232235e7b0014f66ea744d984086cdd6840ebe2144d39c23da3",
-    "docs/biweekly_report/1216反馈整改结果-12-18.docx": "7327f7147bca4ec906ad49e99ac177368afc4e4690c28c69ef758a1baaa3193e",
-    "docs/paper/paper_draft_1218.md": "15805237957a138ef965e1241203ec04ce818e9e8d724de5b7ec3a16fd9cdb11",
-    "docs/paper/paper_draft_1218.docx": "aaad6f7eb80dafa9eacfc4a064717c077ba719c83f127df29aa58c033decb6a4"
+    "docs/biweekly_report/1216反馈整改结果-12-18.md": "d7b7be0e79a448bdd79b8b39ffaf1602d09d45f111953746b90415ccf96cdf54",
+    "docs/biweekly_report/1216反馈整改结果-12-18.docx": "39e04abcc9c0ba6b85ef35963318dedf775c2dadec4198b954938ca9f4dc5fd8",
+    "docs/paper/paper_draft_1218.md": "a18303260c78996e3d31fd14a681299a94fb2a314f8d774d04431d61ed99adf2",
+    "docs/paper/paper_draft_1218.docx": "7e2f66a19698a346213e234cd8c509c3ad8637acd787d4ca864debbfc1753d86"
   },
   "current_delivery_source_sha256": {
     "configs/feedback_1216.yaml": "cc884d3295b6d7fdeb58f23cb0a969d18ae8450530475aec31b2f14e80f03bde",
     "scripts/run_feedback_1216.py": "f09c07fafd742572488aec8a77d6c21da939609ed4e8bc386d75db51a31a00b8",
     "scripts/check_feedback_training.py": "b358d7f5686ce34cc4aba1e2549686e8c07cbb6d4ce0b6d6e24dc3b9f4a5ae28",
     "scripts/diagnose_efa_c5.py": "23f0311ff9ac3bfafc2ebead941566b759fd56d8c493cfbdc44785050d7c77d6",
-    "scripts/build_feedback_1216_report.py": "03a4ee7039d0917049e27f57e79df2e6cb1ce07463b1ff58126fdbc51c80d9d5",
+    "scripts/build_feedback_1216_report.py": "f78f0bc96ea4f351807c61b520fb1245a05b284bae4adc26b0195fee3ec654f2",
     "src/eog_controls/feedback.py": "b1a990a60d96f05f5480b3e31739d3e8175a4db82ee3a3dd488723cff57eb5ca",
-    "src/eog_controls/feedback_audit.py": "1b29868324cc0dbe235653128da78f0b05d49f612846401ff647f864740a9257"
+    "src/eog_controls/feedback_audit.py": "1b29868324cc0dbe235653128da78f0b05d49f612846401ff647f864740a9257",
+    "src/eog_controls/report_evidence.py": "2a079aec0319be4fde9b62de291d22d356aafb70109714d99383ec971c619074",
+    "scripts/inspect_efa_cross_runtime.py": "7ffffdccc28676a2249951c99bed6e587f3501c23d73cc3ebf4cb0ff86bb8571",
+    "scripts/replay_efa_cross_runtime.py": "79a95e66d8efa6e836de4e2b8ebc699d382cf773b52af720e6d3dfa8e9636a04"
+  },
+  "evidence_state": {
+    "training_text": "三个模型的真实训练折16样本过拟合均已执行并通过（BCE<.01、准确率100%）。测试使用第一折训练被试的固定16样本，关闭dropout/weight decay/噪声和辅助损失，复用生产compute_loss中的BCE。本次合成序列为3840点；合成分布/时序任务使用独立生成测试样本、固定单seed和预算。输入长度一致不等于经过真实原始EOG完整预处理。pointwise对同多集反转样本的近似chance行为符合预期。",
+    "real_text": "三个模型的真实训练折16样本过拟合均已执行并通过（BCE<.01、准确率100%）。",
+    "archive_text": "执行节点归档审计确认：90个历史.pt均存在且匹配保存哈希，真实张量哈希也通过。该结论来自指定运行的审计，不等于文件已复制到当前Mac。当前Mac文件检查：本地.pt数量=0，windows.npy存在=False。",
+    "archive_pending": "服务器历史权重与张量已由审计核验；如需在Mac权重级复现，另同步Git忽略的大文件。",
+    "pipeline_text": "真实full/six_mlp/pointwise过拟合与合成编码器阳性已执行；完整原始信号管线仍待验证",
+    "paper_archive_text": "实验服务器上的90个历史权重与真实张量已通过保存哈希核验，复现材料具有文件级完整性证据。",
+    "next_action": "下一步开展完整原始信号注入与独立数据可行性核验；不重复把已完成的真实单批过拟合列为待执行。",
+    "common_pending": "原始EOG经过预处理后的标签绑定信号注入、完整辅助目标和真实独立被试验证尚未完成；合成阳性对照不替代这些证据。",
+    "real_passed": [
+      "overfit_real_full",
+      "overfit_real_six_mlp",
+      "overfit_real_pointwise"
+    ],
+    "execution_node_archive_verified": true,
+    "local_checkpoint_count": 0,
+    "local_tensor_present": false
   },
   "word_readback": {
     "docs/biweekly_report/1216反馈整改结果-12-18.md": {
-      "paragraphs": 35,
+      "paragraphs": 37,
       "tables": 6,
-      "bytes": 83725
+      "bytes": 81003
     },
     "docs/paper/paper_draft_1218.md": {
-      "paragraphs": 42,
+      "paragraphs": 43,
       "tables": 6,
-      "bytes": 85356
+      "bytes": 82636
     }
+  },
+  "supporting_evidence_sha256": {
+    "docs/dual_factor/efa_cross_runtime_1218.md": "fb8e6d1f5d37a28c4ad14c134852d0cf5143be9cbff307b2241803c5f534cf3b",
+    "docs/dual_factor/1216反馈整改执行计划.md": "bc53b57a38b8877346ff63a9b691934c679437bb5392e30a12c3e1f8a5bf34a3",
+    "results/feedback_1216/cross_runtime/20261218T091723Z-bc4f54ee/result.json": "099cb0b9f7ca64086582d0c708da78408b96f53d222ae8d144184c14c066b277",
+    "results/feedback_1216/cross_runtime_replay/20261218T091925Z-c176982d/result.json": "53bca81189fb7d15af117f748bc2422a28e0c94852cd5cfb3aeebe9c8d64d2a8"
+  },
+  "verification": {
+    "tests_passed": 173,
+    "tests_skipped_missing_data": 8,
+    "word_readback": "passed",
+    "fixed_frame_local_replay": "three structural matrices and C5 fractions matched",
+    "server_replay": "not_executed"
   }
 }
