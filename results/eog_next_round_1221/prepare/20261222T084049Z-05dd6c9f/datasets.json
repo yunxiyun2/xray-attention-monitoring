@@ -1,0 +1,35 @@
+{
+  "null": {
+    "tensor_sha256": "d84770d8afe019b28635f8624352ac5a9da01808eafe16775be348d7126122e1",
+    "metadata_sha256": "b72cc5a820564eadc04aebbd4f2d5e4b97f39002709ad65451021060deb51ec0",
+    "n_windows": 1080,
+    "n_subjects": 10,
+    "shape": [
+      1080,
+      3,
+      3840
+    ]
+  },
+  "distribution": {
+    "tensor_sha256": "e6409d4fdf2ca7215db5eae834e72f7cfad8e9ef95b4b9a7b4ec6a4eb2284b2f",
+    "metadata_sha256": "ed8e353b68592903d8645f73879234ab2ce1089b1035f79cc04bf5e2f64909c6",
+    "n_windows": 1080,
+    "n_subjects": 10,
+    "shape": [
+      1080,
+      3,
+      3840
+    ]
+  },
+  "temporal": {
+    "tensor_sha256": "fe11739c32b5d3ed065e2e42b632b838ccc163faf1cc82f85b98a24e76c07591",
+    "metadata_sha256": "406538d74c0263899f6486f7ef56e396a8f831815b360a2b6fc106b80282df81",
+    "n_windows": 1080,
+    "n_subjects": 10,
+    "shape": [
+      1080,
+      3,
+      3840
+    ]
+  }
+}

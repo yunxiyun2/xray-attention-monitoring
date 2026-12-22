@@ -1,0 +1,12 @@
+{
+  "stage": "raw_training",
+  "tier": "smoke",
+  "n_fits": 6,
+  "diagnostic_gate_pass": false,
+  "gate_details": [],
+  "prepared_run": "/bigdisk/dyx/xray-attention-monitoring/results/eog_next_round_1221/prepare/20261222T084049Z-05dd6c9f",
+  "smoke_only": true,
+  "scope": "Known-signal shadow task, not new evidence of real fatigue increment or external generalization",
+  "supervision": "BCE only with unchanged full/pointwise architecture; production optimizer/budget/early stop reused",
+  "formal_gate_warning": "Passing diagnostic checks only permits larger diagnostic replication; not a scientific positive claim"
+}

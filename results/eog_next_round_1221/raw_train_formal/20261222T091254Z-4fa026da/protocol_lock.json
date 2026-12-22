@@ -1,0 +1,185 @@
+{
+  "stage": "raw_train_formal",
+  "status": "complete",
+  "fingerprint": {
+    "cfg": {
+      "protocol": "eog-next-round-2026-12-21",
+      "historical_run": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+      "output_root": "results/eog_next_round_1221",
+      "device": "cuda",
+      "seed": 2026122101,
+      "raw_controls": {
+        "cases": [
+          "null",
+          "distribution",
+          "temporal"
+        ],
+        "amplitude_mad": 3.0,
+        "temporal_hz": [
+          2.0,
+          5.0
+        ],
+        "min_paired_windows_per_subject": 20,
+        "diagnostic_folds": [
+          0,
+          3,
+          6
+        ],
+        "diagnostic_seeds": [
+          2026112121
+        ],
+        "formal_seeds": [
+          2026112121,
+          2026112122,
+          2026112123
+        ],
+        "models": [
+          "full",
+          "pointwise"
+        ],
+        "supervision": "binary_only_with_unchanged_architecture",
+        "training_overrides": {
+          "noise_std": 0.0,
+          "bce_weight": 1.0,
+          "ordinal_weight": 0.0,
+          "pair_weight": 0.0,
+          "adversarial_weight": 0.0,
+          "windows_per_intermediate": 0
+        },
+        "signal_gate_auc": 0.9,
+        "null_auc_tolerance": 0.1
+      },
+      "gradient_audit": {
+        "models": [
+          "full",
+          "six_mlp",
+          "pointwise"
+        ],
+        "folds": [
+          0,
+          3,
+          6
+        ],
+        "seeds": [
+          2026112121,
+          2026112122,
+          2026112123
+        ],
+        "batches_per_checkpoint": 8,
+        "batch_subjects": 4,
+        "windows_per_state": 4,
+        "windows_per_intermediate": 2
+      }
+    },
+    "inputs": {
+      "tier": "formal",
+      "datasets": {
+        "null": {
+          "tensor_sha256": "d84770d8afe019b28635f8624352ac5a9da01808eafe16775be348d7126122e1",
+          "metadata_sha256": "b72cc5a820564eadc04aebbd4f2d5e4b97f39002709ad65451021060deb51ec0",
+          "n_windows": 1080,
+          "n_subjects": 10,
+          "shape": [
+            1080,
+            3,
+            3840
+          ]
+        },
+        "distribution": {
+          "tensor_sha256": "e6409d4fdf2ca7215db5eae834e72f7cfad8e9ef95b4b9a7b4ec6a4eb2284b2f",
+          "metadata_sha256": "ed8e353b68592903d8645f73879234ab2ce1089b1035f79cc04bf5e2f64909c6",
+          "n_windows": 1080,
+          "n_subjects": 10,
+          "shape": [
+            1080,
+            3,
+            3840
+          ]
+        },
+        "temporal": {
+          "tensor_sha256": "fe11739c32b5d3ed065e2e42b632b838ccc163faf1cc82f85b98a24e76c07591",
+          "metadata_sha256": "406538d74c0263899f6486f7ef56e396a8f831815b360a2b6fc106b80282df81",
+          "n_windows": 1080,
+          "n_subjects": 10,
+          "shape": [
+            1080,
+            3,
+            3840
+          ]
+        }
+      },
+      "environment": {
+        "python": "3.11.14",
+        "torch": "2.6.0+cu124",
+        "numpy": "1.26.4",
+        "device": "cuda",
+        "cuda": "12.4",
+        "gpu": "NVIDIA GeForce RTX 3090"
+      }
+    },
+    "sources": {
+      "scripts/run_eog_next_round.py": "607a3eb084b03c9093223dfb3dec2cadbe139c5af65bb748ec9a380e7cbadd5c",
+      "src/dual_factor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/dual_factor/analysis/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/dual_factor/analysis/cfa.py": "47d39ff7886050f246fc42070daea430db4608011c6796848793e0cd18f7cebe",
+      "src/dual_factor/analysis/cluster_bootstrap.py": "36e5d642a8f8219a162f3dd1555062fd2f0503776859b9ae108da019c0d05b30",
+      "src/dual_factor/analysis/construct_validity.py": "63b16e8ad817ded559fdc401f8c2f76ea6f88228c3349e6b3f0844fef00d96db",
+      "src/dual_factor/analysis/correction.py": "42c58020d521d4f308a084f62e7ad9fa9a7a2f5de7b2fb1cb66b7264c95d98a3",
+      "src/dual_factor/analysis/covariance_signal.py": "f1510a4076578ff79fb9bbcb8e4830246238a0ba699cf375ca076c4bd35f44b8",
+      "src/dual_factor/analysis/decision.py": "f7bee9e89abef0a0502874391998800b96fb0092d6b6560304045d2ffe1758fa",
+      "src/dual_factor/analysis/descriptive.py": "21582f4332e8e4c14f18f3e482875e692f0383da3b42627d44df24ab3440e7f0",
+      "src/dual_factor/analysis/efa.py": "58b41d5b1153628b4d9fb3788cbfb94f46e3117ba149b011679c7e2f9792a5db",
+      "src/dual_factor/analysis/paf.py": "7575a2085da68e29f41b9951115884b00f6a6923b1876bc98fef8db586fae069",
+      "src/dual_factor/analysis/paired_validity.py": "e47146b611146910a2f87ecdc66fc964093b19f5cfd5e5d9a859bf36d788dfc0",
+      "src/dual_factor/analysis/parallel_analysis_v5.py": "6ef4c618e3037956060ec140f41e39a8bb4760c62256bca999cfdfc1697059c5",
+      "src/dual_factor/analysis/plots.py": "ed995baa365436994f050a9cbad636e37d2c4f864a4caab818e7e3692113153b",
+      "src/dual_factor/analysis/sampling.py": "9e5da320ebdb35eaa1b70bde0cf3f3ca53b7d6af7e3e67cfc8ee5b3f7a6125c7",
+      "src/dual_factor/analysis/sensitivity.py": "798ca7c91de149e0a3c6204f8bb05df7cd27e9ae94fbbf393a596983342b2700",
+      "src/dual_factor/config.py": "9c1e6f46fb13ba82292ef05af4224b295d4fc9d1efce3ff5fc14afd6ea1440b0",
+      "src/dual_factor/config_v6.py": "129b569bf5d821b349a27dfa37ff1f52ccc2e71c7306b26b37f5df0c97bb452f",
+      "src/dual_factor/config_v7.py": "84b84046ff816e8e544a0447b78207c095c726066799d058fe0585b6500d490b",
+      "src/dual_factor/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/dual_factor/data/drozy_loader.py": "8f1701f07a6e16728908eacd8517e2293d6fad8e00b61371db87a77fa7543b4e",
+      "src/dual_factor/data/matrix_io.py": "05689c46242819a836b2b11cb0a8ae11472e0b23098e164c7ce8af56bce7a7fd",
+      "src/dual_factor/data/preprocess.py": "eadd103b182d3b3fba34d993d49f21c5a4b82d96b0b9809bfbb57d5d78998d1b",
+      "src/dual_factor/efa_closure.py": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5",
+      "src/dual_factor/efa_closure_report.py": "662636d3f1a271014ac74cfb5cda7a2dc20f93320432d10bf38f0bffe6d3ff8a",
+      "src/dual_factor/features/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/dual_factor/features/event_detection.py": "59c02ba2965e4731e064610060e1c439c4951c43c593adf23afe27b89a31e96b",
+      "src/dual_factor/features/indicators.py": "59cb664e2d87050e912efc9ea534b2a612252ae480e832de612c1fa6a62ab489",
+      "src/dual_factor/features/windowing.py": "3c5dc52e9d554afc9cfb604441b70cfd7d0c2430c34c1eb52f445cdab22d5715",
+      "src/dual_factor/pipeline.py": "0debc0f0ac33c798ba4bbf5e242b2b01f6f4816a331390730ba5641568c58706",
+      "src/dual_factor/predictive_v7.py": "45d7335c48328d409c65a8d9ec9d4b499497bdaaa583765dc94752cbc49d0376",
+      "src/dual_factor/protocol.py": "371e4b5dd242020548d90dbd7b405d2882e0a80740f7534748d6eb05f2e3b781",
+      "src/dual_factor/protocol_v6.py": "e5d5049ab444f1477470eaea40f7d0c8ca9c7554b9350c67471a51431af6198c",
+      "src/dual_factor/protocol_v7.py": "6c4cc96d838347644f783b85e66f26c8161f192b1c8d1be5751f5b3d82022aff",
+      "src/dual_factor/run_manifest.py": "e0ed58b6894fc301a377cdb17b64b2b493f9d628bcc8a9ed8ecd4a3853069820",
+      "src/dual_factor/v5_pipeline.py": "ee6b6ef3d07145b3b4f24c19da226b8434ef9fc1e614dd75301ef86eecc48503",
+      "src/dual_factor/v6_pipeline.py": "fdb3e0c1239d86c4d1a11f84159adcb528ade857e99ef57f974841dfbc6bedef",
+      "src/eog_controls/__init__.py": "c60808c9ad56772bd4de17c153a89fd21adbe0dee444564a4bb5e540d271a36f",
+      "src/eog_controls/calibration_sensitivity.py": "7353dca7069fb7f9addb4cad58ba15054e01f9a1ffceadf87d097d44117f8841",
+      "src/eog_controls/data.py": "0ffb9748921a161f437ba653a8d62a341af12cffc30b97fa8ee02069717e05b8",
+      "src/eog_controls/encoders.py": "12503732cf33f8533ce4609354d98f0b6ccc520719a34074137f54e67d13e314",
+      "src/eog_controls/features.py": "37a7f155dc62560a48576fd0f289191421359ee928b3426ddf65cc7863853974",
+      "src/eog_controls/feedback.py": "b1a990a60d96f05f5480b3e31739d3e8175a4db82ee3a3dd488723cff57eb5ca",
+      "src/eog_controls/feedback_audit.py": "1b29868324cc0dbe235653128da78f0b05d49f612846401ff647f864740a9257",
+      "src/eog_controls/followup.py": "0253c3b2f963cae3b924223a606a41954919d0ddd9d8ca41bac8da7a3177b359",
+      "src/eog_controls/gradient_audit.py": "b4f9b3764e09a2a8752b184db0ef24d43e0350710773be450e40d0e5a1a435b7",
+      "src/eog_controls/models.py": "2e055b3b49139735a6dec6593a90b98df9224f1c3f9bbffc7603ad895ebd14c6",
+      "src/eog_controls/next_round.py": "02f5813ef3dc5a0636fad742061dec3caf94a397dcf143df5ea84fa26c5e1f1e",
+      "src/eog_controls/raw_signal_controls.py": "89e73d63ec03ea25fbf7a967e6734dbdbd0f5fb1118e686ecb3c31f8d7e78bba",
+      "src/eog_controls/report_evidence.py": "2a079aec0319be4fde9b62de291d22d356aafb70109714d99383ec971c619074",
+      "src/eog_controls/runner.py": "9caeb521084ab193a4204f0ba12720b9d760e9e02a08acf7ab49fc4d27717b42",
+      "src/eog_controls/statistics.py": "17cebb72e055d2a9c1ed0ba023f97ed05abf04cf27b58d8c1c1b968be3fbd6ab",
+      "src/eog_si_mset/__init__.py": "2cc73c9061cc43acacbfabec96aecb3641001c3979de73c52e4199dc2b1ecd56",
+      "src/eog_si_mset/config.py": "8df2b607a06898fc9dbc55a25e6cdc17340587d250602c69d82757e6c83bd7b4",
+      "src/eog_si_mset/data.py": "0b629e4dd51dcb038a68c30fa9f26564eebcaa75b924702793ffbd31c97e332c",
+      "src/eog_si_mset/model.py": "d9a5e2973c97c2114007a8f4dd0db2fb2d430ce03ab6e2017eb081c97582bd72",
+      "src/eog_si_mset/protocol.py": "dbe1158f9e8c4c3ac94119549d101c9472a9bf33e88ced702e2e52008eef864f",
+      "src/eog_si_mset/train.py": "ade14e386de0b19e64214b71bec535e73908c180f776be86f8d6d7f06ef048e7"
+    }
+  },
+  "all_real_data_previously_viewed": true,
+  "historical_preregistration": false,
+  "scope": "Diagnostic protocol frozen before new outcomes; not independent fatigue confirmation"
+}

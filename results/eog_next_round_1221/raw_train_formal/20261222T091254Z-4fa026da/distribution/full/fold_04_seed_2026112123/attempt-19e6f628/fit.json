@@ -1,0 +1,23 @@
+{
+  "split": {
+    "train": [
+      "1",
+      "10",
+      "11",
+      "13",
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "validation": [
+      "5"
+    ],
+    "test": [
+      "2"
+    ]
+  },
+  "best_epoch": 75,
+  "best_validation_loss": 9.474631224293262e-05,
+  "n_parameters": 298475
+}

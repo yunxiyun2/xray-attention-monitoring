@@ -1,0 +1,13 @@
+{
+  "stage": "gradient_audit",
+  "smoke_only": false,
+  "n_checkpoints": 27,
+  "n_batches": 216,
+  "scope": "No optimizer steps; fixed checkpoint eval-mode probes on training subjects only",
+  "adversarial_semantics": "Production adversarial_weight sets GRL strength; subject-head CE has unit weight. Encoder gradient already contains reversal/scale; do not multiply twice",
+  "limitations": [
+    "Checkpoint probes are not training trajectories and omit stochastic dropout/noise/AMP",
+    "Negative cosine suggests local objective conflict, not proof of generalization harm",
+    "Use results to design a separately locked loss study, not to tune against existing test AUC"
+  ]
+}

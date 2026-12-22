@@ -1,0 +1,55 @@
+{
+  "stage": "raw_training",
+  "tier": "diagnostic",
+  "n_fits": 18,
+  "diagnostic_gate_pass": true,
+  "gate_details": [
+    {
+      "case": "null",
+      "model": "full",
+      "median_window_auc": 0.5,
+      "pass": true,
+      "role": "null association/precision check"
+    },
+    {
+      "case": "null",
+      "model": "pointwise",
+      "median_window_auc": 0.5,
+      "pass": true,
+      "role": "null association/precision check"
+    },
+    {
+      "case": "distribution",
+      "model": "full",
+      "median_window_auc": 1.0,
+      "pass": true,
+      "role": "known signal recovery"
+    },
+    {
+      "case": "distribution",
+      "model": "pointwise",
+      "median_window_auc": 1.0,
+      "pass": true,
+      "role": "known signal recovery"
+    },
+    {
+      "case": "temporal",
+      "model": "full",
+      "median_window_auc": 1.0,
+      "pass": true,
+      "role": "known signal recovery"
+    },
+    {
+      "case": "temporal",
+      "model": "pointwise",
+      "median_window_auc": 0.9809722222222221,
+      "pass": true,
+      "role": "temporal pointwise descriptive only; derived velocity is not strictly invariant"
+    }
+  ],
+  "prepared_run": "/bigdisk/dyx/xray-attention-monitoring/results/eog_next_round_1221/prepare/20261222T084049Z-05dd6c9f",
+  "smoke_only": false,
+  "scope": "Known-signal shadow task, not new evidence of real fatigue increment or external generalization",
+  "supervision": "BCE only with unchanged full/pointwise architecture; production optimizer/budget/early stop reused",
+  "formal_gate_warning": "Passing diagnostic checks only permits larger diagnostic replication; not a scientific positive claim"
+}

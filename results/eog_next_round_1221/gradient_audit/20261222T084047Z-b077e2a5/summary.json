@@ -1,0 +1,83 @@
+[
+  {
+    "model": "full",
+    "component": "ordinal",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.1527777777777778,
+    "median_cosine": 0.36061318325145486,
+    "median_norm_ratio": 0.10345955342140287
+  },
+  {
+    "model": "full",
+    "component": "pair",
+    "n_batches": 72,
+    "n_nonzero_cosines": 4,
+    "negative_cosine_fraction": 0.0,
+    "median_cosine": 0.8704752628793143,
+    "median_norm_ratio": 0.0
+  },
+  {
+    "model": "full",
+    "component": "adversarial",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.6388888888888888,
+    "median_cosine": -0.13841117106582562,
+    "median_norm_ratio": 0.05561627445237584
+  },
+  {
+    "model": "pointwise",
+    "component": "ordinal",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.20833333333333334,
+    "median_cosine": 0.04813013848683951,
+    "median_norm_ratio": 0.11563139266694819
+  },
+  {
+    "model": "pointwise",
+    "component": "pair",
+    "n_batches": 72,
+    "n_nonzero_cosines": 45,
+    "negative_cosine_fraction": 0.13333333333333333,
+    "median_cosine": 0.26704220575027526,
+    "median_norm_ratio": 0.09016893109700683
+  },
+  {
+    "model": "pointwise",
+    "component": "adversarial",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.5,
+    "median_cosine": -0.0005388803495445572,
+    "median_norm_ratio": 0.17230333818645244
+  },
+  {
+    "model": "six_mlp",
+    "component": "ordinal",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.20833333333333334,
+    "median_cosine": 0.07813905742474707,
+    "median_norm_ratio": 0.11626197246093474
+  },
+  {
+    "model": "six_mlp",
+    "component": "pair",
+    "n_batches": 72,
+    "n_nonzero_cosines": 10,
+    "negative_cosine_fraction": 0.0,
+    "median_cosine": 0.5740776540676267,
+    "median_norm_ratio": 0.0
+  },
+  {
+    "model": "six_mlp",
+    "component": "adversarial",
+    "n_batches": 72,
+    "n_nonzero_cosines": 72,
+    "negative_cosine_fraction": 0.4861111111111111,
+    "median_cosine": 0.003986350491202903,
+    "median_norm_ratio": 0.1547628535909053
+  }
+]

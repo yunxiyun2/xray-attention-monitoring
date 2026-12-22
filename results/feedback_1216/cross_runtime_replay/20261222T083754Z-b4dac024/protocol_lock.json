@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "source_run": "/bigdisk/dyx/xray-attention-monitoring/results/feedback_1216/cross_runtime/20261218T091723Z-bc4f54ee",
+  "bootstrap_seed": 2026121801,
+  "bootstrap_iterations": 2000,
+  "python": "3.11.14",
+  "platform": "Linux-5.15.0-70-generic-x86_64-with-glibc2.31",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "numpy_build": {
+    "Compilers": {
+      "c": {
+        "name": "gcc",
+        "linker": "ld.bfd",
+        "version": "10.2.1",
+        "commands": "cc",
+        "args": "-fno-strict-aliasing",
+        "linker args": "-Wl,--strip-debug, -fno-strict-aliasing"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.0.8",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "gcc",
+        "linker": "ld.bfd",
+        "version": "10.2.1",
+        "commands": "c++",
+        "linker args": "-Wl,--strip-debug"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "linux"
+      },
+      "build": {
+        "cpu": "x86_64",
+        "family": "x86_64",
+        "endian": "little",
+        "system": "linux"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "openblas64",
+        "found": true,
+        "version": "0.3.23.dev",
+        "detection method": "pkgconfig",
+        "include directory": "/usr/local/include",
+        "lib directory": "/usr/local/lib",
+        "openblas configuration": "USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= HASWELL MAX_THREADS=2",
+        "pc file directory": "/usr/local/lib/pkgconfig"
+      },
+      "lapack": {
+        "name": "dep140213194937296",
+        "found": true,
+        "version": "1.26.4",
+        "detection method": "internal",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      }
+    },
+    "Python Information": {
+      "path": "/opt/python/cp311-cp311/bin/python",
+      "version": "3.11"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "SSE",
+        "SSE2",
+        "SSE3"
+      ],
+      "found": [
+        "SSSE3",
+        "SSE41",
+        "POPCNT",
+        "SSE42",
+        "AVX",
+        "F16C",
+        "FMA3",
+        "AVX2",
+        "AVX512F",
+        "AVX512CD",
+        "AVX512_SKX",
+        "AVX512_CLX"
+      ],
+      "not found": [
+        "AVX512_KNL",
+        "AVX512_KNM",
+        "AVX512_CNL",
+        "AVX512_ICL"
+      ]
+    }
+  },
+  "source_sha256": {
+    "scripts/replay_efa_cross_runtime.py": "79a95e66d8efa6e836de4e2b8ebc699d382cf773b52af720e6d3dfa8e9636a04",
+    "src/dual_factor/efa_closure.py": "b650834738628139bfce74ac5ed5e03193657222dc14606b38cd0552bd4640f5"
+  }
+}
