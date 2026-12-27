@@ -1,0 +1,13 @@
+model,calibration,auc
+bce_only,raw,0.72
+bce_only,rank,0.83
+bce_only,center,0.85
+full,raw,0.72
+full,rank,0.87
+full,center,0.86
+without_adv,raw,0.71
+without_adv,rank,0.85
+without_adv,center,0.82
+without_pair,raw,0.73
+without_pair,rank,0.86
+without_pair,center,0.86

@@ -1,0 +1,2 @@
+epoch,train_loss,validation_loss,learning_rate,validation_bce
+1,3.649184226989746,0.9566012620925903,0.0,0.7974745035171509
