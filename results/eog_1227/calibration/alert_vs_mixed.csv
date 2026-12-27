@@ -1,0 +1,13 @@
+model,method,alert_minus_mixed,low,high
+full,raw,0,0,0
+full,rank,-0.08,-0.17,0
+full,center,0,-0.06,0.06
+pointwise,raw,0,0,0
+pointwise,rank,-0.05,-0.13,0
+pointwise,center,-0.01,-0.08,0.04
+six_mlp,raw,0,0,0
+six_mlp,rank,-0.04,-0.14,0.06025
+six_mlp,center,-0.02,-0.16,0.14
+six_lr,raw,0,0,0
+six_lr,rank,-0.185,-0.37,-0.02
+six_lr,center,-0.09,-0.2,0.05

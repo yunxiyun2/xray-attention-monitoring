@@ -1,0 +1,10 @@
+{
+  "source": "results/feedback_1216/controls/20261218T072646Z-0f19395b/window_predictions.csv",
+  "sha256": "9ac379dead0a46937302d9f24d8c4b2e26e3097a396f0bf090557442467b2399",
+  "seed": 2026122701,
+  "iterations": 2000,
+  "unit": "paired subject; fixed predictions",
+  "prefix": "observed minutes by test ID; not wall time",
+  "alert10": "oracle labels",
+  "rank": "batch: pct; separate reference: mid-CDF"
+}

@@ -1,0 +1,8 @@
+design,n_eval,n_ref,paired,missing
+batch,540,540,10,
+disjoint,270,270,10,
+mixed10,270,100,10,
+alert10,270,100,10,
+prefix5,440,100,10,
+prefix10,340,200,1,1|10|11|13|2|4|5|7|8
+prefix15,240,300,1,1|10|11|13|2|4|5|7|8

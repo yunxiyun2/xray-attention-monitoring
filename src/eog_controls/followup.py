@@ -98,10 +98,11 @@ def assert_predictions(predictions, expected):
         raise ValueError('Nonfinite/out-of-range predictions')
 
 
-def train_suite(cfg, controls, root, models=None, resume=None, smoke=False):
+def train_suite(cfg, controls, root, models=None, resume=None, smoke=False, *, ablation=None):
     root = Path(root)
     models = list(models or cfg['models'])
-    if not models or len(set(models)) != len(models) or set(models)-set(MODELS):
+    allowed = MODELS if ablation is None else ablation.ARMS
+    if not models or len(set(models)) != len(models) or set(models)-set(allowed):
         raise ValueError('Unknown or duplicate model')
     bundle, base, windows, metadata = audit(cfg, root, controls, 'six_mlp' in models)
     lock = fingerprint(cfg, controls, root, models, smoke)
@@ -138,6 +139,9 @@ def train_suite(cfg, controls, root, models=None, resume=None, smoke=False):
             seed_results = []
             model_cfg = deepcopy(config)
             model_cfg['model']['variant'] = name if name in ('single_scale', 'no_adversarial', 'binary_only') else 'full'
+            if ablation is not None:
+                model_cfg = ablation.arm_config(config, name)
+                save_json(run/'validation_config.json', config)
             model_out = run/name
             model_out.mkdir(exist_ok=True)
             save_json(model_out/'training_config.json', model_cfg)
@@ -172,9 +176,13 @@ def train_suite(cfg, controls, root, models=None, resume=None, smoke=False):
                                                scaler_scale=None if scaler is None else scaler.scale_.tolist())
                                 return model
                         print(f'[train] {name} fold={fold.fold} subject={fold.heldout_subject} seed={seed}', flush=True)
+                        options = {}
+                        if ablation is not None:
+                            options.update(validation_config=config, probe=ablation.make_probe(
+                                windows, model_cfg, device, attempt, int(fold.fold), int(seed)))
                         result = train_fold(feature_values if name == 'six_mlp' else windows, metadata,
                                             int(fold.fold), fold.heldout_subject, model_cfg, attempt,
-                                            device, training_seed=int(seed), model_factory=factory)
+                                            device, training_seed=int(seed), model_factory=factory, **options)
                         pred = result['predictions']
                         assert_predictions(pred, bundle['deep'][bundle['deep'].subject.eq(fold.heldout_subject)])
                         result['history'].to_csv(attempt/'history.csv', index=False)
@@ -206,7 +214,10 @@ def train_suite(cfg, controls, root, models=None, resume=None, smoke=False):
         outputs.to_csv(run/'window_predictions.csv', index=False)
         if not smoke:
             pd.DataFrame(seed_metrics).to_csv(run/'seed_metrics.csv', index=False)
-            evaluate_suite(outputs, run, cfg)
+            if ablation is None:
+                evaluate_suite(outputs, run, cfg)
+            else:
+                ablation.evaluate(root, outputs, run, cfg)
         else:
             save_json(run/'result.json', {'status': 'smoke_only', 'scientific_result': False})
         save_json(run/'training_status.json', {'status': 'complete', 'smoke_test': smoke})
@@ -249,7 +260,11 @@ def evaluate_suite(outputs, run, cfg):
     lines += [f"| {m['model']} | {m['calibration']} | {m['auc']:.3f} |" for m in metrics]
     lines += ['', '| 对照 | 校准 | ΔAUC | 95% CI | 判定 |', '|---|---|---:|---|---|']
     lines += [f"| {r['control']} | {r['calibration']} | {r['delta_auc']:+.3f} | [{r['delta_ci'][0]:+.3f}, {r['delta_ci'][1]:+.3f}] | {r['decision']} |" for r in contrasts]
-    lines += ['', 'rank 为主分析；raw/center 与模块消融为次分析。两个主对照均通过才支持联合主张；',
+    if 'baseline_hashes' in cfg:
+        lines += ['', 'Full 为历史零噪声对照，Δ = Full − 消融。三项 rank 比较的单侧整人交换检验及 Holm 校正见 rank_tests.csv。',
+                  '所有消融均为探索性分析；raw、center 为敏感性分析。各版本沿用 Full 复合验证损失选择检查点。']
+    else:
+        lines += ['', 'rank 为主分析；raw/center 与模块消融为次分析。两个主对照均通过才支持联合主张；',
               '单个对照未通过意味着证据不足，不证明两个模型等效。所有模型共享零输入噪声的新训练协议；',
               '历史 v1.2 结果不能替代这里的 full。pointwise 保留预处理速度信息，不能解释为完全无时间信息。']
     (run/'report.md').write_text('\n'.join(lines)+'\n')

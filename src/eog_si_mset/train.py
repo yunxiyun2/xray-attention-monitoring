@@ -866,7 +866,7 @@ def run_training_v12(config, root):
 
 
 def train_fold(windows, metadata, fold_index, heldout_subject, config, root, device,
-               training_seed=None, model_factory=None):
+               training_seed=None, model_factory=None, *, validation_config=None, probe=None):
     history = []
     training_seed = config["training"]["seed"] if training_seed is None else training_seed
     rng = np.random.default_rng(training_seed + fold_index)
@@ -978,7 +978,7 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
             device_type=device.type, dtype=torch.float16, enabled=amp_enabled
         ):
             outputs = model(validation_tensors["values"], reversal_weight=0.0)
-            validation_losses = compute_loss(outputs, validation_tensors, config, 0.0)
+            validation_losses = compute_loss(outputs, validation_tensors, validation_config or config, 0.0)
         validation_loss = float(validation_losses["total"].detach().cpu())
         if not np.isfinite(validation_loss):
             raise ValueError(f"Nonfinite validation loss in fold {fold_index}")
@@ -988,6 +988,10 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
             "validation_loss": validation_loss,
             "learning_rate": float(optimizer.param_groups[0]["lr"]),
         })
+        if probe is not None:
+            history[-1]["validation_bce"] = float(validation_losses["binary"].detach().cpu())
+            if epoch in (1, 8):
+                probe(model, generator, epoch, "early" if epoch == 1 else "middle")
         if validation_loss < best_loss - 1e-6:
             best_loss = validation_loss
             best_epoch = epoch
@@ -1014,6 +1018,8 @@ def train_fold(windows, metadata, fold_index, heldout_subject, config, root, dev
     if best_state is None:
         raise ValueError(f"No finite validation checkpoint for fold {fold_index}")
     model.load_state_dict(best_state)
+    if probe is not None:
+        probe(model, generator, best_epoch, "best")
     if config["output"]["save_checkpoints"]:
         torch.save(
             best_state,
