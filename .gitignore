@@ -36,3 +36,4 @@ results/**
 !results/**/*.yml
 !results/**/*.png
 !results/**/*.pdf
+!results/eog_1231/reference/*/draws.npz

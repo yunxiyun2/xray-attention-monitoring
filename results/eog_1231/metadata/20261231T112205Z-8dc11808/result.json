@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "stage": "metadata",
+  "files": {
+    "bridge_keys.csv": "0b3f7ff1149643457b3dbf168c943aaefc6032f16858b4646cd32e0d2627a258",
+    "audit.csv": "39242c5ac9888e7e2cc6d200534d9b4343de5546fb9629e8978ca5383d2aa0d0",
+    "protocol.json": "2e280e177a1e4aeb299abaaeeee69bfe8309e0d7bb752acb03535b759c6a3c23"
+  },
+  "prior": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+  "bridge_windows": 160,
+  "tasks": 30,
+  "tensor_sha256": "86c4b85ab5572191f3a87461f5752f668bab11c301f7df34c571b6282f67c279",
+  "audit_scope": "hashed splits, training candidate pool, reconstructed validation; no historical per-batch log",
+  "preprocessing": "record-local median/MAD; not online",
+  "inferred": 0
+}

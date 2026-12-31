@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "stage": "reference",
+  "files": {
+    "pairs.csv": "47c737f375a9ed2ac8aa01dd6cc9b9724c1cc52807781b9562dd6f86700e7c58",
+    "windows.csv": "e700b02ebb280fa9b85350d7fbca125c7ae6310b38b81dec494b8d087f46f88f",
+    "draws.npz": "a68ddddb7dbfff11d50f79feb8163ac21deaf0ccb87d0dcd278a29e714cc3812",
+    "draw_metrics.csv": "e0b69715741ffc4bc5d4080b4c1eef30588d9df6e60cf60b274c4fd434cad53b",
+    "metrics.csv": "b91e6599a44a0d8486773e0df26f7581bc42d7b81e631886888e663d61079f75",
+    "same_subject.csv": "ffb563775247295f7727d35607cfc85424b999184ba9dbce68dea71e9e2dff69",
+    "contrasts.csv": "85135367d86279c56ba93fd59a4e673b1f256d8b551c2222e4ebe77e746e7c8b",
+    "protocol.json": "d38421406beb33cd8ecae4bd8cf8dd752a80a006f12f9b01d86d35c2c551f3d9"
+  },
+  "primary": {
+    "model": "full",
+    "contrast": "rank_B-minus-rank_A",
+    "metric": "cross",
+    "delta": 0.09764999999999999,
+    "low": -0.0006312500000000001,
+    "high": 0.22156307164634148,
+    "undefined": 0,
+    "ref_p05": 0.05555555555555555,
+    "ref_p50": 0.1,
+    "ref_p95": 0.13333333333333333
+  },
+  "source": "results/feedback_1216/controls/20261218T072646Z-0f19395b/window_predictions.csv",
+  "sha256": "9ac379dead0a46937302d9f24d8c4b2e26e3097a396f0bf090557442467b2399",
+  "repeats": 1000,
+  "seed": 2026123101,
+  "bootstrap": 10000,
+  "bootstrap_seed": 2026123102,
+  "subjects": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13
+  ],
+  "evaluation_windows": 270
+}
