@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "stage": "bridge",
+  "files": {
+    "replay.csv": "dfc5e78abbf7c268e95158ba83c48094d445042da83a80f9544b9389c3376779",
+    "ranges.csv": "967130f551afdb737320863aee286f15d86bf2196e9e62baec6fd614f1585536",
+    "audit.csv": "1412948079ebb0ad9aded7da8fe9019e1afeff0a1df43c0c391b5ee1146dbd51",
+    "bridge_keys.csv": "0b3f7ff1149643457b3dbf168c943aaefc6032f16858b4646cd32e0d2627a258",
+    "metrics.csv": "3849627cd22aaaab4da8483d97917c420c75db7f39894222853915faf2670669",
+    "bias.csv": "2660d10f59a7b0febbf31a5381c486ce1af09890df675efbaadd09bc932b85ae",
+    "protocol.json": "6cb4a05a8859130f8330278c4b9ce776c8684c964b42038aeaec1420968f0523",
+    "matrix.csv": "c59fd07102aa14fae5c0e32c33ff0b0aa300f7931e6434480f1de526ebcbf4a9",
+    "states.csv": "01bf006101ade36aab6aee68249535d9f48be216bb63ae94eb9bef4993bb948b",
+    "interaction.csv": "a8fa1bba5e2182b531643a686647b09b810937a19935dda9425089f29babd2d4",
+    "predictions.csv": "12c6500386ce08f8f74424dfdd1979f11d0369bb667fba59b08049f00fd1b115"
+  },
+  "prior": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+  "bridge_windows": 160,
+  "tasks": 30,
+  "tensor_sha256": "86c4b85ab5572191f3a87461f5752f668bab11c301f7df34c571b6282f67c279",
+  "audit_scope": "hashed splits, training candidate pool, reconstructed validation; no historical per-batch log",
+  "preprocessing": "record-local median/MAD; not online",
+  "inferred": 30,
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "tolerance": 1e-05,
+  "adjusted": {
+    "condition": "all",
+    "within": 0.8,
+    "cross": 0.7333333333333333,
+    "auc": 0.74,
+    "delta_auc": 0.020000000000000018,
+    "low": -0.05,
+    "high": 0.08
+  }
+}

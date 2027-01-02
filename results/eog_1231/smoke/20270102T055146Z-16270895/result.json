@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "stage": "smoke",
+  "files": {
+    "replay.csv": "1e111436277aa0ee73d9c8db71a269956bf3f18bace196dc48d09374fbd61487",
+    "audit.csv": "1412948079ebb0ad9aded7da8fe9019e1afeff0a1df43c0c391b5ee1146dbd51",
+    "bridge_keys.csv": "0b3f7ff1149643457b3dbf168c943aaefc6032f16858b4646cd32e0d2627a258",
+    "protocol.json": "e537e85899ae60636d54b5ef0c3f955ee0901f1a17dd658b7348e4493f033fa1",
+    "predictions.csv": "b5f554766b8986338122ba2a4ae9c84c1e8365c58f1cdf0c63e8f5a824cacf97"
+  },
+  "prior": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+  "bridge_windows": 160,
+  "tasks": 30,
+  "tensor_sha256": "86c4b85ab5572191f3a87461f5752f668bab11c301f7df34c571b6282f67c279",
+  "audit_scope": "hashed splits, training candidate pool, reconstructed validation; no historical per-batch log",
+  "preprocessing": "record-local median/MAD; not online",
+  "inferred": 1,
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "tolerance": 1e-05
+}

@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "stage": "audit",
+  "files": {
+    "audit.csv": "1412948079ebb0ad9aded7da8fe9019e1afeff0a1df43c0c391b5ee1146dbd51",
+    "bridge_keys.csv": "0b3f7ff1149643457b3dbf168c943aaefc6032f16858b4646cd32e0d2627a258",
+    "protocol.json": "544fc93cd7245170fa593f4a0c2b62dfc7a1bd3108b0c8113b2798d3b59e81b9"
+  },
+  "prior": "results/eog_followup/training/20261206T094218Z-83bd4b26",
+  "bridge_windows": 160,
+  "tasks": 30,
+  "tensor_sha256": "86c4b85ab5572191f3a87461f5752f668bab11c301f7df34c571b6282f67c279",
+  "audit_scope": "hashed splits, training candidate pool, reconstructed validation; no historical per-batch log",
+  "preprocessing": "record-local median/MAD; not online",
+  "inferred": 0,
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
